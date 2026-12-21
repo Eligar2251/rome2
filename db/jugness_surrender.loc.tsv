@@ -1,0 +1,26 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_surrender.loc		
+dilemmas_localised_title_jugness_sur_demand	Demand Surrender?	true
+dilemmas_localised_description_jugness_sur_demand	Our army stands before the walls. We may send an envoy to demand that the garrison lay down its arms and open the gates. They will yield only to overwhelming force, or if their realm is collapsing and has no army left to save them. Our name matters too: cities remember who spares and who burns. Rome and Carthage will hold out far longer.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_sur_demandFIRST	Demand surrender	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_sur_demandFIRST	Send an envoy to the gates.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_sur_demandSECOND	Prepare the assault	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_sur_demandSECOND	No terms. We take the city by the sword.	true
+dilemmas_localised_title_jugness_sur_granted	The Garrison Surrenders	true
+dilemmas_localised_description_jugness_sur_granted	The gates open and the defenders lay down their arms. Our army marches in without a blow struck. Now we must decide how the city is to be treated.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_sur_grantedFIRST	Honour the terms	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_sur_grantedFIRST	Spare the city as promised: +307 gold, public order +2 and growth +2 in all provinces for 8 turns. Our name for mercy grows.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_sur_grantedSECOND	Hostages and tribute	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_sur_grantedSECOND	Take hostages and a heavy tribute: +1203 gold, but public order -2 in all provinces for 6 turns. Our name for mercy suffers.	true
+effect_bundles_localised_title_jugness_sur_terms	Terms Honoured	true
+effect_bundles_localised_description_jugness_sur_terms	We kept our word to a city that surrendered. Our subjects trust us and the towns grow.	true
+effect_bundles_localised_title_jugness_sur_hostages	Hostages and Tribute	true
+effect_bundles_localised_description_jugness_sur_hostages	We took hostages and a heavy tribute from a city that surrendered. Our subjects whisper and grow restless.	true
+incidents_localised_title_jugness_sur_refused	Surrender Refused	true
+incidents_localised_description_jugness_sur_refused	Our envoy returns with a curt answer: the garrison will not yield this turn. The siege goes on. Bring a greater army, wait for their realm to weaken, or win a name for mercy, and they may answer differently.	true
+incidents_localised_title_jugness_sur_field_yield	The Enemy Army Lays Down Its Arms	true
+incidents_localised_description_jugness_sur_field_yield	Outnumbered and without hope, the enemy army has laid down its arms without a blow struck. Its soldiers are sent home, its standards are ours, and a ransom in gold has been paid for their lives. Our name for mercy grows.	true
+incidents_localised_title_jugness_sur_field_refused	The Enemy Army Refuses to Yield	true
+incidents_localised_description_jugness_sur_field_refused	Our envoy returns from the enemy camp with a curt answer: they will not lay down their arms. They will fight. Bring a greater army, catch them weakened or far from home, or win a name for mercy, and they may answer differently.	true
+uied_component_texts_localised_string_jugness_demand_surrender_Tooltip_01	Demand Surrender||Send an envoy to demand that the garrison opens its gates. They will refuse unless your army crushingly outnumbers the defenders, or their realm has lost its field armies. A name for mercy helps; sacking and razing cities hurts. Rome and Carthage hold out far longer.||If they yield, you march in and choose the fate of the city.	true
+uied_component_texts_localised_string_jugness_demand_surrender_field_Tooltip_01	Demand Surrender||Send an envoy to demand that the enemy army lays down its arms. They will refuse unless your army crushingly outnumbers them. They hold out longer with a general, on their own land, or with other armies to come to their aid; a worn-down army yields sooner. A name for mercy helps.||If they yield, their army is disbanded without a battle and pays a ransom in gold.	true

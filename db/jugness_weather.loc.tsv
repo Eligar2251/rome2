@@ -1,0 +1,68 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_weather.loc		
+effect_bundles_localised_title_jugness_wx_spring_early_mild	Mild Spring	true
+effect_bundles_localised_description_jugness_wx_spring_early_mild	Soft rains and early sun. The fields green quickly and the roads open early for the recruiting officers.	true
+effect_bundles_localised_title_jugness_wx_spring_early_sandstorm	Season of Sandstorms	true
+effect_bundles_localised_description_jugness_wx_spring_early_sandstorm	Hot winds out of the desert fill the air with sand. Columns lose their way and men choke on the dust.	true
+effect_bundles_localised_title_jugness_wx_summer_warm_fair	Fair Summer	true
+effect_bundles_localised_description_jugness_wx_summer_warm_fair	Long golden days and cool nights. The crops stand tall and the men in camp are in good heart.	true
+effect_bundles_localised_title_jugness_wx_summer_warm_scorching	Scorching Summer	true
+effect_bundles_localised_description_jugness_wx_summer_warm_scorching	The sun beats down without mercy. Wells run dry, men faint in the ranks and no army marches far by day.	true
+effect_bundles_localised_title_jugness_wx_winter_dry_mild	Mild Winter	true
+effect_bundles_localised_description_jugness_wx_winter_dry_mild	The frosts are light and the passes stay open. Armies can still move, and the land rests easily.	true
+effect_bundles_localised_title_jugness_wx_winter_dry_coldrain	Cold Winter Rains	true
+effect_bundles_localised_description_jugness_wx_winter_dry_coldrain	Cold rains sweep down from the hills, and dry riverbeds become raging torrents overnight.	true
+effect_bundles_localised_title_jugness_wx_spring_late_mild	Mild Spring	true
+effect_bundles_localised_description_jugness_wx_spring_late_mild	Soft rains and early sun. The fields green quickly and the roads open early for the recruiting officers.	true
+effect_bundles_localised_title_jugness_wx_spring_late_floods	Spring Floods	true
+effect_bundles_localised_description_jugness_wx_spring_late_floods	Swollen rivers have burst their banks. Fords are lost, bridges are down and the roads are a sea of mud.	true
+effect_bundles_localised_title_jugness_wx_summer_warm_drought	Summer Drought	true
+effect_bundles_localised_description_jugness_wx_summer_warm_drought	No rain has fallen for weeks. Streams shrink to trickles, the grain withers and the people go hungry.	true
+effect_bundles_localised_title_jugness_wx_spring_mild	Mild Spring	true
+effect_bundles_localised_description_jugness_wx_spring_mild	Soft rains and early sun. The fields green quickly and the roads open early for the recruiting officers.	true
+effect_bundles_localised_title_jugness_wx_spring_sandstorm	Season of Sandstorms	true
+effect_bundles_localised_description_jugness_wx_spring_sandstorm	Hot winds out of the desert fill the air with sand. Columns lose their way and men choke on the dust.	true
+effect_bundles_localised_title_jugness_wx_summer_dry_fair	Fair Summer	true
+effect_bundles_localised_description_jugness_wx_summer_dry_fair	Long golden days and cool nights. The crops stand tall and the men in camp are in good heart.	true
+effect_bundles_localised_title_jugness_wx_summer_dry_scorching	Scorching Summer	true
+effect_bundles_localised_description_jugness_wx_summer_dry_scorching	The sun beats down without mercy. Wells run dry, men faint in the ranks and no army marches far by day.	true
+effect_bundles_localised_title_jugness_wx_spring_floods	Spring Floods	true
+effect_bundles_localised_description_jugness_wx_spring_floods	Swollen rivers have burst their banks. Fords are lost, bridges are down and the roads are a sea of mud.	true
+effect_bundles_localised_title_jugness_wx_summer_fair	Fair Summer	true
+effect_bundles_localised_description_jugness_wx_summer_fair	Long golden days and cool nights. The crops stand tall and the men in camp are in good heart.	true
+effect_bundles_localised_title_jugness_wx_summer_drought	Summer Drought	true
+effect_bundles_localised_description_jugness_wx_summer_drought	No rain has fallen for weeks. Streams shrink to trickles, the grain withers and the people go hungry.	true
+effect_bundles_localised_title_jugness_wx_winter_mild	Mild Winter	true
+effect_bundles_localised_description_jugness_wx_winter_mild	The frosts are light and the passes stay open. Armies can still move, and the land rests easily.	true
+effect_bundles_localised_title_jugness_wx_winter_hard	Hard Winter	true
+effect_bundles_localised_description_jugness_wx_winter_hard	Sleet and frost have closed the roads. Fodder is scarce and the sick lists grow longer every day.	true
+effect_bundles_localised_title_jugness_wx_summer_harsh_fair	Fair Summer	true
+effect_bundles_localised_description_jugness_wx_summer_harsh_fair	Long golden days and cool nights. The crops stand tall and the men in camp are in good heart.	true
+effect_bundles_localised_title_jugness_wx_summer_harsh_scorching	Scorching Summer	true
+effect_bundles_localised_description_jugness_wx_summer_harsh_scorching	The sun beats down without mercy. Wells run dry, men faint in the ranks and no army marches far by day.	true
+effect_bundles_localised_title_jugness_wx_spring_thaw	Late Thaw	true
+effect_bundles_localised_description_jugness_wx_spring_thaw	Snow lingers in the passes and the rivers run high with meltwater. Armies struggle on through the mud.	true
+effect_bundles_localised_title_jugness_wx_summer_scorching	Scorching Summer	true
+effect_bundles_localised_description_jugness_wx_summer_scorching	The sun beats down without mercy. Wells run dry, men faint in the ranks and no army marches far by day.	true
+effect_bundles_localised_title_jugness_wx_winter_dry_bitter	Bitter Winter	true
+effect_bundles_localised_description_jugness_wx_winter_dry_bitter	A killing frost grips the land. Snow buries the roads, the rivers freeze and men freeze with them.	true
+effect_bundles_localised_title_jugness_wx_winter_bitter	Bitter Winter	true
+effect_bundles_localised_description_jugness_wx_winter_bitter	A killing frost grips the land. Snow buries the roads, the rivers freeze and men freeze with them.	true
+effect_bundles_localised_title_jugness_wx_summer_storms	Summer Storms	true
+effect_bundles_localised_description_jugness_wx_summer_storms	Thunder rolls across the hills day after day. Rain turns the tracks to mire and spoils the hay.	true
+effect_bundles_localised_title_jugness_wx_spring_late_thaw	Late Thaw	true
+effect_bundles_localised_description_jugness_wx_spring_late_thaw	Snow lingers in the passes and the rivers run high with meltwater. Armies struggle on through the mud.	true
+effect_bundles_localised_title_jugness_wx_summer_wet_fair	Fair Summer	true
+effect_bundles_localised_description_jugness_wx_summer_wet_fair	Long golden days and cool nights. The crops stand tall and the men in camp are in good heart.	true
+effect_bundles_localised_title_jugness_wx_summer_wet_storms	Summer Storms	true
+effect_bundles_localised_description_jugness_wx_summer_wet_storms	Thunder rolls across the hills day after day. Rain turns the tracks to mire and spoils the hay.	true
+effect_bundles_localised_title_jugness_wx_winter_wet_mild	Mild Winter	true
+effect_bundles_localised_description_jugness_wx_winter_wet_mild	The frosts are light and the passes stay open. Armies can still move, and the land rests easily.	true
+effect_bundles_localised_title_jugness_wx_winter_wet_bitter	Bitter Winter	true
+effect_bundles_localised_description_jugness_wx_winter_wet_bitter	A killing frost grips the land. Snow buries the roads, the rivers freeze and men freeze with them.	true
+effect_bundles_localised_title_jugness_wx_winter_harsh_mild	Mild Winter	true
+effect_bundles_localised_description_jugness_wx_winter_harsh_mild	The frosts are light and the passes stay open. Armies can still move, and the land rests easily.	true
+effect_bundles_localised_title_jugness_wx_winter_harsh_bitter	Bitter Winter	true
+effect_bundles_localised_description_jugness_wx_winter_harsh_bitter	A killing frost grips the land. Snow buries the roads, the rivers freeze and men freeze with them.	true
+effect_bundles_localised_title_jugness_wx_spring_early_floods	Spring Floods	true
+effect_bundles_localised_description_jugness_wx_spring_early_floods	Swollen rivers have burst their banks. Fords are lost, bridges are down and the roads are a sea of mud.	true

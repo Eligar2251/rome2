@@ -1,0 +1,297 @@
+key	text	tooltip
+#Loc;1;text/db/0_jugness_overrides.loc		
+campaign_map_attritions_unit_card_tooltip_discipline	Hunger and sickness are killing your men. Take a settlement, march home or leave the siege lines to stop the losses.	true
+campaign_map_attritions_campaign_map_tooltip_discipline	Armies will suffer losses from hunger and sickness.	true
+start_pos_factions_description_2120135060	The Etruscans built the first great cities of Italy and once ruled from the Po to Campania. One city after another has now fallen under the shadow of Rome, but the twelve peoples of the Etruscan League still gather at the shrine of Voltumna. From Velathri, high on its hill, the old nobility of Etruria may yet turn the tide.	true
+start_pos_factions_description_2120135100	The Aedui are a great people of central Gaul, holding the hills and rivers between the Loire and the Saône from their stronghold of Bibracte. Ruled not by a king but by a senate of nobles and an annual chief magistrate, the vergobret, they are rich, proud and quarrelsome. Rome would one day call them its 'brothers' – but the Aedui have always followed their own interests first.	true
+start_pos_factions_description_2120135107	On the south-eastern shore of the Baltic, where the sea throws up lumps of golden amber, live the Aestii. They gather the 'glaesum' that the whole southern world prizes, worship the Mother of the Gods and wear boar amulets for protection. Tacitus thought them more patient farmers than their neighbours.	true
+start_pos_factions_description_2120135114	In the north-west of Dacia, where the Carpathian rivers run down to the Tisza plain, live the Anarti - a Celtic people, or Dacians who have taken Celtic ways, on the border between two worlds. Caesar would know them as the last people at the eastern end of the great Hercynian forest.	true
+start_pos_factions_description_2120135118	Beyond the Don, on the endless plains towards the Caspian, roam the Aorsi - a great Sarmatian people whose camel caravans bring the wares of India and Babylon to the north. Rich, numerous and proud, they will one day decide the fate of kingdoms on the Black Sea.	true
+start_pos_factions_description_2120135125	Arachosia, around Alexandria by the Arghandab, is where Iran meets India. Seleucus gave it to the Mauryan emperor Chandragupta in exchange for five hundred war elephants, and now Greek settlers, Iranian lords and Indian officials live side by side on one of the great crossroads of Asia.	true
+start_pos_factions_description_2120135135	North of the Kura, beneath the Caucasus, live the Albanians of the Caucasus - twenty-six peoples, each with its own king and tongue, slowly learning to follow a single ruler from Gabala. The Parthians would call their land Ardhan; Pompey the Great would one day fight them by the Alazan.	true
+start_pos_factions_description_2120135151	Aria is the valley of the Hari river, with Artacoana and Alexander's new city of Alexandria Ariana - the later Herat - at its heart. It is a rich, well-watered land on the road between Persia, Bactria and India, and so it is always fought over.	true
+start_pos_factions_description_2120135157	The Atrebates of Nemetocenna are a Belgic people of the far north of Gaul, hard fighters in a land of hard fighters. Bound to their Belgic kin by blood and war, they look across the narrow sea to Britain, where Atrebates would one day rule a kingdom of their own.	true
+start_pos_factions_description_2120135173	On the high plateau of Tigray, where the old kingdom of Dʿmt has fallen into ruin, a new power is stirring around Aksum. Its people speak Geʽez, worship the gods of South Arabia, and trade ivory and tortoiseshell down to the Red Sea coast. One day this will be one of the great empires of the world.	true
+start_pos_factions_description_2120135182	The Bastarnae are newcomers to the lands north of the Danube mouth: tall warriors whose speech some call Celtic and others Germanic, settled from the Carpathians to the island of Peuce in the delta. Kings of Macedon would hire them by the tens of thousands - and Rome would fight them for three centuries.	true
+start_pos_factions_description_2120135188	In the high country of Transylvania live the Apuli, one of the Dacian peoples of the Carpathians. Their priests serve Zalmoxis, the god who conquered death, and their mountain fortresses would one day become the heart of the Dacian kingdom of Burebista and Decebalus.	true
+start_pos_factions_description_2120135198	Bithynia is a land of forested mountains and rich valleys on the Asian shore of the Bosporus, home to the Bithyni, a Thracian people who crossed from Europe long ago. Its kings defied Alexander's successors to stay free, and King Nicomedes has just ferried fierce Gallic war-bands over the straits to fight for him. His great new capital, Nicomedia, is still to be built.	true
+start_pos_factions_description_2120135210	Along the middle Sava, in the forests and river meadows of southern Pannonia, live the Breuci - one of the most powerful Pannonian peoples. Hard, numerous and warlike, they would one day lead the great revolt of the Pannonians against Rome.	true
+start_pos_factions_description_2120135213	The Brigantes are the largest people of Britain, a great confederation spread across the Pennine hills and the vales of the north. They take their name from the high places - and from their goddess Brigantia. Many smaller peoples answer to them, and their rulers, kings and queens alike, are proud and strong.	true
+start_pos_factions_description_2120135217	In the forest-steppe of the Vorskla, red-haired and blue-eyed, the Budini hunt otter and beaver beside the wooden-walled city of Gelonus. Herodotus knew them well: when the Persian king Darius invaded Scythia, the king of the Budini stood with the Scythians.	true
+start_pos_factions_description_2120135224	Beyond the lands of every other Briton, in the mountains and glens of the far north, live the Caledones. Builders of hill-forts and herders of cattle, they would one day face the legions of Rome and never be conquered. Their name would become the name of the whole northern land: Caledonia.	true
+start_pos_factions_description_2120135230	In the mountains of northern Iberia, the Cantabri - the 'highlanders' - live free in their hill-forts and sacred woods. Savage and untameable, the Greeks and Romans called them, and their warriors sell their courage to Carthage. It would take Augustus himself ten years to subdue them.	true
+start_pos_factions_description_2120135238	Cappadocia is a high, cold land of horses and volcanic plains in the heart of Asia Minor, ruled from Mazaca by an Iranian royal house. Its kings descend from the last Persian satrap, who defied Alexander's generals, and its temples are states in themselves, ruled by priests second only to the king.	true
+start_pos_factions_description_2120135246	The Carnutes hold the middle Loire, from the bridge-town of Cenabum to Autricum in the north. In their forests lies the consecrated place where, each year, the druids of all Gaul gather to judge and to teach - the very centre of the Gallic world. A people of priests and kings, they will not easily bow to any master.	true
+start_pos_factions_description_2120135249	Around the Greek city of Olbia, at the mouth of the Bug and the Dnieper, live the Catiari - by Scythian legend descendants of Arpoxais, son of Targitaus, the first man. Herdsmen and horse-archers, they trade grain and slaves with the Greeks and take tribute from them when they can.	true
+start_pos_factions_description_2120135259	Between the Tagus and the Guadiana, in the rolling plains of the far south-west, live the Celtici - Celts who, as Pliny tells, came long ago from the Celtiberians and kept their gods, their tongue and their town names. From Ebora they push south towards the ocean coast.	true
+start_pos_factions_description_2120135263	On the coast of north-eastern Iberia, around the town of Kese - the later Tarraco - live the Cessetani, an Iberian people who mint their own coins and trade with Greeks and Carthaginians alike. Their harbour would one day become the capital of Roman Spain.	true
+start_pos_factions_description_2120135264	Between the Weser and the Elbe, in a land of forest, marsh and hill, live the Cherusci. Their nobles are ambitious and their feuds are bitter - and one of their princes would one day lure three Roman legions into the Teutoburg Forest and destroy them.	true
+start_pos_factions_description_2120135273	On the windswept peninsula of Jutland live the Cimbri, a people of the northern sea. Their grey-haired priestesses read the future in the blood of captives, and their most sacred treasure is a great bronze cauldron. One day, driven from their homes, they would march south and shake Rome to its foundations.	true
+start_pos_factions_description_2120135286	Cyprus, the island of copper and the birthplace of Aphrodite, was for centuries a land of rival city-kings, Greek and Phoenician. Ptolemy swept them away, but the old royal houses remember: here the Teucrids of Salamis rule again, with an eye on the coasts of Pamphylia.	true
+start_pos_factions_description_2120135292	Cyrene, the rich Greek city on the green plateau of Libya, has a king of its own: Magas, stepson of Ptolemy I and half-brother of the king of Egypt. He has broken with Alexandria and married a Seleucid princess. Fond of luxury and of learning, he rules the five cities of the Pentapolis and the oasis of Ammon.	true
+start_pos_factions_description_2120135299	On the steppe south-east of the Caspian, the Dahae - a confederation of three nomad peoples - graze their herds and raid the cities of the oases. One of their tribes, the Parni, would soon ride south under Arsaces and found the Parthian empire.	true
+start_pos_factions_description_2120135302	In the Neretva valley, in their stone-walled town of Daorson, live the Daorsi - Illyrians touched by Greek ways, who trade with the Greek islands and fear the Delmatae of the mountains. One day they would mint their own coins and fight for Rome with their ships.	true
+start_pos_factions_description_2120135305	In the stony uplands behind the Dalmatian coast, around their stronghold of Delminium, the Delmatae herd their flocks and bide their time. A league of Illyrian clans, they will one day break free of their kings, give their name to Dalmatia, and fight Rome for two hundred years.	true
+start_pos_factions_description_2120135309	In the green, sheep-rich land of south-west Wales live the Demetae, a quiet people beside their warlike neighbours the Silures. Their hills hold gold, their pastures hold flocks, and their name would outlast Rome itself as the kingdom of Dyfed.	true
+start_pos_factions_description_2120135318	Drangiana is the land of the Helmand and Lake Hamun, the basin later called Sistan, and its satraps also rule the burning coasts of Carmania and Gedrosia, where Alexander's army nearly died of thirst. A hard country of deserts and oases, ruled from Zranka and Harmozia.	true
+start_pos_factions_description_2120135327	At the western end of Britain, in Devon and Cornwall, the Dumnonii mine the tin that the whole Mediterranean world desires. Merchants come for it to the tidal isle of Ictis, and the Greek explorer Pytheas saw their mines with his own eyes. Their hill-forts guard the smelters and the wealth they bring.	true
+start_pos_factions_description_2120135329	Across the sea from Britain, on the eastern shore of Ireland, the Eblani hold the coast between the Boyne and the Liffey. Known to the Greeks only from a name on Ptolemy's map, they live among a patchwork of Irish peoples whose kings and heroes are the stuff of legend.	true
+start_pos_factions_description_2120135335	The Edetani hold the fertile coastal plain of eastern Iberia, from Edeta to the walled town of Arse, the Saguntum of the Romans. Iberian in tongue and script, rich and well armed, they trade with Greeks and Punics - but Arse would one day be the spark that set the Mediterranean ablaze.	true
+start_pos_factions_description_2120135341	On the right bank of the Danube, where Budapest stands today, the Eravisci hold the hill-top oppidum on Gellért Hill. A Celtic people of northern Pannonia, they would later mint their own silver and make terms with Rome rather than be crushed by it.	true
+start_pos_factions_description_2120135347	On the salt marshes of the North Sea coast, the Frisii build their homes on great earthen mounds to escape the floods. They are cattle-herders and seafarers, tough and independent, and when Rome later taxed them in ox-hides, they rose and hanged the tax-collectors.	true
+start_pos_factions_description_2120135354	South of the Atlas, on the edge of the Sahara, the Gaetuli roam with their herds and their horses. Free of every king, bound by no law, said Sallust - though the Gaetuli would say otherwise. Their horsemen are swift and countless, and their coasts give the murex for purple dye.	true
+start_pos_factions_description_2120135363	In the misty north-west of Iberia, the Gallaeci live in hundreds of stone-walled castros scattered over hills and headlands. Ruled by local chiefs, worshipping gods of war, water and the otherworld, they trade by sea from Brigantium and keep the old Atlantic ways.	true
+start_pos_factions_description_2120135370	Deep in the Sahara, in the oases of the Fezzan, the Garamantes have built a kingdom on water drawn from under the sand. Their four-horse chariots hunt the cave-dwellers of the desert, and their kings control the roads by which gold, ivory and slaves cross the great desert.	true
+start_pos_factions_description_2120135379	Gerrha, the city of salt-built houses on the Persian Gulf, is one of the richest places on earth. Its merchants carry the incense of Arabia and the goods of India by caravan and ship, and when a Seleucid king came with a fleet, they paid him in silver, frankincense and myrrh to leave them free.	true
+start_pos_factions_description_2120135394	On the lower Vistula, near the amber coast of the Baltic, live the Gutones - ruled by their kings more strictly than other northern peoples. Unknown and far away now, their name would one day become the most famous of all the barbarians: the Goths.	true
+start_pos_factions_description_2120135398	The Helvetii are a great Celtic confederation, divided into four cantons and rich in men and cattle. Hemmed in between the Rhine, the Jura and the lake of Geneva, they are restless and warlike - and one day, the whole people would set out to seek new lands in the west.	true
+start_pos_factions_description_2120135408	The Insubres are the greatest Celtic people of the Po valley, lords of Mediolanum in the fertile plain between the Ticino and the Adda. Proud heirs of the Gauls who broke the Etruscans in the north, they would twice gather the Cisalpine Celts against Rome - and welcome Hannibal over the Alps.	true
+start_pos_factions_description_2120135418	In the valleys of the Kura and the Aragvi, beneath the high Caucasus, King Pharnavaz has made Kartli a kingdom. The Georgian chronicles remember him as the first king of Iberia: the boy who lost everything, found a hidden treasure, killed the usurper Azon and raised the idol Armazi over Mtskheta.	true
+start_pos_factions_description_2120135428	In the delta of the Oxus, where the great river dies in the Aral Sea, the Chorasmians farm a garden of canals ringed by desert and guarded by fifty fortresses. Their king offered Alexander his friendship rather than his submission, and Chorasmia has stayed its own master ever since.	true
+start_pos_factions_description_2120135438	Crete is an island of a hundred quarrelling cities, and Knossos, heir of Minos, means to be first among them. Its rivals Gortyn and Lyttos will not allow it. Cretan archers are the best in the world and fight for every king who pays - when they are not fighting each other.	true
+start_pos_factions_description_2120135439	Along the shores of the Syrtis lie the Emporia - Lepcis, Thapsus, Macomades - Punic trading towns that pay Carthage a fortune in tribute and guard the caravan roads from the desert. Their people, half Phoenician and half Libyan, are rich, cautious and very good at choosing their friends.	true
+start_pos_factions_description_2120135447	The Ligures hold the mountains and rocky coasts of the north-west, from the Arno to the Rhône, with Genua as their port. Hardy herders, raiders and pirates, they hire out as mercenaries to anyone who pays - and Rome would need a century to master their valleys.	true
+start_pos_factions_description_2120135456	Between the Oder and the Vistula, beyond the Sudeten mountains, the many peoples of the Lugii share a name and a holy grove where priests in women's dress honour twin gods. A great confederation of the north, they would be remembered as ancestors of the Vandals.	true
+start_pos_factions_description_2120135474	The Minaeans are the great incense traders of Arabia. From their cities in the Jawf of Yemen their caravans carry frankincense and myrrh the length of the peninsula, and Minaean merchants live in colonies from the oasis of Dedan to the temples of Egypt and the island of Delos.	true
+start_pos_factions_description_2120135477	The Marcomanni are Suebic 'border-men' of the Main and the upper Danube lands. Warlike and ambitious, they will one day seize Bohemia from the Celtic Boii, and under King Maroboduus build the first great kingdom of the Germans - which even Rome would fear.	true
+start_pos_factions_description_2120135487	In the mountains and coasts of south-eastern Arabia - the Maka of the Persians, the Magan of the Sumerians - villages cluster around their water channels and copper mines. Arab tribes are moving in from the west, and the harbours of the coast look out over the sea road to India.	true
+start_pos_factions_description_2120135504	The Medes once ruled an empire: under Cyaxares they destroyed Assyria, and their capital Ecbatana was the seat of kings before Cyrus the Persian. Now their lands are Seleucid provinces from the Zagros to the Tigris - but the six tribes of the Medes have long memories.	true
+start_pos_factions_description_2120135508	When Alexander's empire was divided, the old Persian satrap Atropates kept northern Media for himself and refused to bow to anyone. His heirs rule it still from Ganzak by Lake Urmia - a Zoroastrian kingdom of fire temples and mountain warriors that would outlast every empire around it.	true
+start_pos_factions_description_2120135526	At the mouth of the Loire, where the river meets the Atlantic, the Namnetes keep their harbour of Portus Nemetum. Neighbours and allies of the seafaring Veneti, they live by the river and the sea - and on an island nearby, it is said, holy women keep secret rites that no man may see.	true
+start_pos_factions_description_2120135533	On the shores of the Great Syrtis, the Nasamones leave their flocks by the sea each summer and go up to the oasis of Augila to gather dates. They swear by the tombs of their most just ancestors, and they once drove the snake-charming Psylli out of their land.	true
+start_pos_factions_description_2120135548	In the eastern Alps, between the Danube and the Adriatic, the Celtic Norici rule a land of iron, salt and gold. Their steel is the finest in the world, and from their stronghold of Noreia they would build a kingdom that traded with Rome as an equal for two centuries.	true
+start_pos_factions_description_2120135556	At the western edge of the world, beyond the Pillars of Heracles, the Phoenician cities of the far west - Gadir, Tingis and Iol - trade in silver, tin and salted fish. Gadir's temple of Melqart is the richest in the West, and from its harbour sailed the explorers Hanno and Himilco.	true
+start_pos_factions_description_2120135568	Parthava - Parthia and Hyrcania - is a Seleucid satrapy on the edge of the steppe, from the Caspian forests to Hecatompylos, the city of a hundred gates. Its governors watch the nomads of the north - and one of them, Andragoras, will one day break away to rule as a king.	true
+start_pos_factions_description_2120135591	Persis is the cradle of the Persians, the land of Persepolis, Pasargadae and the tombs of the great kings. Alexander burned its palace, and the Seleucids rule it now - but its local lords, the frataraka, keep the sacred fires burning and wait for the day the Persians will rule again.	true
+start_pos_factions_description_2120135593	South of the lower Loire, around Lemonum, live the Pictones, farmers, herdsmen, miners and seafarers. Their ships ply the Atlantic coast and their lead mines at Melle give them silver. A practical people, they know how to choose their friends.	true
+start_pos_factions_description_2120135602	From the great oasis of Adummatu, the Qedarites have ruled the tribes of the North Arabian desert for six hundred years. Their kings and queens fought the Assyrians and served the Persians, and their camels carry the incense of the south to the markets of Gaza and Damascus.	true
+start_pos_factions_description_2120135612	High in the central Alps, in the valleys of the Inn, the Adige and the upper Rhine, live the Raeti - mountain peoples who write their tongue in Etruscan letters and claim, so the Romans said, that they are Etruscans driven into the mountains by the Gauls.	true
+start_pos_factions_description_2120135623	The Rugii, the 'rye-eaters', hold the southern shore of the Baltic west of the Vistula. Armed with round shields and short swords and loyal to their kings, they are a small people now - but one day they would carve a kingdom on the Danube and give birth to the man who ended the Roman Empire in the West.	true
+start_pos_factions_description_2120135629	The Sagartians are Iranian nomads of the high plateau, kin of the Persians, who fight with the lasso. They sent eight thousand horsemen with Xerxes to Greece, and once rose against Darius under a chief who claimed the blood of the Median king Cyaxares.	true
+start_pos_factions_description_2120135631	Sardis, the old capital of the Lydian kings and the Persian satraps, is the key to western Asia Minor. Here Achaeus, a son of Seleucus I himself, holds great estates and the loyalty of the Greek cities, from Ephesus to the temple-state of Pessinus. His family will one day rule Sardis as kings.	true
+start_pos_factions_description_2120135635	Out of the wreck of the great Gallic invasion of Greece, a war-host has settled where the Sava meets the Danube and built a stronghold at Singidunum. The Scordisci are Celts made in the Balkans: they raid Macedon and Thrace, and for two centuries they will be the terror of the central Balkans.	true
+start_pos_factions_description_2120135647	From Vesontio, coiled in a loop of the Doubs, the Sequani watch over the routes between the Saône, the Rhine and the Alps. Their great quarrel is with the Aedui over the river tolls of the Saône - a feud that one day will bring Germanic armies into Gaul. For now they are strong, rich and ruled by kings.	true
+start_pos_factions_description_2120135656	The Siraces are the first Sarmatians to reach the Black Sea, masters of the Kuban steppe between the Don and the Caucasus. Of all the Sarmatians they are the most touched by Greek ways, trading with the Bosporan Kingdom - but their mailed horsemen are as deadly as any on the steppe.	true
+start_pos_factions_description_2120135667	Far to the north-east of Scythia, beyond a desert seven days wide, live the Thyssagetae - a great people unlike any other, Herodotus said, who live by the chase in the forests at the southern end of the Ural mountains. Four rivers flow from their land to the Maeotis.	true
+start_pos_factions_description_2120135669	Trapezus, the 'table' city on its flat-topped hill, is a Greek outpost on the far eastern shore of the Black Sea, founded by Sinope. Behind it rise the mountains of the Colchians and the Chalybes, the iron-workers; before it lies the sea road home. Here Xenophon's Ten Thousand first saw Greek walls again.	true
+start_pos_factions_description_2120135673	On the Moselle, at the edge of the dark Ardennes, live the Treveri, a Belgic people who boast of Germanic ancestors and field the finest cavalry in Gaul. Their nobles are rich, their clients many, and their great men are forever contending for the first place among them.	true
+start_pos_factions_description_2120135678	The Triballi are an ancient Thracian people of the Morava and the Danube, famous fighters who once beat Philip of Macedon. Now Gallic invaders have swept through their land, and a new, mixed people of Thracians and Celts holds Navissos and the valleys around it.	true
+start_pos_factions_description_2120135683	In the rich valley of the Baetis, heirs of fabled Tartessos, the Turdetani are the most civilised people of Iberia - so Strabo said - with ancient laws written in verse and poems of their own. Their soil is fertile, their hills are full of silver, and every power of the sea covets their land.	true
+start_pos_factions_description_2120135701	The Veneti of the northern Adriatic are famed through the Greek world for their horses. From Patavium and Ateste they rule the plains and lagoons at the head of the sea, write their own tongue, and stand firm against the Gauls - even a Spartan prince who sailed up their rivers learned to fear them.	true
+start_pos_factions_description_2120135703	At the head of the Gironde, where the Garonne opens to the Atlantic, lies Burdigala, the trading place of the Bituriges Vivisci. Kin in name to the great Bituriges of central Gaul, they hold a coast of marsh, pine and river-mouth and a harbour through which the trade of the ocean passes.	true
+start_pos_factions_description_2120135705	The Volcae Tectosages hold Tolosa and the gateway between the Atlantic and the Mediterranean. Their kin are everywhere: on the Danube, among the Gauls who sacked the shrines of Greece, and even in far-off Asia, where Tectosages have just settled as conquerors. Their temples are said to hide fabulous gold.	true
+start_pos_factions_description_2120135787	Rhodes is the great free city of the Aegean, mistress of the sea-lanes between Greece, Egypt and Asia. It defied Demetrius the Besieger for a year, sold his siege engines, and with the money raised the Colossus of the sun god over its harbour. 'If we have ten Rhodians, we have ten ships.'	true
+names_name_2147319554	Pulenas	true
+names_name_2147319567	Tulumnes	true
+names_name_2147319574	Spurinna	true
+names_name_2147319751	Zipoetes	true
+names_name_2147319774	Ziaelas	true
+names_name_2147319788	Prusias	true
+names_name_2147319866	Boteiras	true
+names_name_2147319875	Doedalses	true
+names_name_2147320023	Ariaramnes	true
+names_name_2147320063	Ariarathes	true
+names_name_2147320072	Holophernes	true
+names_name_2147320136	Orophernes	true
+names_name_2147320139	Nikokles	true
+names_name_2147320155	Pnytagoras	true
+names_name_2147320162	Pasikrates	true
+names_name_2147320182	Androkles	true
+names_name_2147320201	Kydas	true
+names_name_2147320208	Epimenides	true
+names_name_2147320239	Lasthenes	true
+names_name_2147320249	Panares	true
+names_name_2147320268	Achaios	true
+names_name_2147320278	Andromachus	true
+names_name_2147320296	Megabyzos	true
+names_name_2147320300	Timesilaos	true
+names_name_2147320326	Hekataios	true
+names_name_2147320344	Kleandros	true
+names_name_2147320372	Polyaratos	true
+names_name_2147320411	Agathostratos	true
+names_name_2147320416	Gorgon	true
+names_name_2147320444	Archelas	true
+names_name_2147320462	Nikasylos	true
+names_name_2147321719	Ditizele	true
+names_name_2147321748	Kleoboule	true
+names_name_2147322325	Valetiacos	true
+names_name_2147322336	Eporedorix	true
+names_name_2147322375	Eppo	true
+names_name_2147322417	Clondicos	true
+names_name_2147322434	Teutagonos	true
+names_name_2147322495	Cotto	true
+names_name_2147322512	Deldo	true
+names_name_2147322603	Bato	true
+names_name_2147322649	Pinnes	true
+names_name_2147322655	Venutios	true
+names_name_2147322656	Vellocatos	true
+names_name_2147322668	Uepogenos	true
+names_name_2147322671	Argentocoxos	true
+names_name_2147322674	Corocotta	true
+names_name_2147322687	Laros	true
+names_name_2147322696	Elkesovix	true
+names_name_2147322700	Cotuatos	true
+names_name_2147322710	Conconnetodumnos	true
+names_name_2147322737	Ambollos	true
+names_name_2147322746	Doquiros	true
+names_name_2147322762	Indibilis	true
+names_name_2147322777	Mandonios	true
+names_name_2147322784	Edeco	true
+names_name_2147322810	Abudos	true
+names_name_2147322816	Matumaros	true
+names_name_2147322826	Florus	true
+names_name_2147322880	Nicer	true
+names_name_2147322891	Clutosios	true
+names_name_2147322900	Ladronos	true
+names_name_2147322903	Ancetos	true
+names_name_2147322913	Medamos	true
+names_name_2147322915	Nammeios	true
+names_name_2147322952	Verucloetios	true
+names_name_2147322996	Viridomaros	true
+names_name_2147323000	Bellovesos	true
+names_name_2147323014	Britomaros	true
+names_name_2147323021	Aneroestes	true
+names_name_2147323032	Voccio	true
+names_name_2147323056	Cincibilos	true
+names_name_2147323072	Dumnacos	true
+names_name_2147323081	Raetos	true
+names_name_2147323086	Bathanatos	true
+names_name_2147323100	Cerethrios	true
+names_name_2147323106	Syrmos	true
+names_name_2147323172	Hales	true
+names_name_2147323205	Utta	true
+names_name_2147323215	Tatta	true
+names_name_2147323222	Cartimandua	true
+names_name_2147323236	Apana	true
+names_name_2147323244	Venedotia	true
+names_name_2147323248	Ansa	true
+names_name_2147323268	Tilezipta	true
+names_name_2147323272	Ziais	true
+names_name_2147323920	Culchas	true
+names_name_2147323923	Arganthonios	true
+names_name_2147323959	Zoskales	true
+names_name_2147323980	Rabah	true
+names_name_2147324015	Laman	true
+names_name_2147324020	Nasamon	true
+names_name_2147324021	Waaran	true
+names_name_2147324024	Radiam	true
+names_name_2147324026	Magas	true
+names_name_2147324028	Philippos	true
+names_name_2147324044	Mazaces	true
+names_name_2147324450	Ecdelos	true
+names_name_2147324464	Demophanes	true
+names_name_2147324469	Iarbas	true
+names_name_2147324498	Tacfarinas	true
+names_name_2147324502	Amphithemis	true
+names_name_2147324565	Yaraat	true
+names_name_2147324594	Apama	true
+names_name_2147324636	Tabiry	true
+names_name_2147324652	Naratos	true
+names_name_2147324683	Megasthenes	true
+names_name_2147324690	Barsaentes	true
+names_name_2147324705	Zober	true
+names_name_2147324710	Oroezes	true
+names_name_2147324714	Cosis	true
+names_name_2147324718	Satibarzanes	true
+names_name_2147324726	Bessus	true
+names_name_2147324732	Stasanor	true
+names_name_2147324740	Spitamenes	true
+names_name_2147324753	Stasandros	true
+names_name_2147324754	Vivana	true
+names_name_2147324764	Phrada	true
+names_name_2147324772	Pharnavaz	true
+names_name_2147324774	Mirvan	true
+names_name_2147324785	Saurmag	true
+names_name_2147324793	Samara	true
+names_name_2147324797	Kuji	true
+names_name_2147324807	Azo	true
+names_name_2147324814	Phraortes	true
+names_name_2147324819	Astyages	true
+names_name_2147324823	Arbaces	true
+names_name_2147324832	Harpagus	true
+names_name_2147324836	Deioces	true
+names_name_2147324846	Artabazanes	true
+names_name_2147324856	Atropates	true
+names_name_2147324864	Andragoras	true
+names_name_2147324874	Phrataphernes	true
+names_name_2147324880	Vahshuvar	true
+names_name_2147324890	Nikanor	true
+names_name_2147324902	Baydad	true
+names_name_2147324907	Baykard	true
+names_name_2147324911	Ardaxshir	true
+names_name_2147324914	Vahbarz	true
+names_name_2147324930	Arsames	true
+names_name_2147324939	Hystaspes	true
+names_name_2147324940	Vahumisa	true
+names_name_2147325322	Sophytes	true
+names_name_2147330627	Ramtha	true
+names_name_2147330635	Larthia	true
+names_name_2147331321	Baga	true
+names_name_2147331729	Abdmelqart	true
+names_name_2147332949	Segimer	true
+names_name_2147332951	Arminius	true
+names_name_2147332960	Inguiomer	true
+names_name_2147332961	Segestes	true
+names_name_2147332964	Flavus	true
+names_name_2147332966	Teutobod	true
+names_name_2147332967	Gaesatos	true
+names_name_2147332974	Verritus	true
+names_name_2147332981	Malorix	true
+names_name_2147332987	Cruptorix	true
+names_name_2147332996	Berig	true
+names_name_2147333008	Semno	true
+names_name_2147333016	Tudrus	true
+names_name_2147333020	Maroboduus	true
+names_name_2147333027	Catualda	true
+names_name_2147333031	Vannius	true
+names_name_2147333041	Ballomar	true
+names_name_2147333044	Flaccitheus	true
+names_name_2147333050	Feletheus	true
+names_name_2147333055	Eraric	true
+names_name_2147334887	Thusnelda	true
+names_name_2147334892	Giso	true
+names_name_2147335781	Gelonos	true
+names_name_2147335823	Scopasis	true
+names_name_2147335987	Pharasmanes	true
+names_name_2147336387	Ariamenes	true
+names_name_2147336434	Artabanus	true
+names_name_2147343009	Sibyrtius	true
+names_name_2147343100	Luxinios	true
+names_name_2147343133	Attenes	true
+names_name_2147343141	Antenor	true
+names_name_2147343189	Pylaemenes	true
+names_name_2147343203	Copillos	true
+names_name_2147343204	Bitos	true
+names_name_2147344507	Dromichaetes	true
+names_name_2147347610	Zabibe	true
+names_name_2147347660	Harithat	true
+names_name_2147347681	Abyatha	true
+names_name_2147347690	Taymallat	true
+names_name_2147347707	Ilyafa	true
+names_name_2147347717	Haniam	true
+names_name_2147347720	Zaydil	true
+names_name_2147347724	Qaynu	true
+names_name_2147347770	Abiel	true
+names_name_2147348020	Geshem	true
+names_name_2147348027	Shahr	true
+names_name_2147348655	Aule	true
+names_name_2147348665	Larth	true
+names_name_2147348681	Velthur	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_female_rom_Easternhereditary_monarchyrom_gerrhaea	Malika	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_rom_Easternhereditary_monarchyrom_kush	Qore	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_female_rom_Easternhereditary_monarchyrom_kush	Kandake	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_rom_Easternhereditary_monarchyrom_masaesyli	Agellid	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_female_rom_Easternhereditary_monarchyrom_mascat	Malika	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_rom_Easternhereditary_monarchyrom_nabatea	Malik	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_female_rom_Easternhereditary_monarchyrom_nabatea	Malika	true
+culture_subculture_politics_government_types_on_screen_name_faction_leader_female_rom_Easternhereditary_monarchyrom_qidri	Malika	true
+effects_description_3c_tech_military_desert_attrition_immunity	Protected from the hardships of the land	true
+faction_groups_description_localised_rom_faction_group_punic	Long before Carthage rose to empire, Phoenicians from Tyre planted cities at the edge of the known world: Gadir beyond the Pillars of Heracles, Tingis among the Mauri, and the Emporia of the Syrtis. Rich in silver, tin and salted fish, they are the western half of the Punic world.	true
+faction_groups_description_localised_rom_faction_group_celtic	From the Po valley to the Danube and the Balkans, Celtic peoples have carved out new homelands in the last two centuries: the Insubres and Veneti's neighbours in Italy, the Norici of the Alps, the Scordisci and Eravisci of the Danube. Bold, restless and rich in iron and gold, they are the masters of the middle of Europe.	true
+faction_groups_name_localised_rom_faction_group_punic	Punic West	true
+faction_groups_name_localised_rom_faction_group_celtic	Celtic Peoples	true
+faction_groups_description_localised_rom_faction_group_etruscan	The Etruscans were the first great civilisation of Italy, a league of twelve rich cities whose kings, priests and painted tombs shaped early Rome itself. Their power is waning, but Etruria remembers when it ruled from the Po to Campania.	true
+faction_groups_name_localised_rom_faction_group_etruscan	Etruscans	true
+faction_groups_description_localised_rom_faction_group_arabian	The kingdoms of Arabia grow rich on the incense road: the Minaeans of the Jawf, the merchants of Gerrha on the Gulf, the Qedarites of the northern desert and the coast-lands of Maka. Their camels and ships carry frankincense, myrrh and the goods of India to every market of the ancient world.	true
+faction_groups_name_localised_rom_faction_group_african	African Peoples	true
+faction_groups_description_localised_rom_faction_group_african	Beyond the Punic and Greek cities of the coast lie the Berber peoples of the desert's edge - the Gaetuli, the Nasamones, the Garamantes with their oasis kingdom in the Sahara - and, far to the south-east, the highland realm that would become Aksum.	true

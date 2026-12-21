@@ -1,0 +1,38 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_trade_buildings.loc		
+building_culture_variants_name_jug_emporium_1rom_Roman	Luxury Emporium	true
+building_culture_variants_name_jug_emporium_2rom_Roman	Great Emporium	true
+building_culture_variants_name_jug_emporium_3rom_Roman	Emporium of Nations	true
+building_culture_variants_name_jug_emporium_1rom_Hellenistic	Luxury Emporion	true
+building_culture_variants_name_jug_emporium_2rom_Hellenistic	Great Emporion	true
+building_culture_variants_name_jug_emporium_3rom_Hellenistic	Emporion of Nations	true
+building_culture_variants_name_jug_emporium_1rom_Eastern	Luxury Bazaar	true
+building_culture_variants_name_jug_emporium_2rom_Eastern	Caravanserai	true
+building_culture_variants_name_jug_emporium_3rom_Eastern	Royal Caravanserai	true
+building_culture_variants_name_jug_emporium_1rom_Barbarian	Trading Post	true
+building_culture_variants_name_jug_emporium_2rom_Barbarian	Trade Hall	true
+building_culture_variants_name_jug_emporium_3rom_Barbarian	Great Trade Hall	true
+building_culture_variants_name_jug_foreign_quarter_1rom_Roman	Foreign Quarter	true
+building_culture_variants_name_jug_foreign_quarter_2rom_Roman	Embassy	true
+building_culture_variants_name_jug_foreign_quarter_1rom_Hellenistic	Foreign Quarter	true
+building_culture_variants_name_jug_foreign_quarter_2rom_Hellenistic	Embassy	true
+building_culture_variants_name_jug_foreign_quarter_1rom_Eastern	Foreign Quarter	true
+building_culture_variants_name_jug_foreign_quarter_2rom_Eastern	Embassy	true
+building_culture_variants_name_jug_foreign_quarter_1rom_Barbarian	Guest Hall	true
+building_culture_variants_name_jug_foreign_quarter_2rom_Barbarian	Hall of Envoys	true
+building_chains_chain_tooltip_jug_emporium	Emporium	true
+building_chains_encyclopedia_name_jug_emporium	Emporium	true
+building_chains_encyclopedia_description_jug_emporium	The emporium chain lets a faction sell the luxuries its trade partners send. It raises the value of every trade agreement and brings order, growth and a little learning to the provincial capital.	true
+building_chains_chain_tooltip_jug_foreign_quarter	Foreign Quarter	true
+building_chains_encyclopedia_name_jug_foreign_quarter	Foreign Quarter	true
+building_chains_encyclopedia_description_jug_foreign_quarter	The foreign quarter chain gives strangers a home in the provincial capital. It raises public order, softens the unrest caused by foreign cultures and, as an embassy, improves relations with every faction.	true
+building_short_description_texts_short_description_jug_emporium_rom_short	Wine, glass, silk and spices from every friendly shore.	true
+building_short_description_texts_short_description_jug_emporium_hel_short	Merchants from every friendly harbour show their wares here.	true
+building_short_description_texts_short_description_jug_emporium_east_short	Caravans from friendly kingdoms unload their treasures here.	true
+building_short_description_texts_short_description_jug_emporium_barb_short	Foreign traders bring wine, bronze and fine cloth for amber and furs.	true
+building_short_description_texts_short_description_jug_foreign_quarter_rom_short	Foreign merchants and envoys live here under the protection of the city.	true
+building_short_description_texts_short_description_jug_foreign_quarter_hel_short	Here the proxenos looks after the guests of the city.	true
+building_short_description_texts_short_description_jug_foreign_quarter_east_short	Envoys of distant kings are lodged here with honour.	true
+building_short_description_texts_short_description_jug_foreign_quarter_barb_short	A guest under our roof is sacred, whatever his tongue.	true
+building_flavour_texts_flavour_jug_emporium_flavour	Imported luxuries change a city. Wine and spices fill the taverns, dyed cloth and glass fill the houses of the rich, and the people grow used to good things. An emporium gathers what trade partners send and sells it on. The more friends a state trades with, the more it earns from every agreement, and the calmer and busier its capital becomes.	true
+building_flavour_texts_flavour_jug_foreign_quarter_flavour	Every great city has its strangers: traders who stay for a season, exiles, envoys and their households. Given a quarter of their own, with their own shrines and customs, they keep the peace and bring news and goods from home. Locals of other cultures see that they too have a place under this rule. An embassy goes further, and other rulers hear well of us.	true

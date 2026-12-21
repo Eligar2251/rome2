@@ -1,0 +1,5 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_world.loc		
+uied_component_texts_localised_string_jugness_world_Tooltip_01	The Known World||Hover here in campaign for a report on the known world; click to turn the page.	true
+uied_component_texts_localised_string_jugness_world_button_NewState_Text_01	The Known World	true
+random_localisation_strings_string_episodic_restriction	Local Troops limit reached: you can field 5 Local Troops for each province capital you hold. Take another province capital to raise more.	true

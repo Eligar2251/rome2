@@ -1,0 +1,50 @@
+key	text	tooltip
+#Loc;1;text/db/0_jugness_court.loc		
+effect_bundles_localised_title_jugness_cr5_expense	Cost of the Court	true
+effect_bundles_localised_description_jugness_cr5_expense	Feasts, gifts, golden wreaths and quiet purses of silver are paid for from our taxes.	true
+effect_bundles_localised_title_jugness_cr5_goodwill	Friends at Court	true
+effect_bundles_localised_description_jugness_cr5_goodwill	A royal wedding or an act of mercy is spoken of in every palace. Foreign courts think better of us.	true
+effect_bundles_localised_title_jugness_cr5_disgrace	Dishonoured	true
+effect_bundles_localised_description_jugness_cr5_disgrace	Kin betrayed, plots laid bare or a ward's blood have stained our name. Foreign courts trust us less, and our nobles mutter.	true
+effect_bundles_localised_title_jugness_cr5_intrigue	Foreign Intrigue	true
+effect_bundles_localised_description_jugness_cr5_intrigue	Foreign agents whisper in the markets and fill the purses of the nobles. Taxes go unpaid, officials steal and great families waver.	true
+effect_bundles_localised_title_jugness_cr5_unrest	Agitators in the Cities	true
+effect_bundles_localised_description_jugness_cr5_unrest	Foreign agents stir the mob in every market. Order breaks down and the tax collectors go home empty-handed.	true
+effect_bundles_localised_title_jugness_cr5_shaken	A Child Slain	true
+effect_bundles_localised_description_jugness_cr5_shaken	A child of our house was put to death at a foreign court. Our soldiers have lost heart and our cities grieve.	true
+incidents_localised_title_jugness_cv3_wedding	A Royal Wedding	true
+incidents_localised_description_jugness_cv3_wedding	Torches line the road as the bride's procession reaches our capital, and the priests read good omens. While the marriage holds, their house is very friendly to us for 20 turns; all courts give us +10 relations for 6 turns, and the feasts cost 5 percent of our taxes for 6 turns.	true
+incidents_localised_title_jugness_cv3_marriage_refused	A Proposal Refused	true
+incidents_localised_description_jugness_cv3_marriage_refused	Our envoys return with fine words and empty hands. Nothing is lost, but we cannot ask that house again for 10 turns.	true
+incidents_localised_title_jugness_cv3_gifts	Gifts Graciously Received	true
+incidents_localised_description_jugness_cv3_gifts	Silver, fine horses and Tyrian purple are laid before a foreign throne. Their house is friendly to us for 6 turns; our taxes fall 5 percent for 6 turns.	true
+incidents_localised_title_jugness_cv3_honour	An Honour Bestowed	true
+incidents_localised_description_jugness_cv3_honour	Before the assembled court, a foreign ruler receives our golden wreath. Their house is friendly to us for 10 turns; the feasts cost 5 percent of our taxes for 6 turns.	true
+incidents_localised_title_jugness_cv3_ward_arrives	A Ward Arrives	true
+incidents_localised_description_jugness_cv3_ward_arrives	A child of a foreign royal house enters our palace with tutors and guards. Their house stays friendly to us while the child lives here, up to 20 turns. If they betray us, the child is ours to judge.	true
+incidents_localised_title_jugness_cv3_ward_betrayed	A Ward Betrayed	true
+incidents_localised_description_jugness_cv3_ward_betrayed	The house whose child we raise has declared war on us, and every eye turns to our throne. Decide the ward's fate in the Court within 3 turns: death or mercy.	true
+incidents_localised_title_jugness_cv3_ward_executed	Blood for Betrayal	true
+incidents_localised_description_jugness_cv3_ward_executed	The ward of a faithless house has been put to death. Their armies lose 6 morale and their cities 3 order for 5 turns; all courts give us -15 relations for 15 turns.	true
+incidents_localised_title_jugness_cv3_ward_released	Mercy Shown	true
+incidents_localised_description_jugness_cv3_ward_released	The ward of a faithless house is sent home unharmed. Poets speak of our mercy: +10 relations with all courts for 10 turns.	true
+incidents_localised_title_jugness_cv3_plot_unrest	The Cities Stir	true
+incidents_localised_description_jugness_cv3_plot_unrest	Our agents have done their work: rumours run through a rival's markets and tax collectors are stoned. Their public order falls 4 and their taxes 5 percent for 5 turns.	true
+incidents_localised_title_jugness_cv3_plot_nobles	Nobles Bought	true
+incidents_localised_description_jugness_cv3_plot_nobles	Our gold has found its way into many purses, and a rival's nobles now serve two masters. Their taxes fall 10 percent and corruption rises for 5 turns.	true
+incidents_localised_title_jugness_cv3_plot_failed	The Plot Comes to Nothing	true
+incidents_localised_description_jugness_cv3_plot_failed	Our agents slip home with nothing to show, and no one knows whose hand was behind it. The wages are spent; nothing else comes of it.	true
+incidents_localised_title_jugness_cv3_plot_caught	Conspirators Caught	true
+incidents_localised_description_jugness_cv3_plot_caught	Our agents were seized and put to the question, and they talked. Their house is hostile to us for 15 turns, and all courts give us -15 relations for 15 turns.	true
+incidents_localised_title_jugness_cv3_kinslayer	Kinslayer	true
+incidents_localised_description_jugness_cv3_kinslayer	We have raised the spear against our own kin by marriage, and the world says our oaths mean nothing. Relations with all courts -15 for 15 turns; marriages are harder for 40 turns.	true
+incidents_localised_title_jugness_cv3_union	A Union of Crowns	true
+incidents_localised_description_jugness_cv3_union	The ruler of our kin by marriage has died without a better heir. By right of blood, all their lands pass to our house.	true
+incidents_localised_title_jugness_cv3_claim	A Claim by Blood	true
+incidents_localised_description_jugness_cv3_claim	The ruler of our kin by marriage has died. By right of blood we hold a claim to that throne for 30 turns; a war to press it will not brand us kinslayers.	true
+uied_component_texts_localised_string_jugct_open_button_Tooltip_01	The Court||Royal marriages, gifts, wreaths and wards, and the quiet work of spies.	true
+ui_component_localisation_localised_string_jugct_open_button_Tooltip_01	The Court||Royal marriages, gifts, wreaths and wards, and the quiet work of spies.	true
+uied_component_texts_localised_string_jugct_close_button_Tooltip_01	Close	true
+ui_component_localisation_localised_string_jugct_close_button_Tooltip_01	Close	true
+uied_component_texts_localised_string_jugct_accept_button_Tooltip_01	Accept	true
+ui_component_localisation_localised_string_jugct_accept_button_Tooltip_01	Accept	true

@@ -1,0 +1,620 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_dispatches.loc		
+effect_bundles_localised_title_jugness_fest_saturnalia	Saturnalia	true
+effect_bundles_localised_description_jugness_fest_saturnalia	In the cold of December the Romans honour Saturn. Work stops, gifts are exchanged, and for a few days masters wait on their slaves at table. While the festival lasts: public order +3 in all provinces.	true
+incidents_localised_title_jugness_fest_inc_saturnalia	Saturnalia	true
+incidents_localised_description_jugness_fest_inc_saturnalia	In the cold of December the Romans honour Saturn. Work stops, gifts are exchanged, and for a few days masters wait on their slaves at table. While the festival lasts: public order +3 in all provinces.	true
+effect_bundles_localised_title_jugness_fest_dionysia	The Dionysia	true
+effect_bundles_localised_description_jugness_fest_dionysia	Spring brings the festival of Dionysus. Processions fill the streets and the theatres stage new tragedies and comedies before the whole city. While the festival lasts: public order +2 in all provinces, growth +2 in all provinces.	true
+incidents_localised_title_jugness_fest_inc_dionysia	The Dionysia	true
+incidents_localised_description_jugness_fest_inc_dionysia	Spring brings the festival of Dionysus. Processions fill the streets and the theatres stage new tragedies and comedies before the whole city. While the festival lasts: public order +2 in all provinces, growth +2 in all provinces.	true
+effect_bundles_localised_title_jugness_fest_wepet	The Nile Flood	true
+effect_bundles_localised_description_jugness_fest_wepet	The Nile rises and the year begins anew. Egypt feasts for the flood that waters its fields, and the king gives thanks to the gods of the river. While the festival lasts: growth +3 in all provinces.	true
+incidents_localised_title_jugness_fest_inc_wepet	The Nile Flood	true
+incidents_localised_description_jugness_fest_inc_wepet	The Nile rises and the year begins anew. Egypt feasts for the flood that waters its fields, and the king gives thanks to the gods of the river. While the festival lasts: growth +3 in all provinces.	true
+effect_bundles_localised_title_jugness_fest_melqart	Awakening of Melqart	true
+effect_bundles_localised_description_jugness_fest_melqart	Each spring the Phoenician cities celebrate the awakening of Melqart, lord of Tyre. Carthage sends its yearly gifts to his temple in the mother city. While the festival lasts: public order +2 in all provinces, growth +1 in all provinces.	true
+incidents_localised_title_jugness_fest_inc_melqart	Awakening of Melqart	true
+incidents_localised_description_jugness_fest_inc_melqart	Each spring the Phoenician cities celebrate the awakening of Melqart, lord of Tyre. Carthage sends its yearly gifts to his temple in the mother city. While the festival lasts: public order +2 in all provinces, growth +1 in all provinces.	true
+effect_bundles_localised_title_jugness_fest_nowruz	Nowruz	true
+effect_bundles_localised_description_jugness_fest_nowruz	At the spring equinox the lands of the old Persian empire greet the new year with fires, feasting and gifts to the king, as in the days of the Achaemenids. While the festival lasts: public order +2 in all provinces, growth +2 in all provinces.	true
+incidents_localised_title_jugness_fest_inc_nowruz	Nowruz	true
+incidents_localised_description_jugness_fest_inc_nowruz	At the spring equinox the lands of the old Persian empire greet the new year with fires, feasting and gifts to the king, as in the days of the Achaemenids. While the festival lasts: public order +2 in all provinces, growth +2 in all provinces.	true
+effect_bundles_localised_title_jugness_fest_samhain	Samhain	true
+effect_bundles_localised_description_jugness_fest_samhain	The herds come in from the summer pastures and the dark half of the year begins. The tribes gather for the great feast, when the world of the dead lies close. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+incidents_localised_title_jugness_fest_inc_samhain	Samhain	true
+incidents_localised_description_jugness_fest_inc_samhain	The herds come in from the summer pastures and the dark half of the year begins. The tribes gather for the great feast, when the world of the dead lies close. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+effect_bundles_localised_title_jugness_fest_lugus	Feast of Lugus	true
+effect_bundles_localised_description_jugness_fest_lugus	At the height of summer the Celtiberians honour Lugus, the bright god whose name is carved on their sacred rocks, with gatherings, games and offerings. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+incidents_localised_title_jugness_fest_inc_lugus	Feast of Lugus	true
+incidents_localised_description_jugness_fest_inc_lugus	At the height of summer the Celtiberians honour Lugus, the bright god whose name is carved on their sacred rocks, with gatherings, games and offerings. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+effect_bundles_localised_title_jugness_fest_nerthus	Procession of Nerthus	true
+effect_bundles_localised_description_jugness_fest_nerthus	The goddess Nerthus travels among the tribes in her covered wagon. Wherever she goes, weapons are put away and there is peace and feasting, as Tacitus tells. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+incidents_localised_title_jugness_fest_inc_nerthus	Procession of Nerthus	true
+incidents_localised_description_jugness_fest_inc_nerthus	The goddess Nerthus travels among the tribes in her covered wagon. Wherever she goes, weapons are put away and there is peace and feasting, as Tacitus tells. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+effect_bundles_localised_title_jugness_fest_zalmoxis	Rites of Zalmoxis	true
+effect_bundles_localised_description_jugness_fest_zalmoxis	The Getae and Thracians honour Zalmoxis, who promised that the brave never truly die. Herodotus wrote of the messengers they sent to him. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+incidents_localised_title_jugness_fest_inc_zalmoxis	Rites of Zalmoxis	true
+incidents_localised_description_jugness_fest_inc_zalmoxis	The Getae and Thracians honour Zalmoxis, who promised that the brave never truly die. Herodotus wrote of the messengers they sent to him. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+effect_bundles_localised_title_jugness_fest_bowl	Feast of the Bowl	true
+effect_bundles_localised_description_jugness_fest_bowl	Once a year each chief mixes a great bowl of wine, and only the warriors who have slain an enemy may drink from it, as Herodotus tells of the Scythians. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+incidents_localised_title_jugness_fest_inc_bowl	Feast of the Bowl	true
+incidents_localised_description_jugness_fest_inc_bowl	Once a year each chief mixes a great bowl of wine, and only the warriors who have slain an enemy may drink from it, as Herodotus tells of the Scythians. While the festival lasts: public order +2 in all provinces, morale +3 for all armies.	true
+effect_bundles_localised_title_jugness_fest_harvest	Harvest Feast	true
+effect_bundles_localised_description_jugness_fest_harvest	The harvest is gathered in. The people give thanks to their gods with offerings, music and feasting that go on for days. While the festival lasts: growth +2 in all provinces, public order +1 in all provinces.	true
+incidents_localised_title_jugness_fest_inc_harvest	Harvest Feast	true
+incidents_localised_description_jugness_fest_inc_harvest	The harvest is gathered in. The people give thanks to their gods with offerings, music and feasting that go on for days. While the festival lasts: growth +2 in all provinces, public order +1 in all provinces.	true
+effect_bundles_localised_title_jugness_mercy_clement	Clement Conqueror	true
+effect_bundles_localised_description_jugness_mercy_clement	Our name for mercy has spread. Cities we spared speak well of us, and other rulers find us easier to trust. Other factions think better of us, and public order is +1 in all provinces, while our name for mercy holds.	true
+incidents_localised_title_jugness_mercy_inc_clement	Clement Conqueror	true
+incidents_localised_description_jugness_mercy_inc_clement	Our name for mercy has spread. Cities we spared speak well of us, and other rulers find us easier to trust. Other factions think better of us, and public order is +1 in all provinces, while our name for mercy holds.	true
+effect_bundles_localised_title_jugness_mercy_feared	Feared Conqueror	true
+effect_bundles_localised_description_jugness_mercy_feared	Our name is spoken with fear. Sacked and burned cities are a warning to all who would resist, and our soldiers march with the confidence of men who have never been denied. Other factions trust us less, our armies have 5 more morale, and public order is +1 in all provinces, while we are feared.	true
+incidents_localised_title_jugness_mercy_inc_feared	Feared Conqueror	true
+incidents_localised_description_jugness_mercy_inc_feared	Our name is spoken with fear. Sacked and burned cities are a warning to all who would resist, and our soldiers march with the confidence of men who have never been denied. Other factions trust us less, our armies have 5 more morale, and public order is +1 in all provinces, while we are feared.	true
+incidents_localised_title_jugness_mercy_inc_lost_clement	Mercy Forgotten	true
+incidents_localised_description_jugness_mercy_inc_lost_clement	Our recent deeds have undone our name for mercy. We are no longer known as a clement conqueror.	true
+incidents_localised_title_jugness_mercy_inc_lost_feared	Fear Fades	true
+incidents_localised_description_jugness_mercy_inc_lost_feared	Time and better deeds have softened our name. We are no longer known as a feared conqueror.	true
+effect_bundles_localised_title_jugness_succession	Mourning and Intrigue	true
+effect_bundles_localised_description_jugness_succession	The court wears black, but behind the mourning the great families are already bargaining for power. Public order -3 in all provinces.	true
+effect_bundles_localised_title_jugness_succession_1	Mourning and Intrigue	true
+effect_bundles_localised_description_jugness_succession_1	The court wears black, but behind the mourning the great families are already bargaining for power. Public order -3 in all provinces.	true
+incidents_localised_title_jugness_succession_inc_player_1	The Pyre Burns Low	true
+incidents_localised_description_jugness_succession_inc_player_1	The pyre has burned low and the ashes are gathered. Our new leader must still win over the nobles, the army and the people, and until then the provinces are restless. Public order -3 in all provinces for 5 turns.	true
+effect_bundles_localised_title_jugness_succession_2	Power Changes Hands	true
+effect_bundles_localised_description_jugness_succession_2	Power has passed to new hands, and old rivals test them at every turn. Public order -3 in all provinces.	true
+incidents_localised_title_jugness_succession_inc_player_2	Power Changes Hands	true
+incidents_localised_description_jugness_succession_inc_player_2	Our leader is gone and power passes to new hands. Old rivals and ambitious kinsmen test the heir at every turn, and the provinces wait to see who will truly rule. Public order -3 in all provinces for 5 turns.	true
+effect_bundles_localised_title_jugness_succession_3	An Untested Heir	true
+effect_bundles_localised_description_jugness_succession_3	The realm has a new leader no one has yet seen tested. Until the heir proves strong, men do as they please. Public order -3 in all provinces.	true
+incidents_localised_title_jugness_succession_inc_player_3	Funeral Games	true
+incidents_localised_description_jugness_succession_inc_player_3	We bury our leader with games and sacrifices worthy of the dead. But while the crowds cheer, ambitious men plot, and order in the provinces slips. Public order -3 in all provinces for 5 turns.	true
+incidents_localised_title_jugness_disp_fallen_rome	Roma Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_rome	News spreads along the roads and sea lanes: Roma, the heart of Rome, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_rome	Rome Retakes Roma	true
+incidents_localised_description_jugness_disp_retaken_rome	Against the odds, Rome has won back Roma, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_rome	Rome: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_rome	Black banners hang over Roma. The leader of Rome has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_rome	Rome: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_rome	Messengers report that Rome has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_rome	Rome: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_rome	Rome honours its dead leader with funeral games at Roma. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_rome	Roma Under Siege	true
+incidents_localised_description_jugness_disp_siege_rome	Riders bring word that Roma, the heart of Rome, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_fallen_carthage	Carthago Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_carthage	News spreads along the roads and sea lanes: Carthago, the heart of Carthage, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_carthage	Carthage Retakes Carthago	true
+incidents_localised_description_jugness_disp_retaken_carthage	Against the odds, Carthage has won back Carthago, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_carthage	Carthage: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_carthage	Black banners hang over Carthago. The leader of Carthage has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_carthage	Carthage: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_carthage	Messengers report that Carthage has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_carthage	Carthage: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_carthage	Carthage honours its dead leader with funeral games at Carthago. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_carthage	Carthago Under Siege	true
+incidents_localised_description_jugness_disp_siege_carthage	Riders bring word that Carthago, the heart of Carthage, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_fallen_macedon	Pella Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_macedon	News spreads along the roads and sea lanes: Pella, the heart of Macedon, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_macedon	Macedon Retakes Pella	true
+incidents_localised_description_jugness_disp_retaken_macedon	Against the odds, Macedon has won back Pella, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_macedon	Macedon: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_macedon	Black banners hang over Pella. The leader of Macedon has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_macedon	Macedon: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_macedon	Messengers report that Macedon has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_macedon	Macedon: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_macedon	Macedon honours its dead leader with funeral games at Pella. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_macedon	Pella Under Siege	true
+incidents_localised_description_jugness_disp_siege_macedon	Riders bring word that Pella, the heart of Macedon, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_fallen_seleucid	Antioch Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_seleucid	News spreads along the roads and sea lanes: Antioch, the heart of the Seleucid Empire, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_seleucid	The Seleucid Empire Retakes Antioch	true
+incidents_localised_description_jugness_disp_retaken_seleucid	Against the odds, the Seleucid Empire has won back Antioch, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_seleucid	The Seleucid Empire: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_seleucid	Black banners hang over Antioch. The leader of the Seleucid Empire has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_seleucid	The Seleucid Empire: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_seleucid	Messengers report that the Seleucid Empire has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_seleucid	The Seleucid Empire: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_seleucid	The Seleucid Empire honours its dead leader with funeral games at Antioch. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_seleucid	Antioch Under Siege	true
+incidents_localised_description_jugness_disp_siege_seleucid	Riders bring word that Antioch, the heart of the Seleucid Empire, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_fallen_ptolemaics	Alexandria Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_ptolemaics	News spreads along the roads and sea lanes: Alexandria, the heart of Ptolemaic Egypt, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_ptolemaics	Ptolemaic Egypt Retakes Alexandria	true
+incidents_localised_description_jugness_disp_retaken_ptolemaics	Against the odds, Ptolemaic Egypt has won back Alexandria, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_ptolemaics	Ptolemaic Egypt: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_ptolemaics	Black banners hang over Alexandria. The leader of Ptolemaic Egypt has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_ptolemaics	Ptolemaic Egypt: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_ptolemaics	Messengers report that Ptolemaic Egypt has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_ptolemaics	Ptolemaic Egypt: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_ptolemaics	Ptolemaic Egypt honours its dead leader with funeral games at Alexandria. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_ptolemaics	Alexandria Under Siege	true
+incidents_localised_description_jugness_disp_siege_ptolemaics	Riders bring word that Alexandria, the heart of Ptolemaic Egypt, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_fallen_parthia	Nisa Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_parthia	News spreads along the roads and sea lanes: Nisa, the heart of Parthia, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_parthia	Parthia Retakes Nisa	true
+incidents_localised_description_jugness_disp_retaken_parthia	Against the odds, Parthia has won back Nisa, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_parthia	Parthia: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_parthia	Black banners hang over Nisa. The leader of Parthia has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_parthia	Parthia: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_parthia	Messengers report that Parthia has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_parthia	Parthia: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_parthia	Parthia honours its dead leader with funeral games at Nisa. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_parthia	Nisa Under Siege	true
+incidents_localised_description_jugness_disp_siege_parthia	Riders bring word that Nisa, the heart of Parthia, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_pontus	The End of Pontus	true
+incidents_localised_description_jugness_disp_end_pontus	Pontus holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_pontus	Amaseia Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_pontus	News spreads along the roads and sea lanes: Amaseia, the heart of Pontus, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_pontus	Pontus Retakes Amaseia	true
+incidents_localised_description_jugness_disp_retaken_pontus	Against the odds, Pontus has won back Amaseia, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_pontus	Pontus: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_pontus	Black banners hang over Amaseia. The leader of Pontus has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_pontus	Pontus: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_pontus	Messengers report that Pontus has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_pontus	Pontus: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_pontus	Pontus honours its dead leader with funeral games at Amaseia. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_pontus	Amaseia Under Siege	true
+incidents_localised_description_jugness_disp_siege_pontus	Riders bring word that Amaseia, the heart of Pontus, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_armenia	The End of Armenia	true
+incidents_localised_description_jugness_disp_end_armenia	Armenia holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_armenia	Armavir Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_armenia	News spreads along the roads and sea lanes: Armavir, the heart of Armenia, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_armenia	Armenia Retakes Armavir	true
+incidents_localised_description_jugness_disp_retaken_armenia	Against the odds, Armenia has won back Armavir, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_armenia	Armenia: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_armenia	Black banners hang over Armavir. The leader of Armenia has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_armenia	Armenia: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_armenia	Messengers report that Armenia has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_armenia	Armenia: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_armenia	Armenia honours its dead leader with funeral games at Armavir. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_armenia	Armavir Under Siege	true
+incidents_localised_description_jugness_disp_siege_armenia	Riders bring word that Armavir, the heart of Armenia, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_getae	The End of The Getae	true
+incidents_localised_description_jugness_disp_end_getae	The Getae holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_getae	Malva Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_getae	News spreads along the roads and sea lanes: Malva, the heart of the Getae, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_getae	The Getae Retakes Malva	true
+incidents_localised_description_jugness_disp_retaken_getae	Against the odds, the Getae has won back Malva, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_getae	The Getae: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_getae	Black banners hang over Malva. The leader of the Getae has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_getae	The Getae: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_getae	Messengers report that the Getae has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_getae	The Getae: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_getae	The Getae honours its dead leader with funeral games at Malva. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_getae	Malva Under Siege	true
+incidents_localised_description_jugness_disp_siege_getae	Riders bring word that Malva, the heart of the Getae, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_suebi	The End of The Suebi	true
+incidents_localised_description_jugness_disp_end_suebi	The Suebi holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_suebi	Lupfurdum Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_suebi	News spreads along the roads and sea lanes: Lupfurdum, the heart of the Suebi, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_suebi	The Suebi Retakes Lupfurdum	true
+incidents_localised_description_jugness_disp_retaken_suebi	Against the odds, the Suebi has won back Lupfurdum, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_suebi	The Suebi: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_suebi	Black banners hang over Lupfurdum. The leader of the Suebi has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_suebi	The Suebi: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_suebi	Messengers report that the Suebi has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_suebi	The Suebi: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_suebi	The Suebi honours its dead leader with funeral games at Lupfurdum. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_suebi	Lupfurdum Under Siege	true
+incidents_localised_description_jugness_disp_siege_suebi	Riders bring word that Lupfurdum, the heart of the Suebi, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_marcomanni	The End of The Marcomanni	true
+incidents_localised_description_jugness_disp_end_marcomanni	The Marcomanni holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_marcomanni	Uburzis Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_marcomanni	News spreads along the roads and sea lanes: Uburzis, the heart of the Marcomanni, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_marcomanni	The Marcomanni Retakes Uburzis	true
+incidents_localised_description_jugness_disp_retaken_marcomanni	Against the odds, the Marcomanni has won back Uburzis, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_marcomanni	The Marcomanni: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_marcomanni	Black banners hang over Uburzis. The leader of the Marcomanni has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_marcomanni	The Marcomanni: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_marcomanni	Messengers report that the Marcomanni has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_marcomanni	The Marcomanni: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_marcomanni	The Marcomanni honours its dead leader with funeral games at Uburzis. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_marcomanni	Uburzis Under Siege	true
+incidents_localised_description_jugness_disp_siege_marcomanni	Riders bring word that Uburzis, the heart of the Marcomanni, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_pergamon	The End of Pergamon	true
+incidents_localised_description_jugness_disp_end_pergamon	Pergamon holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_pergamon	Pergamon Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_pergamon	News spreads along the roads and sea lanes: Pergamon, the heart of Pergamon, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_pergamon	Pergamon Retakes Pergamon	true
+incidents_localised_description_jugness_disp_retaken_pergamon	Against the odds, Pergamon has won back Pergamon, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_pergamon	Pergamon: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_pergamon	Black banners hang over Pergamon. The leader of Pergamon has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_pergamon	Pergamon: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_pergamon	Messengers report that Pergamon has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_pergamon	Pergamon: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_pergamon	Pergamon honours its dead leader with funeral games at Pergamon. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_pergamon	Pergamon Under Siege	true
+incidents_localised_description_jugness_disp_siege_pergamon	Riders bring word that Pergamon, the heart of Pergamon, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_rhodos	The End of Rhodes	true
+incidents_localised_description_jugness_disp_end_rhodos	Rhodes holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_rhodos	Rhodos Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_rhodos	News spreads along the roads and sea lanes: Rhodos, the heart of Rhodes, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_rhodos	Rhodes Retakes Rhodos	true
+incidents_localised_description_jugness_disp_retaken_rhodos	Against the odds, Rhodes has won back Rhodos, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_rhodos	Rhodes: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_rhodos	Black banners hang over Rhodos. The leader of Rhodes has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_rhodos	Rhodes: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_rhodos	Messengers report that Rhodes has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_rhodos	Rhodes: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_rhodos	Rhodes honours its dead leader with funeral games at Rhodos. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_rhodos	Rhodos Under Siege	true
+incidents_localised_description_jugness_disp_siege_rhodos	Riders bring word that Rhodos, the heart of Rhodes, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_scythia	The End of Scythia	true
+incidents_localised_description_jugness_disp_end_scythia	Scythia holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_scythia	Solokha Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_scythia	News spreads along the roads and sea lanes: Solokha, the heart of Scythia, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_scythia	Scythia Retakes Solokha	true
+incidents_localised_description_jugness_disp_retaken_scythia	Against the odds, Scythia has won back Solokha, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_scythia	Scythia: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_scythia	Black banners hang over Solokha. The leader of Scythia has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_scythia	Scythia: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_scythia	Messengers report that Scythia has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_scythia	Scythia: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_scythia	Scythia honours its dead leader with funeral games at Solokha. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_scythia	Solokha Under Siege	true
+incidents_localised_description_jugness_disp_siege_scythia	Riders bring word that Solokha, the heart of Scythia, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_cimmeria	The End of Cimmeria	true
+incidents_localised_description_jugness_disp_end_cimmeria	Cimmeria holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_cimmeria	Panticapaeum Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_cimmeria	News spreads along the roads and sea lanes: Panticapaeum, the heart of Cimmeria, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_cimmeria	Cimmeria Retakes Panticapaeum	true
+incidents_localised_description_jugness_disp_retaken_cimmeria	Against the odds, Cimmeria has won back Panticapaeum, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_cimmeria	Cimmeria: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_cimmeria	Black banners hang over Panticapaeum. The leader of Cimmeria has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_cimmeria	Cimmeria: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_cimmeria	Messengers report that Cimmeria has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_cimmeria	Cimmeria: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_cimmeria	Cimmeria honours its dead leader with funeral games at Panticapaeum. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_cimmeria	Panticapaeum Under Siege	true
+incidents_localised_description_jugness_disp_siege_cimmeria	Riders bring word that Panticapaeum, the heart of Cimmeria, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_epirus	The End of Epirus	true
+incidents_localised_description_jugness_disp_end_epirus	Epirus holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_epirus	Apollonia Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_epirus	News spreads along the roads and sea lanes: Apollonia, the heart of Epirus, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_epirus	Epirus Retakes Apollonia	true
+incidents_localised_description_jugness_disp_retaken_epirus	Against the odds, Epirus has won back Apollonia, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_epirus	Epirus: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_epirus	Black banners hang over Apollonia. The leader of Epirus has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_epirus	Epirus: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_epirus	Messengers report that Epirus has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_epirus	Epirus: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_epirus	Epirus honours its dead leader with funeral games at Apollonia. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_epirus	Apollonia Under Siege	true
+incidents_localised_description_jugness_disp_siege_epirus	Riders bring word that Apollonia, the heart of Epirus, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_sparta	The End of Sparta	true
+incidents_localised_description_jugness_disp_end_sparta	Sparta holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_sparta	Sparta Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_sparta	News spreads along the roads and sea lanes: Sparta, the heart of Sparta, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_sparta	Sparta Retakes Sparta	true
+incidents_localised_description_jugness_disp_retaken_sparta	Against the odds, Sparta has won back Sparta, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_sparta	Sparta: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_sparta	Black banners hang over Sparta. The leader of Sparta has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_sparta	Sparta: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_sparta	Messengers report that Sparta has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_sparta	Sparta: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_sparta	Sparta honours its dead leader with funeral games at Sparta. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_sparta	Sparta Under Siege	true
+incidents_localised_description_jugness_disp_siege_sparta	Riders bring word that Sparta, the heart of Sparta, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_athens	The End of Athens	true
+incidents_localised_description_jugness_disp_end_athens	Athens holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_athens	Athenai Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_athens	News spreads along the roads and sea lanes: Athenai, the heart of Athens, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_athens	Athens Retakes Athenai	true
+incidents_localised_description_jugness_disp_retaken_athens	Against the odds, Athens has won back Athenai, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_athens	Athens: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_athens	Black banners hang over Athenai. The leader of Athens has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_athens	Athens: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_athens	Messengers report that Athens has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_athens	Athens: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_athens	Athens honours its dead leader with funeral games at Athenai. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_athens	Athenai Under Siege	true
+incidents_localised_description_jugness_disp_siege_athens	Riders bring word that Athenai, the heart of Athens, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_odryssia	The End of The Odrysian Kingdom	true
+incidents_localised_description_jugness_disp_end_odryssia	The Odrysian Kingdom holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_odryssia	Odessos Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_odryssia	News spreads along the roads and sea lanes: Odessos, the heart of the Odrysian Kingdom, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_odryssia	The Odrysian Kingdom Retakes Odessos	true
+incidents_localised_description_jugness_disp_retaken_odryssia	Against the odds, the Odrysian Kingdom has won back Odessos, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_odryssia	The Odrysian Kingdom: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_odryssia	Black banners hang over Odessos. The leader of the Odrysian Kingdom has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_odryssia	The Odrysian Kingdom: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_odryssia	Messengers report that the Odrysian Kingdom has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_odryssia	The Odrysian Kingdom: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_odryssia	The Odrysian Kingdom honours its dead leader with funeral games at Odessos. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_odryssia	Odessos Under Siege	true
+incidents_localised_description_jugness_disp_siege_odryssia	Riders bring word that Odessos, the heart of the Odrysian Kingdom, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_scordisci	The End of The Scordisci	true
+incidents_localised_description_jugness_disp_end_scordisci	The Scordisci holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_scordisci	Singidun Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_scordisci	News spreads along the roads and sea lanes: Singidun, the heart of the Scordisci, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_scordisci	The Scordisci Retakes Singidun	true
+incidents_localised_description_jugness_disp_retaken_scordisci	Against the odds, the Scordisci has won back Singidun, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_scordisci	The Scordisci: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_scordisci	Black banners hang over Singidun. The leader of the Scordisci has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_scordisci	The Scordisci: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_scordisci	Messengers report that the Scordisci has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_scordisci	The Scordisci: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_scordisci	The Scordisci honours its dead leader with funeral games at Singidun. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_scordisci	Singidun Under Siege	true
+incidents_localised_description_jugness_disp_siege_scordisci	Riders bring word that Singidun, the heart of the Scordisci, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_ardiaei	The End of The Ardiaei	true
+incidents_localised_description_jugness_disp_end_ardiaei	The Ardiaei holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_ardiaei	Epidamnos Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_ardiaei	News spreads along the roads and sea lanes: Epidamnos, the heart of the Ardiaei, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_ardiaei	The Ardiaei Retakes Epidamnos	true
+incidents_localised_description_jugness_disp_retaken_ardiaei	Against the odds, the Ardiaei has won back Epidamnos, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_ardiaei	The Ardiaei: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_ardiaei	Black banners hang over Epidamnos. The leader of the Ardiaei has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_ardiaei	The Ardiaei: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_ardiaei	Messengers report that the Ardiaei has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_ardiaei	The Ardiaei: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_ardiaei	The Ardiaei honours its dead leader with funeral games at Epidamnos. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_ardiaei	Epidamnos Under Siege	true
+incidents_localised_description_jugness_disp_siege_ardiaei	Riders bring word that Epidamnos, the heart of the Ardiaei, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_arverni	The End of The Arverni	true
+incidents_localised_description_jugness_disp_end_arverni	The Arverni holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_arverni	Nemossos Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_arverni	News spreads along the roads and sea lanes: Nemossos, the heart of the Arverni, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_arverni	The Arverni Retakes Nemossos	true
+incidents_localised_description_jugness_disp_retaken_arverni	Against the odds, the Arverni has won back Nemossos, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_arverni	The Arverni: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_arverni	Black banners hang over Nemossos. The leader of the Arverni has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_arverni	The Arverni: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_arverni	Messengers report that the Arverni has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_arverni	The Arverni: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_arverni	The Arverni honours its dead leader with funeral games at Nemossos. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_arverni	Nemossos Under Siege	true
+incidents_localised_description_jugness_disp_siege_arverni	Riders bring word that Nemossos, the heart of the Arverni, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_aedui	The End of The Aedui	true
+incidents_localised_description_jugness_disp_end_aedui	The Aedui holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_aedui	Bibracte Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_aedui	News spreads along the roads and sea lanes: Bibracte, the heart of the Aedui, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_aedui	The Aedui Retakes Bibracte	true
+incidents_localised_description_jugness_disp_retaken_aedui	Against the odds, the Aedui has won back Bibracte, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_aedui	The Aedui: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_aedui	Black banners hang over Bibracte. The leader of the Aedui has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_aedui	The Aedui: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_aedui	Messengers report that the Aedui has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_aedui	The Aedui: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_aedui	The Aedui honours its dead leader with funeral games at Bibracte. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_aedui	Bibracte Under Siege	true
+incidents_localised_description_jugness_disp_siege_aedui	Riders bring word that Bibracte, the heart of the Aedui, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_cimbri	The End of The Cimbri	true
+incidents_localised_description_jugness_disp_end_cimbri	The Cimbri holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_cimbri	Alabu Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_cimbri	News spreads along the roads and sea lanes: Alabu, the heart of the Cimbri, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_cimbri	The Cimbri Retakes Alabu	true
+incidents_localised_description_jugness_disp_retaken_cimbri	Against the odds, the Cimbri has won back Alabu, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_cimbri	The Cimbri: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_cimbri	Black banners hang over Alabu. The leader of the Cimbri has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_cimbri	The Cimbri: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_cimbri	Messengers report that the Cimbri has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_cimbri	The Cimbri: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_cimbri	The Cimbri honours its dead leader with funeral games at Alabu. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_cimbri	Alabu Under Siege	true
+incidents_localised_description_jugness_disp_siege_cimbri	Riders bring word that Alabu, the heart of the Cimbri, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_cherusci	The End of The Cherusci	true
+incidents_localised_description_jugness_disp_end_cherusci	The Cherusci holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_cherusci	Tulifurdum Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_cherusci	News spreads along the roads and sea lanes: Tulifurdum, the heart of the Cherusci, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_cherusci	The Cherusci Retakes Tulifurdum	true
+incidents_localised_description_jugness_disp_retaken_cherusci	Against the odds, the Cherusci has won back Tulifurdum, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_cherusci	The Cherusci: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_cherusci	Black banners hang over Tulifurdum. The leader of the Cherusci has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_cherusci	The Cherusci: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_cherusci	Messengers report that the Cherusci has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_cherusci	The Cherusci: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_cherusci	The Cherusci honours its dead leader with funeral games at Tulifurdum. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_cherusci	Tulifurdum Under Siege	true
+incidents_localised_description_jugness_disp_siege_cherusci	Riders bring word that Tulifurdum, the heart of the Cherusci, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_arevaci	The End of The Arevaci	true
+incidents_localised_description_jugness_disp_end_arevaci	The Arevaci holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_arevaci	Numantia Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_arevaci	News spreads along the roads and sea lanes: Numantia, the heart of the Arevaci, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_arevaci	The Arevaci Retakes Numantia	true
+incidents_localised_description_jugness_disp_retaken_arevaci	Against the odds, the Arevaci has won back Numantia, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_arevaci	The Arevaci: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_arevaci	Black banners hang over Numantia. The leader of the Arevaci has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_arevaci	The Arevaci: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_arevaci	Messengers report that the Arevaci has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_arevaci	The Arevaci: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_arevaci	The Arevaci honours its dead leader with funeral games at Numantia. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_arevaci	Numantia Under Siege	true
+incidents_localised_description_jugness_disp_siege_arevaci	Riders bring word that Numantia, the heart of the Arevaci, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_lusitani	The End of The Lusitani	true
+incidents_localised_description_jugness_disp_end_lusitani	The Lusitani holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_lusitani	Olisipo Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_lusitani	News spreads along the roads and sea lanes: Olisipo, the heart of the Lusitani, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_lusitani	The Lusitani Retakes Olisipo	true
+incidents_localised_description_jugness_disp_retaken_lusitani	Against the odds, the Lusitani has won back Olisipo, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_lusitani	The Lusitani: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_lusitani	Black banners hang over Olisipo. The leader of the Lusitani has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_lusitani	The Lusitani: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_lusitani	Messengers report that the Lusitani has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_lusitani	The Lusitani: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_lusitani	The Lusitani honours its dead leader with funeral games at Olisipo. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_lusitani	Olisipo Under Siege	true
+incidents_localised_description_jugness_disp_siege_lusitani	Riders bring word that Olisipo, the heart of the Lusitani, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_cantabri	The End of The Cantabri	true
+incidents_localised_description_jugness_disp_end_cantabri	The Cantabri holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_cantabri	Aracillum Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_cantabri	News spreads along the roads and sea lanes: Aracillum, the heart of the Cantabri, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_cantabri	The Cantabri Retakes Aracillum	true
+incidents_localised_description_jugness_disp_retaken_cantabri	Against the odds, the Cantabri has won back Aracillum, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_cantabri	The Cantabri: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_cantabri	Black banners hang over Aracillum. The leader of the Cantabri has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_cantabri	The Cantabri: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_cantabri	Messengers report that the Cantabri has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_cantabri	The Cantabri: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_cantabri	The Cantabri honours its dead leader with funeral games at Aracillum. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_cantabri	Aracillum Under Siege	true
+incidents_localised_description_jugness_disp_siege_cantabri	Riders bring word that Aracillum, the heart of the Cantabri, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_syracuse	The End of Syracuse	true
+incidents_localised_description_jugness_disp_end_syracuse	Syracuse holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_syracuse	Syracusae Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_syracuse	News spreads along the roads and sea lanes: Syracusae, the heart of Syracuse, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_syracuse	Syracuse Retakes Syracusae	true
+incidents_localised_description_jugness_disp_retaken_syracuse	Against the odds, Syracuse has won back Syracusae, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_syracuse	Syracuse: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_syracuse	Black banners hang over Syracusae. The leader of Syracuse has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_syracuse	Syracuse: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_syracuse	Messengers report that Syracuse has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_syracuse	Syracuse: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_syracuse	Syracuse honours its dead leader with funeral games at Syracusae. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_syracuse	Syracusae Under Siege	true
+incidents_localised_description_jugness_disp_siege_syracuse	Riders bring word that Syracusae, the heart of Syracuse, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_roxolani	The End of The Roxolani	true
+incidents_localised_description_jugness_disp_end_roxolani	The Roxolani holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_roxolani	Gelonus Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_roxolani	News spreads along the roads and sea lanes: Gelonus, the heart of the Roxolani, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_roxolani	The Roxolani Retakes Gelonus	true
+incidents_localised_description_jugness_disp_retaken_roxolani	Against the odds, the Roxolani has won back Gelonus, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_roxolani	The Roxolani: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_roxolani	Black banners hang over Gelonus. The leader of the Roxolani has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_roxolani	The Roxolani: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_roxolani	Messengers report that the Roxolani has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_roxolani	The Roxolani: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_roxolani	The Roxolani honours its dead leader with funeral games at Gelonus. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_roxolani	Gelonus Under Siege	true
+incidents_localised_description_jugness_disp_siege_roxolani	Riders bring word that Gelonus, the heart of the Roxolani, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_aorsoi	The End of The Aorsoi	true
+incidents_localised_description_jugness_disp_end_aorsoi	The Aorsoi holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_aorsoi	Samandar Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_aorsoi	News spreads along the roads and sea lanes: Samandar, the heart of the Aorsoi, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_aorsoi	The Aorsoi Retakes Samandar	true
+incidents_localised_description_jugness_disp_retaken_aorsoi	Against the odds, the Aorsoi has won back Samandar, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_aorsoi	The Aorsoi: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_aorsoi	Black banners hang over Samandar. The leader of the Aorsoi has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_aorsoi	The Aorsoi: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_aorsoi	Messengers report that the Aorsoi has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_aorsoi	The Aorsoi: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_aorsoi	The Aorsoi honours its dead leader with funeral games at Samandar. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_aorsoi	Samandar Under Siege	true
+incidents_localised_description_jugness_disp_siege_aorsoi	Riders bring word that Samandar, the heart of the Aorsoi, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_nabatea	The End of Nabataea	true
+incidents_localised_description_jugness_disp_end_nabatea	Nabataea holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_nabatea	Petra Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_nabatea	News spreads along the roads and sea lanes: Petra, the heart of Nabataea, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_nabatea	Nabataea Retakes Petra	true
+incidents_localised_description_jugness_disp_retaken_nabatea	Against the odds, Nabataea has won back Petra, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_nabatea	Nabataea: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_nabatea	Black banners hang over Petra. The leader of Nabataea has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_nabatea	Nabataea: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_nabatea	Messengers report that Nabataea has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_nabatea	Nabataea: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_nabatea	Nabataea honours its dead leader with funeral games at Petra. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_nabatea	Petra Under Siege	true
+incidents_localised_description_jugness_disp_siege_nabatea	Riders bring word that Petra, the heart of Nabataea, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_saba	The End of Saba	true
+incidents_localised_description_jugness_disp_end_saba	Saba holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_saba	Eudaemon Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_saba	News spreads along the roads and sea lanes: Eudaemon, the heart of Saba, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_saba	Saba Retakes Eudaemon	true
+incidents_localised_description_jugness_disp_retaken_saba	Against the odds, Saba has won back Eudaemon, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_saba	Saba: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_saba	Black banners hang over Eudaemon. The leader of Saba has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_saba	Saba: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_saba	Messengers report that Saba has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_saba	Saba: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_saba	Saba honours its dead leader with funeral games at Eudaemon. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_saba	Eudaemon Under Siege	true
+incidents_localised_description_jugness_disp_siege_saba	Riders bring word that Eudaemon, the heart of Saba, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_kush	The End of Kush	true
+incidents_localised_description_jugness_disp_end_kush	Kush holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_kush	Meroe Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_kush	News spreads along the roads and sea lanes: Meroe, the heart of Kush, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_kush	Kush Retakes Meroe	true
+incidents_localised_description_jugness_disp_retaken_kush	Against the odds, Kush has won back Meroe, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_kush	Kush: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_kush	Black banners hang over Meroe. The leader of Kush has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_kush	Kush: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_kush	Messengers report that Kush has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_kush	Kush: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_kush	Kush honours its dead leader with funeral games at Meroe. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_kush	Meroe Under Siege	true
+incidents_localised_description_jugness_disp_siege_kush	Riders bring word that Meroe, the heart of Kush, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_masaesyli	The End of The Masaesyli	true
+incidents_localised_description_jugness_disp_end_masaesyli	The Masaesyli holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_masaesyli	Dimmidi Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_masaesyli	News spreads along the roads and sea lanes: Dimmidi, the heart of the Masaesyli, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_masaesyli	The Masaesyli Retakes Dimmidi	true
+incidents_localised_description_jugness_disp_retaken_masaesyli	Against the odds, the Masaesyli has won back Dimmidi, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_masaesyli	The Masaesyli: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_masaesyli	Black banners hang over Dimmidi. The leader of the Masaesyli has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_masaesyli	The Masaesyli: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_masaesyli	Messengers report that the Masaesyli has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_masaesyli	The Masaesyli: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_masaesyli	The Masaesyli honours its dead leader with funeral games at Dimmidi. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_masaesyli	Dimmidi Under Siege	true
+incidents_localised_description_jugness_disp_siege_masaesyli	Riders bring word that Dimmidi, the heart of the Masaesyli, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_baktria	The End of Bactria	true
+incidents_localised_description_jugness_disp_end_baktria	Bactria holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_baktria	Baktra Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_baktria	News spreads along the roads and sea lanes: Baktra, the heart of Bactria, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_baktria	Bactria Retakes Baktra	true
+incidents_localised_description_jugness_disp_retaken_baktria	Against the odds, Bactria has won back Baktra, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_baktria	Bactria: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_baktria	Black banners hang over Baktra. The leader of Bactria has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_baktria	Bactria: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_baktria	Messengers report that Bactria has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_baktria	Bactria: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_baktria	Bactria honours its dead leader with funeral games at Baktra. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_baktria	Baktra Under Siege	true
+incidents_localised_description_jugness_disp_siege_baktria	Riders bring word that Baktra, the heart of Bactria, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_iceni	The End of The Iceni	true
+incidents_localised_description_jugness_disp_end_iceni	The Iceni holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_iceni	Camulodunon Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_iceni	News spreads along the roads and sea lanes: Camulodunon, the heart of the Iceni, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_iceni	The Iceni Retakes Camulodunon	true
+incidents_localised_description_jugness_disp_retaken_iceni	Against the odds, the Iceni has won back Camulodunon, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_iceni	The Iceni: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_iceni	Black banners hang over Camulodunon. The leader of the Iceni has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_iceni	The Iceni: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_iceni	Messengers report that the Iceni has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_iceni	The Iceni: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_iceni	The Iceni honours its dead leader with funeral games at Camulodunon. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_iceni	Camulodunon Under Siege	true
+incidents_localised_description_jugness_disp_siege_iceni	Riders bring word that Camulodunon, the heart of the Iceni, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_galatia	The End of Galatia	true
+incidents_localised_description_jugness_disp_end_galatia	Galatia holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_galatia	Ancyra Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_galatia	News spreads along the roads and sea lanes: Ancyra, the heart of Galatia, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_galatia	Galatia Retakes Ancyra	true
+incidents_localised_description_jugness_disp_retaken_galatia	Against the odds, Galatia has won back Ancyra, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_galatia	Galatia: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_galatia	Black banners hang over Ancyra. The leader of Galatia has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_galatia	Galatia: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_galatia	Messengers report that Galatia has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_galatia	Galatia: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_galatia	Galatia honours its dead leader with funeral games at Ancyra. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_galatia	Ancyra Under Siege	true
+incidents_localised_description_jugness_disp_siege_galatia	Riders bring word that Ancyra, the heart of Galatia, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_bithynia	The End of Bithynia	true
+incidents_localised_description_jugness_disp_end_bithynia	Bithynia holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_bithynia	Nicomedia Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_bithynia	News spreads along the roads and sea lanes: Nicomedia, the heart of Bithynia, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_bithynia	Bithynia Retakes Nicomedia	true
+incidents_localised_description_jugness_disp_retaken_bithynia	Against the odds, Bithynia has won back Nicomedia, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_bithynia	Bithynia: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_bithynia	Black banners hang over Nicomedia. The leader of Bithynia has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_bithynia	Bithynia: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_bithynia	Messengers report that Bithynia has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_bithynia	Bithynia: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_bithynia	Bithynia honours its dead leader with funeral games at Nicomedia. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_bithynia	Nicomedia Under Siege	true
+incidents_localised_description_jugness_disp_siege_bithynia	Riders bring word that Nicomedia, the heart of Bithynia, is under siege. If it falls, the balance of the known world will shift.	true
+incidents_localised_title_jugness_disp_end_cappadocia	The End of Cappadocia	true
+incidents_localised_description_jugness_disp_end_cappadocia	Cappadocia holds no land any more. Its cities belong to others now, and its name passes into the histories.	true
+incidents_localised_title_jugness_disp_fallen_cappadocia	Mazaca Has Fallen	true
+incidents_localised_description_jugness_disp_fallen_cappadocia	News spreads along the roads and sea lanes: Mazaca, the heart of Cappadocia, has fallen to its enemies. Every court in the known world weighs what this means.	true
+incidents_localised_title_jugness_disp_retaken_cappadocia	Cappadocia Retakes Mazaca	true
+incidents_localised_description_jugness_disp_retaken_cappadocia	Against the odds, Cappadocia has won back Mazaca, its ancient heart. Its people rejoice, and its enemies take note.	true
+incidents_localised_title_jugness_disp_succession1_cappadocia	Cappadocia: A House in Mourning	true
+incidents_localised_description_jugness_disp_succession1_cappadocia	Black banners hang over Mazaca. The leader of Cappadocia has been laid on the pyre, and the heir's hold on power is not yet firm.	true
+incidents_localised_title_jugness_disp_succession2_cappadocia	Cappadocia: An Uneasy Inheritance	true
+incidents_localised_description_jugness_disp_succession2_cappadocia	Messengers report that Cappadocia has lost its leader. Rival kinsmen and ambitious generals circle the heir, and its provinces wait to see who will rule.	true
+incidents_localised_title_jugness_disp_succession3_cappadocia	Cappadocia: Funeral Games	true
+incidents_localised_description_jugness_disp_succession3_cappadocia	Cappadocia honours its dead leader with funeral games at Mazaca. Behind the ceremony, factions jostle for the new ruler's favour, and order in its provinces slips.	true
+incidents_localised_title_jugness_disp_siege_cappadocia	Mazaca Under Siege	true
+incidents_localised_description_jugness_disp_siege_cappadocia	Riders bring word that Mazaca, the heart of Cappadocia, is under siege. If it falls, the balance of the known world will shift.	true

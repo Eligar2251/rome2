@@ -1,0 +1,440 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_great_powers.loc		
+effect_bundles_localised_title_gp_t1_small	Great Power: Last Defenders	true
+effect_bundles_localised_description_gp_t1_small	This power is small now, but its people will not give up their homeland easily.	true
+effect_bundles_localised_title_gp_t1_medium	Great Power: Stubborn Defenders	true
+effect_bundles_localised_description_gp_t1_medium	This power has lost ground, and its people defend what is left with stubborn pride.	true
+effect_bundles_localised_title_gp_t1_fading	Great Power: Fading Glory	true
+effect_bundles_localised_description_gp_t1_fading	The great days are over, but the old pride lingers and the army still fights well.	true
+effect_bundles_localised_title_gp_t2_small	Great Power: Last Defenders	true
+effect_bundles_localised_description_gp_t2_small	This power is small now, but its people will not give up their homeland easily.	true
+effect_bundles_localised_title_gp_t2_medium	Great Power: Stubborn Defenders	true
+effect_bundles_localised_description_gp_t2_medium	This power has lost ground, and its people defend what is left with stubborn pride.	true
+effect_bundles_localised_title_gp_t2_fading	Great Power: Fading Glory	true
+effect_bundles_localised_description_gp_t2_fading	The great days are over, but the old pride lingers and the army still fights well.	true
+effect_bundles_localised_title_gp_last_stand	Last Stand	true
+effect_bundles_localised_description_gp_last_stand	Every man who can hold a weapon has rallied to defend the homeland.	true
+effect_bundles_localised_title_gp_triumph	The Triumph	true
+effect_bundles_localised_description_gp_triumph	A great procession through the capital. The city celebrates the victory.	true
+effect_bundles_localised_title_gp_triumph_small	Spoils for the Legions	true
+effect_bundles_localised_description_gp_triumph_small	The spoils of the war were shared out among the soldiers. Every army marches with fuller ranks and higher spirits.	true
+effect_bundles_localised_title_gp_fate_destroyed	A City Razed	true
+effect_bundles_localised_description_gp_fate_destroyed	The conquered capital was destroyed. Other peoples fear us, and some of our own are uneasy.	true
+effect_bundles_localised_title_gp_fate_spared	Mercy Shown	true
+effect_bundles_localised_description_gp_fate_spared	We spared the fallen capital. The conquered people look kindly on us.	true
+effect_bundles_localised_title_gp_master	Master of the Known World	true
+effect_bundles_localised_description_gp_master	No power remains to challenge us. Order and wealth flow from every corner of the world.	true
+effect_bundles_localised_title_gp_ls_press	Press the Attack	true
+effect_bundles_localised_description_gp_ls_press	Forced marches and fresh levies. We mean to finish the enemy before he can recover.	true
+effect_bundles_localised_title_gp_ls_home	The Home Front	true
+effect_bundles_localised_description_gp_ls_home	The levies stay at home and the cities are watched. Our own lands are quiet and men are cheaper to raise.	true
+effect_bundles_localised_title_gp_fall_legacy	A Fallen Power's Legacy	true
+effect_bundles_localised_description_gp_fall_legacy	We bought up the libraries, workshops and trading houses of a fallen power. Their wealth now works for us.	true
+effect_bundles_localised_title_gp_fall_refugees	Refugees	true
+effect_bundles_localised_description_gp_fall_refugees	Craftsmen and farmers fled the fallen power into our lands. The towns grow, but they are crowded and restless.	true
+effect_bundles_localised_title_gp_pret_garrisons	Garrisons Raised	true
+effect_bundles_localised_description_gp_pret_garrisons	Our governors have called up the local guards and paid informers in every town. Rebels find few friends.	true
+effect_bundles_localised_title_gp_pret_taxes	Taxes Before Peace	true
+effect_bundles_localised_description_gp_pret_taxes	The tax collectors kept working while a pretender raised his banner. The people grumble.	true
+effect_bundles_localised_title_gp_fate_clemency	Clemency	true
+effect_bundles_localised_description_gp_fate_clemency	We spared a fallen capital that had no king left to defend it. Its trades go on, and every conquered people takes note.	true
+effect_bundles_localised_title_gp_master_law	Rule with Law	true
+effect_bundles_localised_description_gp_master_law	Courts, roads and aqueducts in every land. The world is ordered under our law.	true
+effect_bundles_localised_title_gp_master_strength	Rule with Strength	true
+effect_bundles_localised_description_gp_master_strength	Tribute is taken from every conquered people and the armies stay on the march. Our soldiers are proud, our subjects afraid.	true
+effect_bundles_localised_title_gp_veteran	Veteran Armies	true
+effect_bundles_localised_description_gp_veteran	The old kingdoms have fought for generations. Their officers are seasoned, their soldiers hardened, and their armies are kept in good order and cheaply.	true
+dilemmas_localised_title_gp_fate	The Fate of the Fallen	true
+dilemmas_localised_description_gp_fate	The capital of a great power lies at our feet. Our soldiers want blood and plunder, and the people of the fallen realm wait to hear their fate. What we decide now will be remembered for generations.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fateFIRST	Destroy it	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fateFIRST	Carthago delenda est. We loot and level the city for 6007 gold. Public order -2 in every province for 8 turns, and its people will rise against us more readily.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fateSECOND	Spare them	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fateSECOND	We take 1503 gold in tribute and leave the city standing. We make peace and open trade with what is left of their realm. Public order +2 everywhere for 12 turns.	true
+dilemmas_localised_title_gp_fate_ruin	The Last City Falls	true
+dilemmas_localised_description_gp_fate_ruin	The capital of a great power lies at our feet, and nothing of its realm remains beyond these walls. No king is left to treat with. Our soldiers want plunder, and the townsfolk wait to hear their fate.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fate_ruinFIRST	Sack the city	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fate_ruinFIRST	We loot and burn the last city of a fallen power for 6007 gold. Public order -2 in every province for 8 turns, and its people will rise against us more readily.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fate_ruinSECOND	Show clemency	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fate_ruinSECOND	We take 1503 gold in tribute and let the city keep its trades. For 12 turns public order +3 in every province and 4 percent more wealth from all buildings.	true
+dilemmas_localised_title_gp_triumph_d	The Triumph	true
+dilemmas_localised_description_gp_triumph_d	Our victorious general returns to the capital. The people line the streets, and the Senate asks whether the old custom of the triumph should be held.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_triumph_dFIRST	Hold the Triumph	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_triumph_dFIRST	A grand procession with captives, gold and a feast for all. It costs 2000 gold, and public order is +6 in every province for 10 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_triumph_dSECOND	Give the spoils to the legions	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_triumph_dSECOND	Skip the parade and pay the soldiers from the loot. It costs nothing. For 10 turns all our forces get +6 morale and our armies refill faster.	true
+dilemmas_localised_title_gp_master_d	Master of the Known World	true
+dilemmas_localised_description_gp_master_d	The great powers of the age are gone. No king, empire or league remains to match us. From the Atlantic to the farthest east, the world turns to us for its laws.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_master_dFIRST	Rule with law	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_master_dFIRST	Courts, roads and aqueducts in every land. Costs 3000 gold. For 20 turns public order +3 in every province and all construction 10 percent cheaper.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_master_dSECOND	Rule with strength	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_master_dSECOND	We take tribute from every conquered people: we gain 3000 gold. For 20 turns +5 morale for all our forces, but public order -2 in every province.	true
+dilemmas_localised_title_gp_ls_rome	Rome Will Not Yield	true
+dilemmas_localised_description_gp_ls_rome	After Cannae the flower of the Roman army lay dead on the field, and the Senate still refused to treat with the victor. Slaves were armed, boys were enrolled, and new legions are marching again. Rome does not surrender.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_romeFIRST	Press the attack	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_romeFIRST	Forced marches and fresh levies to finish them before they recover. Costs 1500 gold. For 5 turns all our forces move 10 percent further and get +5 morale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_romeSECOND	Secure the home front	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_romeSECOND	The levies stay home to guard our own cities. Costs nothing. For 5 turns public order +2 in every province and recruitment 5 percent cheaper.	true
+dilemmas_localised_title_gp_fall_rome	Rome Has Fallen	true
+dilemmas_localised_description_gp_fall_rome	The city that ruled the Mediterranean is taken. The Senate is scattered, the legions have thrown down their eagles, and the world will never be the same.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_romeFIRST	Claim its legacy	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_romeFIRST	Our merchants buy up its libraries, workshops and trading houses wherever they are sold. Costs 2000 gold. For 10 turns our buildings yield 5 percent more wealth.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_romeSECOND	Welcome its refugees	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_romeSECOND	We open our gates to the craftsmen and farmers who flee its ruin. Costs nothing. For 10 turns growth +3 in every province, but public order -1 there.	true
+dilemmas_localised_title_gp_pret_rome	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_rome	A man has come forward who claims the throne of Rome. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_romeFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_romeFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_romeSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_romeSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_ls_carthage	Carthage Stands Alone	true
+dilemmas_localised_description_gp_ls_carthage	Behind the triple walls of Carthage the people have melted their temples for bronze and cut their hair for bowstrings. For three years the city will hold out against everything the enemy brings.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_carthageFIRST	Press the attack	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_carthageFIRST	Forced marches and fresh levies to finish them before they recover. Costs 1500 gold. For 5 turns all our forces move 10 percent further and get +5 morale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_carthageSECOND	Secure the home front	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_carthageSECOND	The levies stay home to guard our own cities. Costs nothing. For 5 turns public order +2 in every province and recruitment 5 percent cheaper.	true
+dilemmas_localised_title_gp_fall_carthage	Carthage Has Fallen	true
+dilemmas_localised_description_gp_fall_carthage	The great merchant city burns for seventeen days. The sea that Carthage once ruled belongs to others now.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_carthageFIRST	Claim its legacy	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_carthageFIRST	Our merchants buy up its libraries, workshops and trading houses wherever they are sold. Costs 2000 gold. For 10 turns our buildings yield 5 percent more wealth.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_carthageSECOND	Welcome its refugees	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_carthageSECOND	We open our gates to the craftsmen and farmers who flee its ruin. Costs nothing. For 10 turns growth +3 in every province, but public order -1 there.	true
+dilemmas_localised_title_gp_pret_carthage	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_carthage	A man has come forward who claims the throne of Carthage. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_carthageFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_carthageFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_carthageSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_carthageSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_ls_macedon	The Phalanx Rallies	true
+dilemmas_localised_description_gp_ls_macedon	Macedon is beaten but not broken. As King Philip did after every defeat, the crown calls up the last men of the old kingdom, and a new phalanx forms before Pella.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_macedonFIRST	Press the attack	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_macedonFIRST	Forced marches and fresh levies to finish them before they recover. Costs 1500 gold. For 5 turns all our forces move 10 percent further and get +5 morale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_macedonSECOND	Secure the home front	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_macedonSECOND	The levies stay home to guard our own cities. Costs nothing. For 5 turns public order +2 in every province and recruitment 5 percent cheaper.	true
+dilemmas_localised_title_gp_fall_macedon	Macedon Has Fallen	true
+dilemmas_localised_description_gp_fall_macedon	The kingdom of Philip and Alexander has fallen. The phalanx is broken, and the throne of Pella stands empty.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_macedonFIRST	Claim its legacy	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_macedonFIRST	Our merchants buy up its libraries, workshops and trading houses wherever they are sold. Costs 2000 gold. For 10 turns our buildings yield 5 percent more wealth.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_macedonSECOND	Welcome its refugees	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_macedonSECOND	We open our gates to the craftsmen and farmers who flee its ruin. Costs nothing. For 10 turns growth +3 in every province, but public order -1 there.	true
+dilemmas_localised_title_gp_pret_macedon	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_macedon	A man calling himself Philip, son of Perseus, claims the crown of Macedon. Andriscus has the old soldiers and the old songs, and he is raising a rebel army in the conquered land.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_macedonFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_macedonFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_macedonSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_macedonSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_ls_seleucid	The King Marches East	true
+dilemmas_localised_description_gp_ls_seleucid	Like Antiochus the Great before him, the Seleucid king gathers every man he can and marches east to rebuild his strength in the old satrapies. The empire has not finished yet.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_seleucidFIRST	Press the attack	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_seleucidFIRST	Forced marches and fresh levies to finish them before they recover. Costs 1500 gold. For 5 turns all our forces move 10 percent further and get +5 morale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_seleucidSECOND	Secure the home front	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_seleucidSECOND	The levies stay home to guard our own cities. Costs nothing. For 5 turns public order +2 in every province and recruitment 5 percent cheaper.	true
+dilemmas_localised_title_gp_fall_seleucid	The Seleucid Empire Has Fallen	true
+dilemmas_localised_description_gp_fall_seleucid	The last Seleucid king has been set aside. The empire of Seleucus, once the largest of Alexander's kingdoms, has ceased to exist.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_seleucidFIRST	Claim its legacy	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_seleucidFIRST	Our merchants buy up its libraries, workshops and trading houses wherever they are sold. Costs 2000 gold. For 10 turns our buildings yield 5 percent more wealth.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_seleucidSECOND	Welcome its refugees	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_seleucidSECOND	We open our gates to the craftsmen and farmers who flee its ruin. Costs nothing. For 10 turns growth +3 in every province, but public order -1 there.	true
+dilemmas_localised_title_gp_pret_seleucid	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_seleucid	A man has come forward who claims the throne of the Seleucid Empire. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_seleucidFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_seleucidFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_seleucidSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_seleucidSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_ls_ptolemaics	Cleopatra Takes the Field	true
+dilemmas_localised_description_gp_ls_ptolemaics	Cleopatra, last queen of the Ptolemies, sells the royal jewels to raise fleets and armies. She means to hold Egypt, the last of the Hellenistic kingdoms, to the end.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_ptolemaicsFIRST	Press the attack	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_ptolemaicsFIRST	Forced marches and fresh levies to finish them before they recover. Costs 1500 gold. For 5 turns all our forces move 10 percent further and get +5 morale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_ptolemaicsSECOND	Secure the home front	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_ptolemaicsSECOND	The levies stay home to guard our own cities. Costs nothing. For 5 turns public order +2 in every province and recruitment 5 percent cheaper.	true
+dilemmas_localised_title_gp_fall_ptolemaics	Egypt Has Fallen	true
+dilemmas_localised_description_gp_fall_ptolemaics	The last of the Hellenistic kingdoms is gone. Alexandria is silent and the line of the Ptolemies is ended.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_ptolemaicsFIRST	Claim its legacy	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_ptolemaicsFIRST	Our merchants buy up its libraries, workshops and trading houses wherever they are sold. Costs 2000 gold. For 10 turns our buildings yield 5 percent more wealth.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_ptolemaicsSECOND	Welcome its refugees	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_ptolemaicsSECOND	We open our gates to the craftsmen and farmers who flee its ruin. Costs nothing. For 10 turns growth +3 in every province, but public order -1 there.	true
+dilemmas_localised_title_gp_pret_ptolemaics	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_ptolemaics	A man has come forward who claims the throne of Ptolemaic Egypt. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_ptolemaicsFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_ptolemaicsFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_ptolemaicsSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_ptolemaicsSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_ls_parthia	Surena Leads the Horse	true
+dilemmas_localised_description_gp_ls_parthia	Surena, greatest of the Parthian nobles, rides out with a host of mounted archers and a train of camels laden with arrows. Parthia has never been beaten on its own plains.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_parthiaFIRST	Press the attack	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_parthiaFIRST	Forced marches and fresh levies to finish them before they recover. Costs 1500 gold. For 5 turns all our forces move 10 percent further and get +5 morale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_ls_parthiaSECOND	Secure the home front	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_ls_parthiaSECOND	The levies stay home to guard our own cities. Costs nothing. For 5 turns public order +2 in every province and recruitment 5 percent cheaper.	true
+dilemmas_localised_title_gp_fall_parthia	Parthia Has Fallen	true
+dilemmas_localised_description_gp_fall_parthia	The empire of the Arsacids has been broken. The horse archers are scattered and the great houses of Parthia bow to a conqueror.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_parthiaFIRST	Claim its legacy	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_parthiaFIRST	Our merchants buy up its libraries, workshops and trading houses wherever they are sold. Costs 2000 gold. For 10 turns our buildings yield 5 percent more wealth.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_fall_parthiaSECOND	Welcome its refugees	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_fall_parthiaSECOND	We open our gates to the craftsmen and farmers who flee its ruin. Costs nothing. For 10 turns growth +3 in every province, but public order -1 there.	true
+dilemmas_localised_title_gp_pret_parthia	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_parthia	A man has come forward who claims the throne of Parthia. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_parthiaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_parthiaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_parthiaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_parthiaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_pontus	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_pontus	A man has come forward who claims the throne of Pontus. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_pontusFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_pontusFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_pontusSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_pontusSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_armenia	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_armenia	A man has come forward who claims the throne of Armenia. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_armeniaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_armeniaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_armeniaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_armeniaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_getae	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_getae	A man has come forward who claims the throne of the Getae. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_getaeFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_getaeFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_getaeSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_getaeSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_suebi	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_suebi	A man has come forward who claims the throne of the Suebi. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_suebiFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_suebiFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_suebiSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_suebiSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_marcomanni	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_marcomanni	A man has come forward who claims the throne of the Marcomanni. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_marcomanniFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_marcomanniFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_marcomanniSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_marcomanniSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_pergamon	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_pergamon	A man has come forward who claims the throne of Pergamon. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_pergamonFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_pergamonFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_pergamonSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_pergamonSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_rhodos	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_rhodos	A man has come forward who claims the throne of Rhodes. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_rhodosFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_rhodosFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_rhodosSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_rhodosSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_scythia	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_scythia	A man has come forward who claims the throne of Scythia. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_scythiaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_scythiaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_scythiaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_scythiaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_cimmeria	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_cimmeria	A man has come forward who claims the throne of Cimmeria. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cimmeriaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cimmeriaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cimmeriaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cimmeriaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_epirus	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_epirus	A man has come forward who claims the throne of Epirus. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_epirusFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_epirusFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_epirusSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_epirusSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_sparta	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_sparta	A man has come forward who claims the throne of Sparta. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_spartaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_spartaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_spartaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_spartaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_athens	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_athens	A man has come forward who claims the throne of Athens. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_athensFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_athensFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_athensSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_athensSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_odryssia	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_odryssia	A man has come forward who claims the throne of the Odrysian Kingdom. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_odryssiaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_odryssiaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_odryssiaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_odryssiaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_scordisci	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_scordisci	A man has come forward who claims the throne of the Scordisci. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_scordisciFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_scordisciFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_scordisciSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_scordisciSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_ardiaei	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_ardiaei	A man has come forward who claims the throne of the Ardiaei. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_ardiaeiFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_ardiaeiFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_ardiaeiSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_ardiaeiSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_arverni	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_arverni	A man has come forward who claims the throne of the Arverni. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_arverniFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_arverniFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_arverniSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_arverniSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_aedui	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_aedui	A man has come forward who claims the throne of the Aedui. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_aeduiFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_aeduiFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_aeduiSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_aeduiSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_cimbri	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_cimbri	A man has come forward who claims the throne of the Cimbri. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cimbriFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cimbriFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cimbriSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cimbriSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_cherusci	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_cherusci	A man has come forward who claims the throne of the Cherusci. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cherusciFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cherusciFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cherusciSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cherusciSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_arevaci	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_arevaci	A man has come forward who claims the throne of the Arevaci. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_arevaciFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_arevaciFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_arevaciSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_arevaciSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_lusitani	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_lusitani	A man has come forward who claims the throne of the Lusitani. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_lusitaniFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_lusitaniFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_lusitaniSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_lusitaniSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_cantabri	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_cantabri	A man has come forward who claims the throne of the Cantabri. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cantabriFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cantabriFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cantabriSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cantabriSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_syracuse	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_syracuse	A man has come forward who claims the throne of Syracuse. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_syracuseFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_syracuseFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_syracuseSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_syracuseSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_roxolani	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_roxolani	A man has come forward who claims the throne of the Roxolani. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_roxolaniFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_roxolaniFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_roxolaniSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_roxolaniSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_aorsoi	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_aorsoi	A man has come forward who claims the throne of the Aorsoi. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_aorsoiFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_aorsoiFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_aorsoiSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_aorsoiSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_nabatea	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_nabatea	A man has come forward who claims the throne of Nabataea. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_nabateaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_nabateaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_nabateaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_nabateaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_saba	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_saba	A man has come forward who claims the throne of Saba. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_sabaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_sabaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_sabaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_sabaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_kush	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_kush	A man has come forward who claims the throne of Kush. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_kushFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_kushFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_kushSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_kushSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_masaesyli	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_masaesyli	A man has come forward who claims the throne of the Masaesyli. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_masaesyliFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_masaesyliFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_masaesyliSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_masaesyliSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_baktria	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_baktria	A man has come forward who claims the throne of Bactria. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_baktriaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_baktriaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_baktriaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_baktriaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_iceni	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_iceni	A man has come forward who claims the throne of the Iceni. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_iceniFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_iceniFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_iceniSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_iceniSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_galatia	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_galatia	A man has come forward who claims the throne of Galatia. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_galatiaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_galatiaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_galatiaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_galatiaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_bithynia	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_bithynia	A man has come forward who claims the throne of Bithynia. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_bithyniaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_bithyniaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_bithyniaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_bithyniaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+dilemmas_localised_title_gp_pret_cappadocia	A Pretender Claims the Crown	true
+dilemmas_localised_description_gp_pret_cappadocia	A man has come forward who claims the throne of Cappadocia. He says he is of the old royal house, and the old guard is rallying to him. Our governor says the people are restless.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cappadociaFIRST	Raise the garrisons	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cappadociaFIRST	Our governors call up guards and pay informers. Costs 1000 gold. For 6 turns public order +3 in every province and +5 melee defence for all our forces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_gp_pret_cappadociaSECOND	Let it play out	true
+cdir_events_dilemma_choice_details_localised_choice_label_gp_pret_cappadociaSECOND	The tax collectors keep working and our armies deal with him. We gain 800 gold, but public order -2 in every province for 6 turns.	true
+character_trait_levels_onscreen_name_gp_title_africanus_1	Africanus	true
+character_trait_levels_colour_text_gp_title_africanus_1	Like Scipio, who broke Carthage at Zama.	true
+character_trait_levels_onscreen_name_gp_title_asiaticus_1	Asiaticus	true
+character_trait_levels_colour_text_gp_title_asiaticus_1	Like Scipio Asiaticus, who beat the Seleucid king at Magnesia.	true
+character_trait_levels_onscreen_name_gp_title_macedonicus_1	Macedonicus	true
+character_trait_levels_colour_text_gp_title_macedonicus_1	Like Metellus, who crushed the last Macedonian pretender.	true
+character_trait_levels_onscreen_name_gp_title_achaicus_1	Achaicus	true
+character_trait_levels_colour_text_gp_title_achaicus_1	The name Rome gave the conqueror of Greece, as Mummius earned it at Corinth.	true
+character_trait_levels_onscreen_name_gp_title_numantinus_1	Numantinus	true
+character_trait_levels_colour_text_gp_title_numantinus_1	Like Scipio Aemilianus, who starved Numantia into submission.	true
+character_trait_levels_onscreen_name_gp_title_numidicus_1	Numidicus	true
+character_trait_levels_colour_text_gp_title_numidicus_1	Like Metellus, victor over the Numidian kings.	true
+character_trait_levels_onscreen_name_gp_title_dalmaticus_1	Dalmaticus	true
+character_trait_levels_colour_text_gp_title_dalmaticus_1	Like Metellus, who broke the Dalmatian hill forts.	true
+character_trait_levels_onscreen_name_gp_title_allobrogicus_1	Allobrogicus	true
+character_trait_levels_colour_text_gp_title_allobrogicus_1	Like Domitius, who defeated the Gauls on the Rhone.	true
+character_trait_levels_onscreen_name_gp_title_germanicus_1	Germanicus	true
+character_trait_levels_colour_text_gp_title_germanicus_1	Like Drusus, who carried the eagles across the Rhine.	true
+character_trait_levels_onscreen_name_gp_title_magnus_1	Magnus	true
+character_trait_levels_colour_text_gp_title_magnus_1	The Great, like Pompey, the conqueror of Mithridates.	true
+character_trait_levels_onscreen_name_gp_title_parthicus_1	Parthicus	true
+character_trait_levels_colour_text_gp_title_parthicus_1	Like Ventidius, who beat the Parthian horse at Gindarus.	true
+character_trait_levels_onscreen_name_gp_title_dacicus_1	Dacicus	true
+character_trait_levels_colour_text_gp_title_dacicus_1	He crossed the Danube and broke the Dacian kingdom.	true
+character_trait_levels_onscreen_name_gp_title_armeniacus_1	Armeniacus	true
+character_trait_levels_colour_text_gp_title_armeniacus_1	Like Lucullus, who took the proud capital of Tigranes.	true
+character_trait_levels_onscreen_name_gp_title_britannicus_1	Britannicus	true
+character_trait_levels_colour_text_gp_title_britannicus_1	He carried the eagles to the edge of the world.	true
+character_trait_levels_onscreen_name_gp_title_sarmaticus_1	Sarmaticus	true
+character_trait_levels_colour_text_gp_title_sarmaticus_1	He rode down the horsemen of the steppe.	true
+character_trait_levels_onscreen_name_gp_title_arabicus_1	Arabicus	true
+character_trait_levels_colour_text_gp_title_arabicus_1	He marched through the deserts and took the caravan kingdoms.	true
+character_trait_levels_onscreen_name_gp_title_imperator_1	Imperator	true
+character_trait_levels_colour_text_gp_title_imperator_1	Hailed by his soldiers on the field of victory.	true
+character_trait_levels_onscreen_name_gp_title_pater_patriae_1	Pater Patriae	true
+character_trait_levels_colour_text_gp_title_pater_patriae_1	Father of the Fatherland, who took back what was lost.	true
+character_trait_levels_onscreen_name_gp_title_nikator_1	Nikator	true
+character_trait_levels_colour_text_gp_title_nikator_1	The Victor, who beat a great king.	true
+character_trait_levels_onscreen_name_gp_title_kallinikos_1	Kallinikos	true
+character_trait_levels_colour_text_gp_title_kallinikos_1	Glorious in Victory.	true
+character_trait_levels_onscreen_name_gp_title_poliorketes_1	Poliorketes	true
+character_trait_levels_colour_text_gp_title_poliorketes_1	The Besieger, who took walls others could not.	true
+character_trait_levels_onscreen_name_gp_title_soter_1	Soter	true
+character_trait_levels_colour_text_gp_title_soter_1	The Saviour, who freed his homeland.	true
+character_trait_levels_onscreen_name_gp_title_king_of_kings_1	King of Kings	true
+character_trait_levels_colour_text_gp_title_king_of_kings_1	He has broken a great kingdom and its crown is his.	true
+character_trait_levels_onscreen_name_gp_title_piruz_1	Piruz	true
+character_trait_levels_colour_text_gp_title_piruz_1	The Victorious, whose banner no enemy withstood.	true
+character_trait_levels_onscreen_name_gp_title_new_brennus_1	The New Brennus	true
+character_trait_levels_colour_text_gp_title_new_brennus_1	Like Brennus, he has taken the proud city of Rome.	true
+character_trait_levels_onscreen_name_gp_title_breaker_1	Breaker of Empires	true
+character_trait_levels_colour_text_gp_title_breaker_1	He has brought down a mighty empire.	true
+character_trait_levels_onscreen_name_gp_title_sacker_1	Sacker of Cities	true
+character_trait_levels_colour_text_gp_title_sacker_1	The rich cities of the world fall to his men.	true
+character_trait_levels_onscreen_name_gp_title_saviour_1	Saviour of the People	true
+character_trait_levels_colour_text_gp_title_saviour_1	He won back the capital of his people.	true
+character_trait_levels_onscreen_name_gp_triumphator_1	Triumphator	true
+character_trait_levels_colour_text_gp_triumphator_1	He has celebrated a triumph in the capital. The people and the army trust him.	true

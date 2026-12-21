@@ -1,0 +1,12 @@
+key	text	tooltip
+#Loc;1;text/db/0_jugness_region_trade.loc		
+uied_component_texts_localised_string_jugrt_open_button_Tooltip_01	Trade Regions||Select a faction, then click here to gift, sell or swap a region that borders them. One region trade per turn.	true
+ui_component_localisation_localised_string_jugrt_open_button_Tooltip_01	Trade Regions||Select a faction, then click here to gift, sell or swap a region that borders them. One region trade per turn.	true
+uied_component_texts_localised_string_jugrt_offer_button_Tooltip_01	Accept||Propose the region deal you ticked in the Trade Regions panel.	true
+ui_component_localisation_localised_string_jugrt_offer_button_Tooltip_01	Accept||Propose the region deal you ticked in the Trade Regions panel.	true
+uied_component_texts_localised_string_jugrt_close_button_Tooltip_01	Close	true
+ui_component_localisation_localised_string_jugrt_close_button_Tooltip_01	Close	true
+uied_component_texts_localised_string_jugrt_accept_button_Tooltip_01	Accept	true
+ui_component_localisation_localised_string_jugrt_accept_button_Tooltip_01	Accept	true
+effect_bundles_localised_title_jugness_rt_oathbreaker	Oathbreaker	true
+effect_bundles_localised_description_jugness_rt_oathbreaker	You seized back land you had sold or given away under a sworn bargain. No one trades land with an oathbreaker, and every court remembers it.	true

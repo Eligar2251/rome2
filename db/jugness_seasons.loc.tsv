@@ -1,0 +1,42 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_seasons.loc		
+effect_bundles_localised_title_jugness_supply_low	Stretched Supply Lines	true
+effect_bundles_localised_description_jugness_supply_low	This army has been away from friendly land for too long. Food runs short and fresh men are slow to arrive.	true
+effect_bundles_localised_title_jugness_supply_none	Out of Supply	true
+effect_bundles_localised_description_jugness_supply_none	No grain, no pay, no word from home. The men are starving on enemy land and few replacements reach them.	true
+effect_bundles_localised_title_jugness_siege_sickness	Sickness in the Camp	true
+effect_bundles_localised_description_jugness_siege_sickness	Weeks in the siege lines have fouled the camp. Sickness spreads through the army outside the walls.	true
+message_event_strings_title_jugness_msg_supply_lowrom_Barbarian	Stretched Supply Lines	true
+message_event_strings_title_jugness_msg_supply_lowrom_Eastern	Stretched Supply Lines	true
+message_event_strings_title_jugness_msg_supply_lowrom_Hellenistic	Stretched Supply Lines	true
+message_event_strings_title_jugness_msg_supply_lowrom_Roman	Stretched Supply Lines	true
+message_event_text_text_jugness_msg_supply_low	One of your armies has been away from friendly land too long. Fresh men are slow to arrive and morale is falling. Take a settlement or march home.	true
+message_event_strings_title_jugness_msg_supply_nonerom_Barbarian	Out of Supply	true
+message_event_strings_title_jugness_msg_supply_nonerom_Eastern	Out of Supply	true
+message_event_strings_title_jugness_msg_supply_nonerom_Hellenistic	Out of Supply	true
+message_event_strings_title_jugness_msg_supply_nonerom_Roman	Out of Supply	true
+message_event_text_text_jugness_msg_supply_none	One of your armies has run out of supply on foreign land. Men are starving, no replacements are reaching it and the rest are losing heart. Take a settlement or march home.	true
+message_event_strings_title_jugness_msg_sicknessrom_Barbarian	Sickness in the Camp	true
+message_event_strings_title_jugness_msg_sicknessrom_Eastern	Sickness in the Camp	true
+message_event_strings_title_jugness_msg_sicknessrom_Hellenistic	Sickness in the Camp	true
+message_event_strings_title_jugness_msg_sicknessrom_Roman	Sickness in the Camp	true
+message_event_text_text_jugness_msg_sickness	A long siege has fouled the camp and sickness is spreading through your army. Storm the walls or lift the siege.	true
+message_event_strings_title_jugness_msg_winterrom_Barbarian	Winter Has Come	true
+message_event_strings_title_jugness_msg_winterrom_Eastern	Winter Has Come	true
+message_event_strings_title_jugness_msg_winterrom_Hellenistic	Winter Has Come	true
+message_event_strings_title_jugness_msg_winterrom_Roman	Winter Has Come	true
+message_event_text_text_jugness_msg_winter	Armies march slowly in the cold, and worst of all in the far north. Snow, mountain passes and the open sea will cost you men.	true
+message_event_strings_title_jugness_msg_harvestrom_Barbarian	Harvest Time	true
+message_event_strings_title_jugness_msg_harvestrom_Eastern	Harvest Time	true
+message_event_strings_title_jugness_msg_harvestrom_Hellenistic	Harvest Time	true
+message_event_strings_title_jugness_msg_harvestrom_Roman	Harvest Time	true
+message_event_text_text_jugness_msg_harvest	The harvest is coming in across your lands and food is up for the season. Some years are better than others.	true
+message_event_strings_title_jugness_msg_local_limitrom_Barbarian	Local Levies at Their Limit	true
+message_event_strings_title_jugness_msg_local_limitrom_Eastern	Local Levies at Their Limit	true
+message_event_strings_title_jugness_msg_local_limitrom_Hellenistic	Local Levies at Their Limit	true
+message_event_strings_title_jugness_msg_local_limitrom_Roman	Local Levies at Their Limit	true
+message_event_text_text_jugness_msg_local_limit	Local levies are at their limit: hold more provinces to raise more. Each province capital in a recruitment land supports five units of Local Troops.	true
+campaign_map_attritions_unit_card_tooltip_discipline	Hunger and sickness are killing your men. Take a settlement, march home or leave the siege lines to stop the losses.	true
+campaign_map_attritions_campaign_map_tooltip_discipline	Armies will suffer losses from hunger and sickness.	true
+message_event_strings_title_attrition_disciplinerom_Roman	Hunger and Sickness!	true
+message_event_text_text_roman_attrition_discipline	Hunger and sickness have cost your army men.	true

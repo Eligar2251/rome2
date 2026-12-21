@@ -1,0 +1,1488 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_chronicle.loc		
+effect_bundles_localised_title_jugness_chr_annals	The Annals	true
+effect_bundles_localised_description_jugness_chr_annals	Scholars study the chronicle of the age and learn from it. Research is faster and the people trust their rulers a little more.	true
+effect_bundles_localised_title_jugness_chr_heralds	Heralds	true
+effect_bundles_localised_description_jugness_chr_heralds	Heralds carry the news to every market and town. Trade quickens and the towns draw newcomers.	true
+dilemmas_localised_title_jugness_chr_rank_1	The Powers of the World	true
+dilemmas_localised_description_jugness_chr_rank_1	Your scribes have weighed every realm by its cities, its armies, its revenue and its buildings. Among all the nations of the world, your realm is reckoned a Superpower. Few would dare to stand against you.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_1FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_1FIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_1SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_1SECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_rank_2	The Powers of the World	true
+dilemmas_localised_description_jugness_chr_rank_2	Your scribes have weighed every realm by its cities, its armies, its revenue and its buildings. Among all the nations of the world, your realm is reckoned a Great Power. Kings and senates watch what you do.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_2FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_2FIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_2SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_2SECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_rank_3	The Powers of the World	true
+dilemmas_localised_description_jugness_chr_rank_3	Your scribes have weighed every realm by its cities, its armies, its revenue and its buildings. Among all the nations of the world, your realm is reckoned a Regional Power. Your neighbours take you seriously.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_3FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_3FIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_3SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_3SECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_rank_4	The Powers of the World	true
+dilemmas_localised_description_jugness_chr_rank_4	Your scribes have weighed every realm by its cities, its armies, its revenue and its buildings. Among all the nations of the world, your realm is reckoned a Minor Power. Greater states hardly notice you yet.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_4FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_4FIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_4SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_4SECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_rank_5	The Powers of the World	true
+dilemmas_localised_description_jugness_chr_rank_5	Your scribes have weighed every realm by its cities, its armies, its revenue and its buildings. Among all the nations of the world, your realm is still an Emerging Power. Everything lies ahead of you.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_5FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_5FIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_rank_5SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_rank_5SECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_season_spring	Spring Returns	true
+dilemmas_localised_description_jugness_chr_season_spring	The snow melts from the passes and the roads dry out. Spring is the season for marching: levies gather and generals unroll their maps.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_springFIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_springFIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_springSECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_springSECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_season_summer	High Summer	true
+dilemmas_localised_description_jugness_chr_season_summer	Long days and dry roads. Armies can march far in summer, but heat and dust wear down men who are a long way from home.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_summerFIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_summerFIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_summerSECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_summerSECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_season_autumn	The Harvest Is In	true
+dilemmas_localised_description_jugness_chr_season_autumn	The harvest is gathered and the year's taxes come in. Wise generals think of winter quarters before the autumn rains begin.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_autumnFIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_autumnFIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_autumnSECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_autumnSECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_season_winter	Winter Sets In	true
+dilemmas_localised_description_jugness_chr_season_winter	Cold winds close the mountain passes and storms rule the sea. Most armies keep to their camps and wait for spring.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_winterFIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_winterFIRST	The scribes add it to the chronicle. (+10 gold)	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_season_winterSECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_season_winterSECOND	Heralds carry the news across your lands. (+10 gold)	true
+dilemmas_localised_title_jugness_chr_h001	272 BC: Tarentum Yields	true
+dilemmas_localised_description_jugness_chr_h001	In our history, Tarentum surrendered to Rome in 272 BC, soon after King Pyrrhus left Italy. The Greek cities of the south passed under Roman power.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h001FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h001FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h001SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h001SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h002	272 BC: The Death of Pyrrhus	true
+dilemmas_localised_description_jugness_chr_h002	In our history, Pyrrhus of Epirus was killed in street fighting at Argos in 272 BC. It is said an old woman stunned him with a roof tile thrown from a house top.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h002FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h002FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h002SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h002SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h003	270 BC: Rhegium Retaken	true
+dilemmas_localised_description_jugness_chr_h003	In our history, Rome stormed Rhegium in 270 BC and punished the mutinous Campanian garrison that had seized the city years before.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h003FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h003FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h003SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h003SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h004	270 BC: A Sun-Centred World	true
+dilemmas_localised_description_jugness_chr_h004	Around this time, in our history, Aristarchus of Samos argued that the Earth turns around the Sun. Few of his fellow scholars believed him.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h004FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h004FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h004SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h004SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h005	269 BC: Roman Silver	true
+dilemmas_localised_description_jugness_chr_h005	In our history, Rome began to strike its own silver coins around 269 BC, a sign that the city now traded and fought on a Mediterranean scale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h005FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h005FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h005SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h005SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h006	268 BC: The Colony of Ariminum	true
+dilemmas_localised_description_jugness_chr_h006	In our history, Rome founded a Latin colony at Ariminum on the Adriatic in 268 BC, a gateway to the plains of the Po.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h006FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h006FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h006SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h006SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h007	267 BC: The Chremonidean War	true
+dilemmas_localised_description_jugness_chr_h007	In our history, Athens and Sparta, backed by Ptolemy II, rose against Antigonus Gonatas of Macedon around 267 BC in a last bid for Greek freedom.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h007FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h007FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h007SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h007SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h008	266 BC: Master of Italy	true
+dilemmas_localised_description_jugness_chr_h008	In our history, the Sallentini and Messapians submitted to Rome in 266 BC. From the straits of Messana to the Arno, Italy answered to the Senate.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h008FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h008FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h008SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h008SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h009	264 BC: The Crossing to Messana	true
+dilemmas_localised_description_jugness_chr_h009	In our history, Rome answered a call from the Mamertines of Messana in 264 BC and sent an army across to Sicily. So began the First Punic War with Carthage.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h009FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h009FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h009SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h009SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h010	264 BC: Games for the Dead	true
+dilemmas_localised_description_jugness_chr_h010	In our history, the first gladiator fights in Rome were held in 264 BC, at the funeral of Decimus Junius Brutus Pera.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h010FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h010FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h010SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h010SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h011	263 BC: Hiero Changes Sides	true
+dilemmas_localised_description_jugness_chr_h011	In our history, Hiero II of Syracuse made peace with Rome in 263 BC and became its loyal ally for the rest of his long life.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h011FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h011FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h011SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h011SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h012	262 BC: Athens Surrenders	true
+dilemmas_localised_description_jugness_chr_h012	In our history, Athens surrendered to Antigonus Gonatas around 262 BC. A Macedonian garrison held the city for a generation.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h012FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h012FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h012SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h012SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h013	261 BC: The Sack of Agrigentum	true
+dilemmas_localised_description_jugness_chr_h013	In our history, Rome took Agrigentum in Sicily after a long siege in 261 BC and sold its people into slavery.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h013FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h013FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h013SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h013SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h014	261 BC: Rome Builds a Fleet	true
+dilemmas_localised_description_jugness_chr_h014	In our history, Rome resolved in 261 BC to challenge Carthage at sea. Legend says a wrecked Punic warship served as the model for a hundred new quinqueremes.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h014FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h014FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h014SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h014SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h015	260 BC: Mylae	true
+dilemmas_localised_description_jugness_chr_h015	In our history, Gaius Duilius won Rome's first great sea victory off Mylae in 260 BC, using boarding bridges to turn a sea fight into a land battle.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h015FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h015FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h015SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h015SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h016	256 BC: Ecnomus	true
+dilemmas_localised_description_jugness_chr_h016	In our history, some three hundred thousand men fought at Cape Ecnomus in 256 BC, one of the largest sea battles of the ancient world. Rome won.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h016FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h016FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h016SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h016SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h017	256 BC: Regulus in Africa	true
+dilemmas_localised_description_jugness_chr_h017	In our history, the consul Marcus Atilius Regulus landed in Africa in 256 BC and marched on Carthage itself.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h017FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h017FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h017SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h017SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h018	255 BC: Xanthippus	true
+dilemmas_localised_description_jugness_chr_h018	In our history, the Spartan mercenary Xanthippus led Carthage to victory near Tunis in 255 BC. Regulus was taken prisoner.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h018FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h018FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h018SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h018SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h019	250 BC: The Elephants of Panormus	true
+dilemmas_localised_description_jugness_chr_h019	In our history, Lucius Caecilius Metellus routed a Punic army at Panormus in 250 BC and captured its war elephants, which were paraded through Rome.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h019FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h019FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h019SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h019SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h020	250 BC: The Siege of Lilybaeum	true
+dilemmas_localised_description_jugness_chr_h020	In our history, Rome laid siege to Lilybaeum, Carthage's great fortress in western Sicily, in 250 BC. It never fell by force.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h020FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h020FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h020SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h020SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h021	250 BC: A Greek Kingdom in Bactria	true
+dilemmas_localised_description_jugness_chr_h021	Around this time, in our history, Diodotus, Seleucid governor of Bactria, began to rule as a king in his own right.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h021FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h021FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h021SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h021SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h022	249 BC: Drepana	true
+dilemmas_localised_description_jugness_chr_h022	In our history, Publius Claudius Pulcher lost most of his fleet at Drepana in 249 BC. Before the battle he had thrown the sacred chickens into the sea when they refused to eat.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h022FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h022FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h022SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h022SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h023	247 BC: Hamilcar Barca	true
+dilemmas_localised_description_jugness_chr_h023	In our history, Hamilcar Barca took command of the Punic forces in Sicily in 247 BC and waged a long guerrilla war from Mount Eryx.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h023FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h023FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h023SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h023SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h024	247 BC: The Era of Arsaces	true
+dilemmas_localised_description_jugness_chr_h024	In our history, the Parthians later counted their years from 247 BC, the era of Arsaces, first king of their line.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h024FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h024FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h024SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h024SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h025	246 BC: Ptolemy III	true
+dilemmas_localised_description_jugness_chr_h025	In our history, Ptolemy II died in 246 BC and his son Ptolemy III Euergetes became king of Egypt.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h025FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h025FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h025SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h025SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h026	246 BC: The Laodicean War	true
+dilemmas_localised_description_jugness_chr_h026	In our history, Antiochus II died in 246 BC amid a feud between his two queens, and Ptolemy III marched into Syria to support his sister. The Third Syrian War had begun.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h026FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h026FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h026SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h026SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h027	243 BC: Acrocorinth	true
+dilemmas_localised_description_jugness_chr_h027	In our history, Aratus seized the citadel of Corinth from its Macedonian garrison in a night attack in 243 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h027FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h027FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h027SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h027SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h028	241 BC: The Aegates Islands	true
+dilemmas_localised_description_jugness_chr_h028	In our history, the consul Gaius Lutatius Catulus destroyed a Punic relief fleet off the Aegates Islands in March 241 BC. Carthage asked for peace.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h028FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h028FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h028SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h028SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h029	241 BC: Peace of Lutatius	true
+dilemmas_localised_description_jugness_chr_h029	In our history, the First Punic War ended in 241 BC. Carthage gave up Sicily and agreed to pay a heavy indemnity.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h029FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h029FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h029SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h029SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h030	240 BC: The Truceless War	true
+dilemmas_localised_description_jugness_chr_h030	In our history, Carthage's unpaid mercenaries revolted in 240 BC and were joined by the Libyan towns. The war was fought with terrible cruelty on both sides.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h030FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h030FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h030SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h030SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h031	240 BC: Measuring the Earth	true
+dilemmas_localised_description_jugness_chr_h031	Around this time, in our history, Eratosthenes of Alexandria worked out the size of the Earth from the shadows cast at noon in two Egyptian cities.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h031FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h031FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h031SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h031SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h032	240 BC: A Latin Stage	true
+dilemmas_localised_description_jugness_chr_h032	In our history, Livius Andronicus, a Greek freedman, staged the first play in Latin at Rome in 240 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h032FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h032FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h032SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h032SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h033	238 BC: Sardinia Seized	true
+dilemmas_localised_description_jugness_chr_h033	In our history, Rome took Sardinia from a weakened Carthage around 238 BC and demanded more silver besides. Carthage never forgot it.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h033FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h033FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h033SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h033SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h034	237 BC: Hamilcar Sails West	true
+dilemmas_localised_description_jugness_chr_h034	In our history, Hamilcar Barca crossed to Iberia in 237 BC to build Carthage a new empire there. He took his young son Hannibal with him.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h034FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h034FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h034SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h034SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h035	235 BC: The Gates of Janus Closed	true
+dilemmas_localised_description_jugness_chr_h035	In our history, Rome closed the gates of the temple of Janus in 235 BC, a sign that the city was at peace. It would not happen again for two centuries.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h035FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h035FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h035SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h035SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h036	235 BC: Cleomenes III	true
+dilemmas_localised_description_jugness_chr_h036	In our history, Cleomenes III became king of Sparta in 235 BC. He would try to make Sparta great again.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h036FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h036FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h036SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h036SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h037	229 BC: Queen Teuta	true
+dilemmas_localised_description_jugness_chr_h037	In our history, Rome sent its fleet against the Illyrian pirates of Queen Teuta in 229 BC. It was Rome's first war across the Adriatic.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h037FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h037FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h037SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h037SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h038	229 BC: Hamilcar Drowns	true
+dilemmas_localised_description_jugness_chr_h038	In our history, Hamilcar Barca drowned in an Iberian river around 229 BC. His son-in-law Hasdrubal took command.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h038FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h038FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h038SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h038SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h039	227 BC: The First Provinces	true
+dilemmas_localised_description_jugness_chr_h039	In our history, Rome began sending praetors to govern Sicily and Sardinia each year from 227 BC: the first Roman provinces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h039FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h039FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h039SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h039SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h040	226 BC: The Colossus Falls	true
+dilemmas_localised_description_jugness_chr_h040	In our history, an earthquake toppled the Colossus of Rhodes around 226 BC. The broken giant lay where it fell for centuries.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h040FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h040FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h040SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h040SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h041	226 BC: The Ebro Treaty	true
+dilemmas_localised_description_jugness_chr_h041	In our history, Rome and Hasdrubal agreed around 226 BC that Carthage would not take an army north of the Ebro.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h041FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h041FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h041SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h041SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h042	225 BC: Telamon	true
+dilemmas_localised_description_jugness_chr_h042	In our history, a great Gallic army that had marched into Etruria was caught between two Roman armies at Telamon in 225 BC and destroyed.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h042FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h042FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h042SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h042SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h043	223 BC: Antiochus III	true
+dilemmas_localised_description_jugness_chr_h043	In our history, the young Antiochus III became Seleucid king in 223 BC. He would be called the Great.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h043FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h043FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h043SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h043SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h044	222 BC: Clastidium	true
+dilemmas_localised_description_jugness_chr_h044	In our history, Marcus Claudius Marcellus killed the Gallic king Viridomarus in single combat at Clastidium in 222 BC and won the rare spolia opima.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h044FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h044FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h044SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h044SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h045	222 BC: Sellasia	true
+dilemmas_localised_description_jugness_chr_h045	In our history, Antigonus Doson crushed Cleomenes III at Sellasia in 222 BC. For the first time an enemy army entered Sparta.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h045FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h045FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h045SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h045SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h046	221 BC: Hannibal Commands	true
+dilemmas_localised_description_jugness_chr_h046	In our history, Hasdrubal the Fair was murdered in 221 BC and the army in Iberia chose Hannibal, aged about twenty-six, as its general.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h046FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h046FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h046SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h046SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h047	221 BC: Philip V	true
+dilemmas_localised_description_jugness_chr_h047	In our history, Antigonus Doson died in 221 BC and the young Philip V became king of Macedon.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h047FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h047FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h047SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h047SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h048	220 BC: The Via Flaminia	true
+dilemmas_localised_description_jugness_chr_h048	In our history, Rome built the Via Flaminia across the Apennines to Ariminum around 220 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h048FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h048FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h048SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h048SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h049	219 BC: The Second Illyrian War	true
+dilemmas_localised_description_jugness_chr_h049	In our history, Rome drove Demetrius of Pharos out of Illyria in 219 BC. He fled to the court of Philip V.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h049FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h049FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h049SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h049SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h050	219 BC: The Fourth Syrian War	true
+dilemmas_localised_description_jugness_chr_h050	In our history, Antiochus III retook Seleucia in Pieria from Egypt in 219 BC and marched south into the Levant.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h050FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h050FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h050SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h050SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h051	219 BC: Saguntum Falls	true
+dilemmas_localised_description_jugness_chr_h051	In our history, Saguntum fell after eight months of siege at the end of 219 BC. Rome demanded that Carthage hand over Hannibal.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h051FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h051FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h051SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h051SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h052	218 BC: War Declared	true
+dilemmas_localised_description_jugness_chr_h052	In our history, a Roman envoy at Carthage in 218 BC held up a fold of his toga and offered peace or war. The Carthaginians told him to choose. He chose war.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h052FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h052FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h052SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h052SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h053	218 BC: Over the Alps	true
+dilemmas_localised_description_jugness_chr_h053	In our history, Hannibal crossed the Alps in the autumn of 218 BC. He reached Italy with perhaps half the army he had led out of Iberia.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h053FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h053FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h053SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h053SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h054	218 BC: Trebia	true
+dilemmas_localised_description_jugness_chr_h054	In our history, Hannibal ambushed a Roman army by the river Trebia on a freezing December morning in 218 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h054FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h054FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h054SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h054SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h055	217 BC: Lake Trasimene	true
+dilemmas_localised_description_jugness_chr_h055	In our history, Hannibal trapped the consul Flaminius in the morning mist beside Lake Trasimene in 217 BC. Flaminius and most of his army died.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h055FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h055FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h055SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h055SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h056	217 BC: Raphia	true
+dilemmas_localised_description_jugness_chr_h056	In our history, Ptolemy IV defeated Antiochus III at Raphia in 217 BC, a battle of war elephants and huge phalanxes.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h056FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h056FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h056SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h056SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h057	216 BC: Cannae	true
+dilemmas_localised_description_jugness_chr_h057	In our history, Hannibal surrounded and destroyed a huge Roman army at Cannae in August 216 BC. It was the worst defeat Rome ever suffered.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h057FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h057FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h057SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h057SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h058	216 BC: Capua Defects	true
+dilemmas_localised_description_jugness_chr_h058	In our history, Capua, second city of Italy, went over to Hannibal after Cannae in 216 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h058FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h058FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h058SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h058SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h059	215 BC: Philip and Hannibal	true
+dilemmas_localised_description_jugness_chr_h059	In our history, Philip V of Macedon made an alliance with Hannibal in 215 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h059FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h059FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h059SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h059SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h060	215 BC: Death of Hiero	true
+dilemmas_localised_description_jugness_chr_h060	In our history, Hiero II of Syracuse died in 215 BC, aged about ninety. His successors soon turned against Rome.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h060FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h060FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h060SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h060SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h061	214 BC: The First Macedonian War	true
+dilemmas_localised_description_jugness_chr_h061	In our history, Rome went to war with Philip V in 214 BC, mostly by sea and through Greek allies.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h061FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h061FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h061SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h061SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h062	214 BC: The Engines of Archimedes	true
+dilemmas_localised_description_jugness_chr_h062	In our history, Marcellus attacked Syracuse in 214 BC. The machines of Archimedes kept the Roman ships and siege towers at bay for many months.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h062FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h062FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h062SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h062SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h063	212 BC: Tarentum Betrayed	true
+dilemmas_localised_description_jugness_chr_h063	In our history, Hannibal took the city of Tarentum by night in 212 BC, though the Roman garrison held out in the citadel.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h063FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h063FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h063SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h063SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h064	212 BC: Syracuse Falls	true
+dilemmas_localised_description_jugness_chr_h064	In our history, Syracuse fell to Marcellus in 212 BC. Archimedes was killed by a Roman soldier, it is said while drawing figures in the sand.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h064FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h064FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h064SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h064SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h065	211 BC: Hannibal at the Gates	true
+dilemmas_localised_description_jugness_chr_h065	In our history, Hannibal marched on Rome itself in 211 BC to draw the besiegers away from Capua. Rome did not move.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h065FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h065FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h065SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h065SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h066	211 BC: The Scipios Fall	true
+dilemmas_localised_description_jugness_chr_h066	In our history, the brothers Publius and Gnaeus Scipio were both killed fighting the Carthaginians in Iberia in 211 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h066FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h066FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h066SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h066SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h067	211 BC: Capua Falls	true
+dilemmas_localised_description_jugness_chr_h067	In our history, Capua surrendered to Rome in 211 BC. Its leaders were executed and its lands taken.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h067FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h067FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h067SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h067SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h068	210 BC: Young Scipio	true
+dilemmas_localised_description_jugness_chr_h068	In our history, the people of Rome gave the command in Iberia to Publius Cornelius Scipio, aged about twenty-five, in 210 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h068FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h068FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h068SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h068SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h069	210 BC: The Anabasis of Antiochus	true
+dilemmas_localised_description_jugness_chr_h069	In our history, Antiochus III set out around 210 BC on a great march to win back the eastern lands of Alexander.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h069FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h069FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h069SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h069SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h070	209 BC: New Carthage	true
+dilemmas_localised_description_jugness_chr_h070	In our history, Scipio stormed New Carthage, Carthage's capital in Iberia, in 209 BC, wading across a lagoon at low tide.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h070FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h070FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h070SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h070SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h071	208 BC: Marcellus Ambushed	true
+dilemmas_localised_description_jugness_chr_h071	In our history, Marcus Claudius Marcellus, the Sword of Rome, was killed in a skirmish with Hannibal's cavalry in 208 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h071FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h071FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h071SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h071SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h072	207 BC: The Metaurus	true
+dilemmas_localised_description_jugness_chr_h072	In our history, Rome destroyed Hasdrubal's army at the Metaurus in 207 BC. His head was thrown into Hannibal's camp.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h072FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h072FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h072SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h072SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h073	207 BC: Mantinea	true
+dilemmas_localised_description_jugness_chr_h073	In our history, Philopoemen of the Achaean League defeated Sparta at Mantinea in 207 BC and killed its ruler Machanidas with his own hand.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h073FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h073FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h073SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h073SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h074	206 BC: Ilipa	true
+dilemmas_localised_description_jugness_chr_h074	In our history, Scipio won the battle of Ilipa in 206 BC. Carthage lost Iberia.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h074FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h074FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h074SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h074SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h075	206 BC: To the Hindu Kush	true
+dilemmas_localised_description_jugness_chr_h075	In our history, Antiochus III made peace with Euthydemus of Bactria around 206 BC and crossed the Hindu Kush to meet an Indian king.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h075FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h075FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h075SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h075SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h076	206 BC: Upper Egypt Rebels	true
+dilemmas_localised_description_jugness_chr_h076	In our history, the south of Egypt rose against the Ptolemies in 206 BC and was ruled by native pharaohs for twenty years.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h076FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h076FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h076SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h076SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h077	205 BC: Peace of Phoenice	true
+dilemmas_localised_description_jugness_chr_h077	In our history, Rome and Philip V made peace at Phoenice in 205 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h077FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h077FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h077SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h077SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h078	204 BC: The Mother of the Gods	true
+dilemmas_localised_description_jugness_chr_h078	In our history, a sacred black stone of the goddess Cybele was brought from Asia to Rome in 204 BC, on the advice of the Sibylline books.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h078FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h078FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h078SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h078SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h079	204 BC: Scipio in Africa	true
+dilemmas_localised_description_jugness_chr_h079	In our history, Scipio landed in Africa near Utica in 204 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h079FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h079FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h079SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h079SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h080	203 BC: The Great Plains	true
+dilemmas_localised_description_jugness_chr_h080	In our history, Scipio beat the Carthaginians and Numidians on the Great Plains in 203 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h080FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h080FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h080SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h080SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h081	203 BC: Masinissa	true
+dilemmas_localised_description_jugness_chr_h081	In our history, Syphax of Numidia was captured in 203 BC, and Rome's friend Masinissa became king of the Numidians.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h081FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h081FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h081SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h081SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h082	203 BC: Hannibal Recalled	true
+dilemmas_localised_description_jugness_chr_h082	In our history, Carthage called Hannibal home from Italy in 203 BC, after fifteen years of war there.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h082FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h082FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h082SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h082SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h083	202 BC: Zama	true
+dilemmas_localised_description_jugness_chr_h083	In our history, Scipio defeated Hannibal at Zama in October 202 BC. Rome called him Africanus.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h083FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h083FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h083SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h083SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h084	201 BC: Carthage Humbled	true
+dilemmas_localised_description_jugness_chr_h084	In our history, Carthage made peace in 201 BC. It gave up its fleet and its elephants and could not make war without Rome's leave.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h084FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h084FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h084SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h084SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h085	201 BC: Chios	true
+dilemmas_localised_description_jugness_chr_h085	In our history, Rhodes and Pergamon fought Philip V's fleet off Chios in 201 BC and asked Rome for help.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h085FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h085FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h085SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h085SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h086	200 BC: The Second Macedonian War	true
+dilemmas_localised_description_jugness_chr_h086	In our history, Rome declared war on Philip V in 200 BC, only a year after the peace with Carthage.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h086FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h086FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h086SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h086SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h087	200 BC: Panium	true
+dilemmas_localised_description_jugness_chr_h087	In our history, Antiochus III defeated the Ptolemaic army at Panium around 200 BC and took Coele-Syria from Egypt.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h087FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h087FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h087SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h087SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h088	197 BC: Cynoscephalae	true
+dilemmas_localised_description_jugness_chr_h088	In our history, Roman legions beat the Macedonian phalanx on the hills of Cynoscephalae in 197 BC. Philip V sued for peace.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h088FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h088FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h088SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h088SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h089	196 BC: The Memphis Decree	true
+dilemmas_localised_description_jugness_chr_h089	In our history, the priests of Egypt honoured the young Ptolemy V in a decree of 196 BC carved in three scripts. One copy, the Rosetta Stone, would unlock the hieroglyphs.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h089FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h089FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h089SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h089SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h090	196 BC: The Freedom of the Greeks	true
+dilemmas_localised_description_jugness_chr_h090	In our history, Flamininus proclaimed the freedom of the Greeks at the Isthmian Games of 196 BC. The cheering, it is said, knocked birds out of the sky.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h090FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h090FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h090SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h090SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h091	195 BC: The Women Win	true
+dilemmas_localised_description_jugness_chr_h091	In our history, the women of Rome crowded the Forum in 195 BC until the Oppian Law was repealed, over the protests of Cato.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h091FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h091FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h091SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h091SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h092	195 BC: Hannibal Flees	true
+dilemmas_localised_description_jugness_chr_h092	In our history, Hannibal fled Carthage in 195 BC and took refuge with Antiochus III.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h092FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h092FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h092SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h092SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h093	192 BC: Antiochus in Greece	true
+dilemmas_localised_description_jugness_chr_h093	In our history, Antiochus III landed in Greece in 192 BC at the call of the Aetolians.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h093FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h093FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h093SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h093SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h094	191 BC: Thermopylae	true
+dilemmas_localised_description_jugness_chr_h094	In our history, Rome drove Antiochus III from the pass of Thermopylae in 191 BC. Cato led the troops along the mountain path.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h094FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h094FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h094SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h094SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h095	190 BC: The Eurymedon	true
+dilemmas_localised_description_jugness_chr_h095	In our history, a Rhodian fleet beat a Seleucid fleet led by Hannibal off the Eurymedon in 190 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h095FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h095FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h095SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h095SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h096	190 BC: Magnesia	true
+dilemmas_localised_description_jugness_chr_h096	In our history, Lucius Scipio and Eumenes II broke the army of Antiochus III at Magnesia around the turn of 190 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h096FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h096FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h096SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h096SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h097	188 BC: Treaty of Apamea	true
+dilemmas_localised_description_jugness_chr_h097	In our history, Antiochus III gave up all his lands west of the Taurus mountains in the Treaty of Apamea in 188 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h097FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h097FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h097SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h097SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h098	187 BC: Death of Antiochus	true
+dilemmas_localised_description_jugness_chr_h098	In our history, Antiochus III was killed in 187 BC while plundering a temple in Elymais to pay his debt to Rome.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h098FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h098FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h098SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h098SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h099	186 BC: The Bacchanalia	true
+dilemmas_localised_description_jugness_chr_h099	In our history, the Senate cracked down on the secret rites of Bacchus across Italy in 186 BC. Some seven thousand people were said to be implicated.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h099FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h099FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h099SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h099SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h100	184 BC: Cato the Censor	true
+dilemmas_localised_description_jugness_chr_h100	In our history, Cato was elected censor in 184 BC and struck senators off the rolls for luxury and vice.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h100FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h100FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h100SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h100SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h101	183 BC: The Last of the Greeks	true
+dilemmas_localised_description_jugness_chr_h101	In our history, Philopoemen of the Achaean League was captured by the Messenians and made to drink poison in 183 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h101FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h101FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h101SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h101SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h102	183 BC: Death of Hannibal	true
+dilemmas_localised_description_jugness_chr_h102	In our history, Hannibal took poison in Bithynia around 183 BC rather than be handed over to Rome.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h102FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h102FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h102SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h102SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h103	183 BC: Death of Scipio Africanus	true
+dilemmas_localised_description_jugness_chr_h103	In our history, Scipio Africanus died around 183 BC on his estate at Liternum, bitter at his ungrateful city.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h103FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h103FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h103SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h103SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h104	181 BC: Aquileia	true
+dilemmas_localised_description_jugness_chr_h104	In our history, Rome founded the colony of Aquileia at the head of the Adriatic in 181 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h104FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h104FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h104SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h104SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h105	180 BC: Pestilence	true
+dilemmas_localised_description_jugness_chr_h105	In our history, a plague swept through Rome and Italy around 180 BC. Many leading Romans were among the dead.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h105FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h105FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h105SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h105SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h106	179 BC: Perseus	true
+dilemmas_localised_description_jugness_chr_h106	In our history, Philip V died in 179 BC and his son Perseus became the last king of Macedon.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h106FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h106FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h106SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h106SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h107	175 BC: Antiochus IV	true
+dilemmas_localised_description_jugness_chr_h107	In our history, Antiochus IV Epiphanes became Seleucid king in 175 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h107FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h107FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h107SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h107SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h108	171 BC: The Third Macedonian War	true
+dilemmas_localised_description_jugness_chr_h108	In our history, Rome declared war on Perseus of Macedon in 171 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h108FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h108FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h108SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h108SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h109	168 BC: Pydna	true
+dilemmas_localised_description_jugness_chr_h109	In our history, Lucius Aemilius Paullus destroyed the Macedonian phalanx at Pydna in June 168 BC. Perseus was led in his triumph.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h109FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h109FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h109SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h109SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h110	168 BC: The Circle in the Sand	true
+dilemmas_localised_description_jugness_chr_h110	In our history, the Roman envoy Popillius Laenas drew a circle around Antiochus IV outside Alexandria in 168 BC and told him to answer before stepping out of it. The king left Egypt.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h110FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h110FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h110SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h110SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h111	167 BC: Epirus Enslaved	true
+dilemmas_localised_description_jugness_chr_h111	In our history, Rome sacked seventy towns of Epirus in 167 BC and sold some hundred and fifty thousand people into slavery.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h111FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h111FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h111SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h111SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h112	167 BC: Polybius	true
+dilemmas_localised_description_jugness_chr_h112	In our history, a thousand Achaean hostages were taken to Italy in 167 BC. One of them, Polybius, would write the history of Rome's rise.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h112FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h112FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h112SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h112SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h113	166 BC: The Maccabees	true
+dilemmas_localised_description_jugness_chr_h113	In our history, Judas Maccabeus led a Jewish revolt against Antiochus IV around 166 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h113FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h113FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h113SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h113SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h114	164 BC: Death of Antiochus IV	true
+dilemmas_localised_description_jugness_chr_h114	In our history, Antiochus IV died on campaign in Persia in 164 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h114FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h114FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h114SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h114SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h115	164 BC: The Temple Restored	true
+dilemmas_localised_description_jugness_chr_h115	In our history, Judas Maccabeus retook Jerusalem and rededicated the Temple in December 164 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h115FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h115FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h115SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h115SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h116	160 BC: Aemilius Paullus	true
+dilemmas_localised_description_jugness_chr_h116	In our history, Lucius Aemilius Paullus, victor of Pydna, died in 160 BC so poor that his widow's dowry had to be sold.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h116FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h116FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h116SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h116SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h117	155 BC: Philosophers in Rome	true
+dilemmas_localised_description_jugness_chr_h117	In our history, Athens sent three philosophers to Rome in 155 BC. Carneades argued for justice one day and against it the next, and Cato had them sent home.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h117FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h117FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h117SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h117SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h118	155 BC: The Lusitanian War	true
+dilemmas_localised_description_jugness_chr_h118	In our history, the Lusitanians of the far west rose against Rome around 155 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h118FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h118FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h118SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h118SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h119	153 BC: The First of January	true
+dilemmas_localised_description_jugness_chr_h119	In our history, Roman consuls began their year on the first of January from 153 BC, because of trouble in Spain. The date stuck.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h119FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h119FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h119SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h119SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h120	150 BC: The Treachery of Galba	true
+dilemmas_localised_description_jugness_chr_h120	In our history, the praetor Servius Sulpicius Galba promised land to the Lusitanians in 150 BC, then massacred them when they laid down their arms.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h120FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h120FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h120SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h120SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h121	149 BC: The Third Punic War	true
+dilemmas_localised_description_jugness_chr_h121	In our history, Rome declared war on Carthage in 149 BC and ordered the city to move inland. Carthage refused.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h121FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h121FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h121SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h121SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h122	149 BC: Cato Dies	true
+dilemmas_localised_description_jugness_chr_h122	In our history, Cato the Elder died in 149 BC, aged about eighty-five. He had ended his speeches with the demand that Carthage be destroyed.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h122FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h122FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h122SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h122SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h123	148 BC: The Last Pydna	true
+dilemmas_localised_description_jugness_chr_h123	In our history, Rome defeated Andriscus near Pydna in 148 BC. Macedon soon became a Roman province.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h123FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h123FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h123SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h123SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h124	148 BC: Death of Masinissa	true
+dilemmas_localised_description_jugness_chr_h124	In our history, Masinissa of Numidia died in 148 BC, past ninety, after ruling for more than fifty years.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h124FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h124FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h124SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h124SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h125	147 BC: Scipio Aemilianus	true
+dilemmas_localised_description_jugness_chr_h125	In our history, Scipio Aemilianus was made consul for 147 BC and given the war against Carthage, though he was too young for the office.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h125FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h125FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h125SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h125SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h126	147 BC: Viriathus	true
+dilemmas_localised_description_jugness_chr_h126	In our history, the shepherd Viriathus escaped a Roman trap in 147 BC and began to lead the Lusitanians against Rome.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h126FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h126FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h126SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h126SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h127	146 BC: Carthage Destroyed	true
+dilemmas_localised_description_jugness_chr_h127	In our history, Scipio Aemilianus stormed Carthage in the spring of 146 BC. The city was burned and its survivors enslaved. Rome made its land the province of Africa.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h127FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h127FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h127SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h127SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h128	146 BC: Corinth Destroyed	true
+dilemmas_localised_description_jugness_chr_h128	In our history, the consul Lucius Mummius destroyed Corinth in 146 BC after defeating the Achaean League. Greece fell under Rome.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h128FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h128FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h128SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h128SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h129	142 BC: A Free Judea	true
+dilemmas_localised_description_jugness_chr_h129	In our history, Simon Maccabeus won freedom from Seleucid taxes in 142 BC, and Judea became independent.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h129FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h129FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h129SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h129SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h130	141 BC: Seleucia on the Tigris	true
+dilemmas_localised_description_jugness_chr_h130	In our history, Mithridates I of Parthia captured Seleucia on the Tigris around 141 BC. Mesopotamia passed to the Parthians.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h130FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h130FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h130SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h130SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h131	139 BC: Viriathus Betrayed	true
+dilemmas_localised_description_jugness_chr_h131	In our history, Viriathus was murdered in his sleep by his own envoys, bribed by Rome, in 139 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h131FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h131FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h131SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h131SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h132	135 BC: Eunus	true
+dilemmas_localised_description_jugness_chr_h132	In our history, the slaves of Sicily rose under Eunus, a Syrian who claimed to be a prophet, around 135 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h132FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h132FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h132SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h132SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h133	133 BC: Numantia Falls	true
+dilemmas_localised_description_jugness_chr_h133	In our history, Numantia fell to Rome in 133 BC after a long siege. Many defenders chose death over surrender.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h133FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h133FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h133SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h133SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h134	133 BC: Tiberius Gracchus	true
+dilemmas_localised_description_jugness_chr_h134	In our history, the tribune Tiberius Gracchus was clubbed to death by senators in 133 BC for pushing a land law for the poor.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h134FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h134FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h134SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h134SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h135	133 BC: The Will of Attalus	true
+dilemmas_localised_description_jugness_chr_h135	In our history, Attalus III died in 133 BC and left his kingdom of Pergamon to the Roman people.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h135FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h135FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h135SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h135SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h136	130 BC: Hipparchus	true
+dilemmas_localised_description_jugness_chr_h136	Around this time, in our history, the astronomer Hipparchus drew up a catalogue of stars and found the slow wobble of the heavens.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h136FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h136FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h136SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h136SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h137	129 BC: Antiochus VII Falls	true
+dilemmas_localised_description_jugness_chr_h137	In our history, Antiochus VII was killed fighting the Parthians in 129 BC. The Seleucids lost the east for good.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h137FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h137FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h137SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h137SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h138	129 BC: The Province of Asia	true
+dilemmas_localised_description_jugness_chr_h138	In our history, Rome organised the old kingdom of Pergamon as the province of Asia around 129 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h138FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h138FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h138SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h138SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h139	123 BC: Gaius Gracchus	true
+dilemmas_localised_description_jugness_chr_h139	In our history, Gaius Gracchus, brother of Tiberius, became tribune in 123 BC with plans for cheap grain, new colonies and fairer courts.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h139FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h139FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h139SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h139SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h140	121 BC: The Arverni Defeated	true
+dilemmas_localised_description_jugness_chr_h140	In our history, Rome defeated the Allobroges and the Arverni in 121 BC and began to rule southern Gaul.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h140FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h140FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h140SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h140SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h141	121 BC: Death of Gaius Gracchus	true
+dilemmas_localised_description_jugness_chr_h141	In our history, Gaius Gracchus was hunted down and killed in 121 BC. Some three thousand of his followers died with him.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h141FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h141FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h141SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h141SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h142	120 BC: Mithridates of Pontus	true
+dilemmas_localised_description_jugness_chr_h142	Around 120 BC, in our history, the boy Mithridates VI became king of Pontus. He would be Rome's deadliest enemy in the east.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h142FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h142FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h142SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h142SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h143	118 BC: Narbo Martius	true
+dilemmas_localised_description_jugness_chr_h143	In our history, Rome founded the colony of Narbo Martius in southern Gaul in 118 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h143FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h143FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h143SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h143SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h144	113 BC: Noreia	true
+dilemmas_localised_description_jugness_chr_h144	In our history, the Cimbri, a wandering northern people, destroyed a Roman army at Noreia in 113 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h144FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h144FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h144SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h144SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h145	112 BC: Cirta	true
+dilemmas_localised_description_jugness_chr_h145	In our history, Jugurtha took Cirta in 112 BC and killed his rival and the Italian traders in the town.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h145FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h145FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h145SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h145SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h146	111 BC: The Jugurthine War	true
+dilemmas_localised_description_jugness_chr_h146	In our history, Rome declared war on Jugurtha in 111 BC. He was said to have remarked that Rome was a city for sale.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h146FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h146FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h146SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h146SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h147	107 BC: Marius	true
+dilemmas_localised_description_jugness_chr_h147	In our history, Gaius Marius, a new man, was elected consul in 107 BC and enlisted poor citizens with no property into the legions.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h147FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h147FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h147SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h147SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h148	106 BC: Cicero Born	true
+dilemmas_localised_description_jugness_chr_h148	In our history, Marcus Tullius Cicero was born at Arpinum in 106 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h148FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h148FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h148SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h148SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h149	106 BC: Pompey Born	true
+dilemmas_localised_description_jugness_chr_h149	In our history, Gnaeus Pompeius, later called Magnus, was born in 106 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h149FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h149FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h149SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h149SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h150	105 BC: Jugurtha Betrayed	true
+dilemmas_localised_description_jugness_chr_h150	In our history, King Bocchus of Mauretania handed Jugurtha over to Marius' quaestor, Lucius Cornelius Sulla, around 105 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h150FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h150FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h150SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h150SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h151	105 BC: Arausio	true
+dilemmas_localised_description_jugness_chr_h151	In our history, the Cimbri and Teutones destroyed two Roman armies at Arausio in October 105 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h151FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h151FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h151SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h151SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h152	102 BC: Aquae Sextiae	true
+dilemmas_localised_description_jugness_chr_h152	In our history, Marius destroyed the Teutones near Aquae Sextiae in 102 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h152FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h152FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h152SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h152SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h153	101 BC: Vercellae	true
+dilemmas_localised_description_jugness_chr_h153	In our history, Marius and Catulus destroyed the Cimbri at Vercellae in 101 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h153FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h153FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h153SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h153SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h154	100 BC: Caesar Born	true
+dilemmas_localised_description_jugness_chr_h154	In our history, Gaius Julius Caesar was born in July 100 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h154FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h154FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h154SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h154SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h155	95 BC: Tigranes the Great	true
+dilemmas_localised_description_jugness_chr_h155	In our history, Tigranes II became king of Armenia around 95 BC and built a short-lived empire.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h155FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h155FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h155SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h155SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h156	92 BC: Rome Meets Parthia	true
+dilemmas_localised_description_jugness_chr_h156	Around this time, in our history, Sulla met a Parthian envoy on the Euphrates, the first meeting of the two powers.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h156FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h156FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h156SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h156SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h157	91 BC: The Social War	true
+dilemmas_localised_description_jugness_chr_h157	In our history, the tribune Livius Drusus was murdered in 91 BC, and Rome's Italian allies rose in revolt to win citizenship.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h157FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h157FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h157SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h157SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h158	89 BC: Mithridates Strikes	true
+dilemmas_localised_description_jugness_chr_h158	In our history, Mithridates VI of Pontus overran Rome's province of Asia in 89 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h158FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h158FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h158SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h158SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h159	88 BC: The Asiatic Vespers	true
+dilemmas_localised_description_jugness_chr_h159	In our history, on orders from Mithridates in 88 BC, the cities of Asia killed some eighty thousand Romans and Italians in a single day.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h159FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h159FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h159SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h159SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h160	88 BC: Sulla Marches on Rome	true
+dilemmas_localised_description_jugness_chr_h160	In our history, the consul Sulla led his army against Rome itself in 88 BC, the first time a Roman general did so.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h160FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h160FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h160SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h160SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h161	86 BC: Athens Sacked	true
+dilemmas_localised_description_jugness_chr_h161	In our history, Sulla stormed Athens on the first of March 86 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h161FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h161FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h161SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h161SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h162	86 BC: Chaeronea	true
+dilemmas_localised_description_jugness_chr_h162	In our history, Sulla defeated the army of Mithridates at Chaeronea in 86 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h162FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h162FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h162SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h162SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h163	86 BC: Marius Dies	true
+dilemmas_localised_description_jugness_chr_h163	In our history, Gaius Marius died in 86 BC, only days into his seventh consulship.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h163FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h163FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h163SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h163SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h164	85 BC: Peace of Dardanus	true
+dilemmas_localised_description_jugness_chr_h164	In our history, Sulla made peace with Mithridates at Dardanus in 85 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h164FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h164FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h164SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h164SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h165	83 BC: Sulla Returns	true
+dilemmas_localised_description_jugness_chr_h165	In our history, Sulla landed at Brundisium in 83 BC with his veterans. Civil war followed.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h165FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h165FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h165SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h165SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h166	82 BC: The Colline Gate	true
+dilemmas_localised_description_jugness_chr_h166	In our history, Sulla won the civil war at the Colline Gate of Rome in November 82 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h166FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h166FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h166SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h166SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h167	82 BC: Dictator Sulla	true
+dilemmas_localised_description_jugness_chr_h167	In our history, Sulla made himself dictator in 82 BC and posted lists of enemies who could be killed for a reward.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h167FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h167FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h167SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h167SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h168	80 BC: Sertorius	true
+dilemmas_localised_description_jugness_chr_h168	In our history, the Marian general Quintus Sertorius raised Spain against Sulla's regime in 80 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h168FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h168FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h168SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h168SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h169	78 BC: Sulla Dies	true
+dilemmas_localised_description_jugness_chr_h169	In our history, Sulla died in 78 BC. His epitaph boasted that no friend had served him and no enemy wronged him without being repaid in full.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h169FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h169FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h169SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h169SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h170	75 BC: Caesar and the Pirates	true
+dilemmas_localised_description_jugness_chr_h170	In our history, the young Caesar was captured by pirates around 75 BC. He joked he would crucify them, and after his ransom was paid, he did.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h170FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h170FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h170SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h170SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h171	74 BC: The Third Mithridatic War	true
+dilemmas_localised_description_jugness_chr_h171	In our history, Mithridates invaded Bithynia around 74 BC and war with Rome began again.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h171FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h171FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h171SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h171SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h172	73 BC: Spartacus	true
+dilemmas_localised_description_jugness_chr_h172	In our history, the gladiator Spartacus broke out of a school at Capua in 73 BC with some seventy companions. Soon he led an army.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h172FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h172FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h172SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h172SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h173	71 BC: The End of Spartacus	true
+dilemmas_localised_description_jugness_chr_h173	In our history, Crassus destroyed the slave army in 71 BC. Six thousand captives were crucified along the Appian Way.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h173FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h173FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h173SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h173SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h174	70 BC: Pompey and Crassus	true
+dilemmas_localised_description_jugness_chr_h174	In our history, Pompey and Crassus were consuls together in 70 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h174FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h174FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h174SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h174SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h175	70 BC: Virgil Born	true
+dilemmas_localised_description_jugness_chr_h175	In our history, the poet Virgil was born near Mantua in 70 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h175FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h175FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h175SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h175SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h176	69 BC: Cleopatra Born	true
+dilemmas_localised_description_jugness_chr_h176	In our history, Cleopatra, daughter of Ptolemy XII, was born in 69 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h176FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h176FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h176SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h176SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h177	69 BC: Tigranocerta	true
+dilemmas_localised_description_jugness_chr_h177	In our history, Lucullus routed the huge army of Tigranes before his new capital, Tigranocerta, in 69 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h177FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h177FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h177SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h177SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h178	67 BC: The Pirate War	true
+dilemmas_localised_description_jugness_chr_h178	In our history, Pompey cleared the whole Mediterranean of pirates in about three months in 67 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h178FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h178FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h178SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h178SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h179	66 BC: Pompey in the East	true
+dilemmas_localised_description_jugness_chr_h179	In our history, Pompey was given command against Mithridates in 66 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h179FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h179FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h179SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h179SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h180	64 BC: Syria Annexed	true
+dilemmas_localised_description_jugness_chr_h180	In our history, Pompey ended the Seleucid kingdom in 64 BC and made Syria a Roman province.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h180FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h180FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h180SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h180SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h181	63 BC: Death of Mithridates	true
+dilemmas_localised_description_jugness_chr_h181	In our history, Mithridates VI died in 63 BC at Panticapaeum after his son turned against him.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h181FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h181FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h181SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h181SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h182	63 BC: Jerusalem	true
+dilemmas_localised_description_jugness_chr_h182	In our history, Pompey took the Temple in Jerusalem in 63 BC and entered the Holy of Holies.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h182FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h182FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h182SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h182SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h183	63 BC: Catiline	true
+dilemmas_localised_description_jugness_chr_h183	In our history, the consul Cicero exposed the conspiracy of Catiline in 63 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h183FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h183FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h183SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h183SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h184	60 BC: Three Men	true
+dilemmas_localised_description_jugness_chr_h184	In our history, Caesar, Pompey and Crassus made a secret pact around 60 BC to share power. Later writers called it the First Triumvirate.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h184FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h184FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h184SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h184SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h185	59 BC: Caesar Consul	true
+dilemmas_localised_description_jugness_chr_h185	In our history, Julius Caesar was consul in 59 BC and won command of the Gallic provinces.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h185FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h185FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h185SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h185SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h186	58 BC: Cicero Exiled	true
+dilemmas_localised_description_jugness_chr_h186	In our history, the tribune Clodius drove Cicero into exile in 58 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h186FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h186FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h186SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h186SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h187	58 BC: The Helvetii	true
+dilemmas_localised_description_jugness_chr_h187	In our history, Caesar defeated the migrating Helvetii near Bibracte in 58 BC. The Gallic War had begun.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h187FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h187FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h187SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h187SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h188	58 BC: Ariovistus	true
+dilemmas_localised_description_jugness_chr_h188	In our history, Caesar drove the German king Ariovistus back across the Rhine in 58 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h188FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h188FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h188SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h188SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h189	57 BC: The Sabis	true
+dilemmas_localised_description_jugness_chr_h189	In our history, Caesar beat the Nervii by the river Sabis in 57 BC after a desperate fight.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h189FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h189FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h189SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h189SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h190	56 BC: The Veneti	true
+dilemmas_localised_description_jugness_chr_h190	In our history, Caesar's fleet defeated the sea-going Veneti of Armorica in 56 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h190FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h190FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h190SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h190SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h191	55 BC: A Bridge over the Rhine	true
+dilemmas_localised_description_jugness_chr_h191	In our history, Caesar's engineers bridged the Rhine in ten days in 55 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h191FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h191FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h191SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h191SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h192	55 BC: Britannia	true
+dilemmas_localised_description_jugness_chr_h192	In our history, Caesar crossed the sea to Britain in late summer 55 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h192FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h192FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h192SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h192SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h193	54 BC: Julia Dies	true
+dilemmas_localised_description_jugness_chr_h193	In our history, Julia, Caesar's daughter and Pompey's wife, died in 54 BC. The bond between the two men weakened.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h193FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h193FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h193SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h193SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h194	53 BC: Carrhae	true
+dilemmas_localised_description_jugness_chr_h194	In our history, the Parthians destroyed the army of Crassus at Carrhae in 53 BC. Crassus was killed and the legions' eagles were lost.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h194FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h194FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h194SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h194SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h195	52 BC: Clodius Killed	true
+dilemmas_localised_description_jugness_chr_h195	In our history, Clodius was killed in a brawl on the Appian Way in 52 BC, and the Senate house was burned at his funeral.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h195FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h195FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h195SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h195SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h196	52 BC: Alesia	true
+dilemmas_localised_description_jugness_chr_h196	In our history, Caesar besieged Vercingetorix at Alesia in 52 BC and beat off a huge relief army. The Gallic chief surrendered.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h196FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h196FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h196SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h196SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h197	51 BC: Cleopatra Rules	true
+dilemmas_localised_description_jugness_chr_h197	In our history, Cleopatra VII and her brother Ptolemy XIII came to the throne of Egypt in 51 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h197FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h197FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h197SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h197SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h198	49 BC: The Rubicon	true
+dilemmas_localised_description_jugness_chr_h198	In our history, Caesar led his army across the Rubicon in January 49 BC. Civil war began.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h198FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h198FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h198SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h198SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h199	48 BC: Pharsalus	true
+dilemmas_localised_description_jugness_chr_h199	In our history, Caesar beat Pompey at Pharsalus in Greece in August 48 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h199FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h199FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h199SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h199SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h200	48 BC: Pompey Murdered	true
+dilemmas_localised_description_jugness_chr_h200	In our history, Pompey fled to Egypt and was stabbed to death as he stepped ashore in 48 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h200FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h200FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h200SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h200SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h201	48 BC: The Alexandrian War	true
+dilemmas_localised_description_jugness_chr_h201	In our history, Caesar was besieged in Alexandria in 48 BC. Fires set during the fighting are said to have burned part of the great library.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h201FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h201FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h201SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h201SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h202	47 BC: Zela	true
+dilemmas_localised_description_jugness_chr_h202	In our history, Caesar crushed Pharnaces of Pontus at Zela in 47 BC and reported: I came, I saw, I conquered.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h202FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h202FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h202SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h202SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h203	46 BC: Thapsus	true
+dilemmas_localised_description_jugness_chr_h203	In our history, Caesar destroyed the Pompeian army in Africa at Thapsus in 46 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h203FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h203FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h203SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h203SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h204	46 BC: Cato at Utica	true
+dilemmas_localised_description_jugness_chr_h204	In our history, Cato the Younger took his own life at Utica in 46 BC rather than accept Caesar's pardon.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h204FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h204FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h204SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h204SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h205	46 BC: A New Calendar	true
+dilemmas_localised_description_jugness_chr_h205	In our history, Caesar reformed the calendar, which had drifted months out of step. The year 46 BC was stretched to 445 days.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h205FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h205FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h205SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h205SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h206	45 BC: Munda	true
+dilemmas_localised_description_jugness_chr_h206	In our history, Caesar won his last battle at Munda in Spain in March 45 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h206FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h206FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h206SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h206SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h207	44 BC: The Ides of March	true
+dilemmas_localised_description_jugness_chr_h207	In our history, Julius Caesar was stabbed to death in the Senate on the Ides of March, 44 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h207FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h207FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h207SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h207SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h208	43 BC: Mutina	true
+dilemmas_localised_description_jugness_chr_h208	In our history, both consuls died fighting Mark Antony near Mutina in 43 BC, and young Octavian took their armies.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h208FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h208FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h208SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h208SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h209	43 BC: The Proscriptions	true
+dilemmas_localised_description_jugness_chr_h209	In our history, Antony, Octavian and Lepidus formed the Second Triumvirate in 43 BC and drew up lists of enemies. Cicero was among the dead.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h209FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h209FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h209SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h209SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h210	42 BC: Philippi	true
+dilemmas_localised_description_jugness_chr_h210	In our history, Antony and Octavian defeated Brutus and Cassius at Philippi in 42 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h210FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h210FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h210SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h210SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h211	41 BC: Tarsus	true
+dilemmas_localised_description_jugness_chr_h211	In our history, Cleopatra sailed up the river to meet Antony at Tarsus in 41 BC on a golden barge.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h211FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h211FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h211SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h211SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h212	40 BC: Parthia Invades	true
+dilemmas_localised_description_jugness_chr_h212	In our history, the Parthians overran Syria and Judea in 40 BC, and Rome named Herod king of the Jews.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h212FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h212FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h212SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h212SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h213	40 BC: The Pact of Brundisium	true
+dilemmas_localised_description_jugness_chr_h213	In our history, Antony and Octavian divided the Roman world at Brundisium in 40 BC. Antony married Octavia.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h213FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h213FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h213SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h213SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h214	38 BC: Gindarus	true
+dilemmas_localised_description_jugness_chr_h214	In our history, Publius Ventidius defeated the Parthians at Gindarus in 38 BC, and Prince Pacorus was killed.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h214FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h214FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h214SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h214SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h215	36 BC: Naulochus	true
+dilemmas_localised_description_jugness_chr_h215	In our history, Agrippa destroyed the fleet of Sextus Pompey off Naulochus in 36 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h215FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h215FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h215SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h215SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h216	36 BC: Antony in Media	true
+dilemmas_localised_description_jugness_chr_h216	In our history, Antony's invasion of Parthia in 36 BC ended in a terrible winter retreat.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h216FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h216FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h216SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h216SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h217	34 BC: The Donations of Alexandria	true
+dilemmas_localised_description_jugness_chr_h217	In our history, Antony gave away Roman lands in the east to Cleopatra and her children in 34 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h217FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h217FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h217SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h217SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h218	32 BC: War on Cleopatra	true
+dilemmas_localised_description_jugness_chr_h218	In our history, Antony divorced Octavia in 32 BC, and Rome declared war on Cleopatra.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h218FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h218FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h218SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h218SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h219	31 BC: Actium	true
+dilemmas_localised_description_jugness_chr_h219	In our history, Agrippa and Octavian defeated Antony and Cleopatra at sea off Actium in September 31 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h219FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h219FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h219SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h219SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h220	30 BC: The End of the Ptolemies	true
+dilemmas_localised_description_jugness_chr_h220	In our history, Antony and Cleopatra took their own lives in 30 BC, and Egypt became the property of Rome.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h220FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h220FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h220SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h220SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h221	29 BC: Triple Triumph	true
+dilemmas_localised_description_jugness_chr_h221	In our history, Octavian celebrated three triumphs in Rome in 29 BC and closed the gates of Janus.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h221FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h221FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h221SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h221SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h222	27 BC: Augustus	true
+dilemmas_localised_description_jugness_chr_h222	In our history, the Senate gave Octavian the name Augustus in January 27 BC. The Republic had become a monarchy in all but name.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h222FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h222FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h222SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h222SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h223	23 BC: The New Settlement	true
+dilemmas_localised_description_jugness_chr_h223	In our history, Augustus gave up the consulship in 23 BC and took the powers of a tribune for life instead.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h223FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h223FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h223SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h223SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h224	20 BC: The Standards Returned	true
+dilemmas_localised_description_jugness_chr_h224	In our history, Parthia gave back the eagles lost at Carrhae in 20 BC, without a battle being fought.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h224FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h224FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h224SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h224SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h225	19 BC: The Cantabrian Wars End	true
+dilemmas_localised_description_jugness_chr_h225	In our history, Agrippa ended two centuries of war in Spain by crushing the Cantabri in 19 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h225FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h225FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h225SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h225SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h226	19 BC: Virgil Dies	true
+dilemmas_localised_description_jugness_chr_h226	In our history, Virgil died in 19 BC with his Aeneid unfinished. He wanted it burned; Augustus refused.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h226FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h226FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h226SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h226SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h227	17 BC: The Secular Games	true
+dilemmas_localised_description_jugness_chr_h227	In our history, Augustus held the Secular Games in 17 BC to mark a new age.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h227FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h227FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h227SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h227SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h228	15 BC: The Alps Conquered	true
+dilemmas_localised_description_jugness_chr_h228	In our history, Drusus and Tiberius conquered the Raetians and Vindelici of the Alps in 15 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h228FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h228FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h228SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h228SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h229	12 BC: Drusus in Germania	true
+dilemmas_localised_description_jugness_chr_h229	In our history, Drusus launched the first of his campaigns across the Rhine in 12 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h229FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h229FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h229SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h229SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h230	9 BC: The Altar of Peace	true
+dilemmas_localised_description_jugness_chr_h230	In our history, the Ara Pacis, the Altar of Augustan Peace, was dedicated in Rome in 9 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h230FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h230FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h230SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h230SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h231	9 BC: Drusus Dies	true
+dilemmas_localised_description_jugness_chr_h231	In our history, Drusus reached the Elbe in 9 BC but died after a fall from his horse.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h231FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h231FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h231SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h231SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h232	8 BC: The Month of August	true
+dilemmas_localised_description_jugness_chr_h232	In our history, the month of Sextilis was renamed Augustus in 8 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h232FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h232FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h232SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h232SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h233	4 BC: Herod Dies	true
+dilemmas_localised_description_jugness_chr_h233	In our history, Herod the Great died in 4 BC and his kingdom was divided among his sons.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h233FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h233FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h233SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h233SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h234	2 BC: Father of His Country	true
+dilemmas_localised_description_jugness_chr_h234	In our history, the Senate hailed Augustus as Pater Patriae, Father of his Country, in 2 BC.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h234FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h234FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h234SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h234SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h235	AD 4: Tiberius Adopted	true
+dilemmas_localised_description_jugness_chr_h235	In our history, Augustus adopted Tiberius as his son and heir in AD 4.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h235FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h235FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h235SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h235SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h236	AD 6: The Pannonian Revolt	true
+dilemmas_localised_description_jugness_chr_h236	In our history, the peoples of Pannonia and Illyricum rose against Rome in AD 6. It took Tiberius three years to crush them.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h236FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h236FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h236SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h236SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h237	AD 9: The Teutoburg Forest	true
+dilemmas_localised_description_jugness_chr_h237	In our history, Arminius of the Cherusci destroyed three legions under Varus in the Teutoburg Forest in AD 9. Augustus is said to have cried: Varus, give me back my legions!	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h237FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h237FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h237SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h237SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true
+dilemmas_localised_title_jugness_chr_h238	AD 14: Augustus Dies	true
+dilemmas_localised_description_jugness_chr_h238	In our history, Augustus died at Nola in August AD 14, after ruling Rome for over forty years. Tiberius succeeded him.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h238FIRST	Record it in the annals	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h238FIRST	Research +8 percent, public order +1 in all provinces, for 5 turns.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_chr_h238SECOND	Spread the word	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_chr_h238SECOND	Income +3 percent and growth +1 in all provinces, for 5 turns.	true

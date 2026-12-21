@@ -1,0 +1,248 @@
+key	text	tooltip
+#Loc;1;text/db/omens_prodigies.loc		
+dilemmas_localised_title_omen_blood_rain	Blood Rain	true
+dilemmas_localised_description_omen_blood_rain	The sky turned red and the rain that fell from it was the colour of blood. The augurs say the gods are thirsty. The soldiers say it means they will be fed.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_blood_rainFIRST	Let the army drink it in	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_blood_rainFIRST	The men take it as a sign of slaughter to come. They will fight like men already promised victory, but the cities will not sleep easy.	true
+effect_bundles_localised_title_omen_blood_rain_fury	Blood Rain: Fury	true
+effect_bundles_localised_description_omen_blood_rain_fury	Red rain fell from a clear sky. The army fights like men promised victory, while the cities whisper of worse to come.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_blood_rainSECOND	Purify the land (costs 1000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_blood_rainSECOND	Cleansing rites in every city and white victims at every altar. Expensive, but the people will be calmed.	true
+effect_bundles_localised_title_omen_blood_rain_purified	Blood Rain: Purified	true
+effect_bundles_localised_description_omen_blood_rain_purified	The land has been cleansed of the blood rain with rites and sacrifice. The people are reassured.	true
+dilemmas_localised_title_omen_comet	A Hairy Star	true
+dilemmas_localised_description_omen_comet	A comet burns in the night sky with a tail like a horse's mane. Some say it marks the birth of a great ruler. Others say it marks the death of one.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_cometFIRST	Proclaim it the star of our ruler	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_cometFIRST	Coins will be struck and songs sung in his honour. The people will love it. The rival houses will not.	true
+effect_bundles_localised_title_omen_comet_glory	Star of the Ruler	true
+effect_bundles_localised_description_omen_comet_glory	The comet has been proclaimed the star of our ruler. The crowds cheer, and the rival houses grumble.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_cometSECOND	Read it as a warning	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_cometSECOND	Double the watch, fill the granaries and drill the levies. Whatever is coming, we will be ready.	true
+effect_bundles_localised_title_omen_comet_vigilance	Comet: Vigilance	true
+effect_bundles_localised_description_omen_comet_vigilance	Taking the comet as a warning, the state is preparing for hard times.	true
+dilemmas_localised_title_omen_eclipse	The Sun Devoured	true
+dilemmas_localised_description_omen_eclipse	At midday the sun was eaten away until the stars came out. Men fell to their knees in the streets. When the light returned, they looked to their rulers for an answer.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_eclipseFIRST	Hold rites of atonement (costs 1500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_eclipseFIRST	Sacrifices in every temple until the gods are satisfied. The fear will pass.	true
+effect_bundles_localised_title_omen_eclipse_atoned	Eclipse: Atoned	true
+effect_bundles_localised_description_omen_eclipse_atoned	Rites of atonement have been held for the eclipse. The people are calm.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_eclipseSECOND	It was only the moon's shadow	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_eclipseSECOND	The philosophers have explained this. Not every soldier will believe them.	true
+effect_bundles_localised_title_omen_eclipse_reason	Eclipse: Reason	true
+effect_bundles_localised_description_omen_eclipse_reason	The state has declared the eclipse a natural event. Scholars are pleased; the ranks are uneasy.	true
+dilemmas_localised_title_omen_sacred_chickens	The Sacred Chickens Will Not Eat	true
+dilemmas_localised_description_omen_sacred_chickens	Before the army could march, the keeper of the sacred chickens came running. The birds refuse their grain. By ancient custom, an army should not fight when the chickens will not eat.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_sacred_chickensFIRST	Then let them drink!	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_sacred_chickensFIRST	Throw them in the sea, as Claudius Pulcher once did. The bold will cheer. The pious will remember.	true
+effect_bundles_localised_title_omen_chickens_defiance	Sacred Chickens: Defied	true
+effect_bundles_localised_description_omen_chickens_defiance	The sacred chickens were thrown into the sea. The army is fired up; the temples are scandalised.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_sacred_chickensSECOND	Wait for a better sign	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_sacred_chickensSECOND	The army rests while the priests feed the birds by hand.	true
+effect_bundles_localised_title_omen_chickens_patience	Sacred Chickens: Patience	true
+effect_bundles_localised_description_omen_chickens_patience	The army waits for the sacred chickens to eat. When it marches, it will march with the gods.	true
+dilemmas_localised_title_omen_bees	Bees on the Standards	true
+dilemmas_localised_description_omen_bees	A swarm of bees settled on the army's standards overnight and could not be driven off. The seers cannot agree what it means.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_beesFIRST	A sign of victory	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_beesFIRST	Like the swarm, the army will strike together and without fear.	true
+effect_bundles_localised_title_omen_bees_victory	Bees: Victory	true
+effect_bundles_localised_description_omen_bees_victory	Bees on the standards foretell victory. The army attacks with confidence.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_beesSECOND	A warning of ambush	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_beesSECOND	The bees hid where no one looked. So will the enemy.	true
+effect_bundles_localised_title_omen_bees_caution	Bees: Caution	true
+effect_bundles_localised_description_omen_bees_caution	Warned by the bees, our scouts search every wood and valley.	true
+dilemmas_localised_title_omen_double_harvest	The Fields Bear Twice	true
+dilemmas_localised_description_omen_double_harvest	The harvest has come in so heavy the granaries cannot hold it. The farmers say the earth itself has blessed this land.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_double_harvestFIRST	Fill the granaries	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_double_harvestFIRST	Store it against the lean years.	true
+effect_bundles_localised_title_omen_harvest_store	Bountiful Harvest	true
+effect_bundles_localised_description_omen_harvest_store	A blessed harvest fills the granaries. Families grow and no one goes hungry.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_double_harvestSECOND	Sell the surplus abroad (+2000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_double_harvestSECOND	Merchants will pay well for grain this good.	true
+dilemmas_localised_title_omen_lightning_temple	Lightning Strikes the Temple	true
+dilemmas_localised_description_omen_lightning_temple	A bolt from a clear sky has struck the greatest temple in the capital and set its roof ablaze. The god has spoken. What he said is a matter of opinion.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_lightning_templeFIRST	Rebuild it grander than before (costs 2000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_lightning_templeFIRST	The god will be honoured, and the people will see it done.	true
+effect_bundles_localised_title_omen_temple_rebuilt	Temple Rebuilt	true
+effect_bundles_localised_description_omen_temple_rebuilt	The temple struck by lightning has been rebuilt in marble and gold.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_lightning_templeSECOND	Leave the ruin standing	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_lightning_templeSECOND	Let it remind the people, and the soldiers, that the gods are watching.	true
+effect_bundles_localised_title_omen_temple_ruin	The Burnt Temple	true
+effect_bundles_localised_description_omen_temple_ruin	The ruin of the burnt temple stands as a warning. The people are uneasy; the soldiers are grim.	true
+dilemmas_localised_title_omen_two_headed_calf	A Two-Headed Calf	true
+dilemmas_localised_description_omen_two_headed_calf	On a farm outside the capital, a calf has been born with two heads. Crowds are walking for days to see it.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_two_headed_calfFIRST	Sacrifice it at once (costs 500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_two_headed_calfFIRST	Burn the prodigy and put an end to the talk.	true
+effect_bundles_localised_title_omen_calf_sacrificed	Prodigy Expiated	true
+effect_bundles_localised_description_omen_calf_sacrificed	The two-headed calf was sacrificed and the prodigy expiated.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_two_headed_calfSECOND	Put it on show	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_two_headed_calfSECOND	Pilgrims bring money with them. They also bring rumours.	true
+effect_bundles_localised_title_omen_calf_wonder	The Two-Headed Wonder	true
+effect_bundles_localised_description_omen_calf_wonder	Pilgrims crowd in to see the two-headed calf, spending freely and talking more.	true
+dilemmas_localised_title_omen_eagles_right	Eagles on the Right	true
+dilemmas_localised_description_omen_eagles_right	Two eagles flew over the camp from the right, the lucky side, and tore apart a hare in front of the whole army.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_eagles_rightFIRST	March at once	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_eagles_rightFIRST	The army moves while the omen is fresh in every mind.	true
+effect_bundles_localised_title_omen_eagles_march	Eagles: March	true
+effect_bundles_localised_description_omen_eagles_march	The eagles have shown the way. The army marches hard and in high spirits.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_eagles_rightSECOND	Remember it in the drills	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_eagles_rightSECOND	The officers will use the story to harden the recruits.	true
+effect_bundles_localised_title_omen_eagles_drill	Eagles: Drill	true
+effect_bundles_localised_description_omen_eagles_drill	The story of the eagles is told on every drill field. Recruits learn quickly.	true
+dilemmas_localised_title_omen_earthquake	The Earth Shakes	true
+dilemmas_localised_description_omen_earthquake	An earthquake has cracked walls and brought down houses across our lands. The god who shakes the earth must be angry.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_earthquakeFIRST	Rebuild at the state's expense (costs 2500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_earthquakeFIRST	Expensive, but the people will remember who helped them.	true
+effect_bundles_localised_title_omen_quake_relief	Earthquake Relief	true
+effect_bundles_localised_description_omen_quake_relief	The state is paying to rebuild what the earthquake destroyed. The people are grateful.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_earthquakeSECOND	Let each city fend for itself	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_earthquakeSECOND	The treasury is spared. The cities are not.	true
+effect_bundles_localised_title_omen_quake_ruin	Earthquake Damage	true
+effect_bundles_localised_description_omen_quake_ruin	Cities shattered by the earthquake rebuild slowly and alone.	true
+dilemmas_localised_title_omen_druids	The Druids Read the Signs	true
+dilemmas_localised_description_omen_druids	The druids have watched the flight of birds and the death throes of a sacrifice. They come before the chieftains with a reading.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_druidsFIRST	Follow the druids' counsel (costs 800)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_druidsFIRST	Make the offerings they ask for, and the warriors will fight without fear of death.	true
+effect_bundles_localised_title_omen_druids_counsel	The Druids' Blessing	true
+effect_bundles_localised_description_omen_druids_counsel	The druids have blessed the warbands. Our warriors do not fear death.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_druidsSECOND	Trust the chieftains instead	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_druidsSECOND	The warbands answer to their lords, not to priests, and the lords are eager.	true
+effect_bundles_localised_title_omen_druids_chiefs	The Chieftains Muster	true
+effect_bundles_localised_description_omen_druids_chiefs	The chieftains call their followers to war without waiting for the priests.	true
+dilemmas_localised_title_omen_magi	The Magi Read the Stars	true
+dilemmas_localised_description_omen_magi	The magi have watched the planets and tended the sacred fires for many nights. They say the heavens are moving in our favour, if we act wisely.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_magiFIRST	Fund their observatories (costs 800)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_magiFIRST	Their learning will serve the state for years.	true
+effect_bundles_localised_title_omen_magi_learning	Wisdom of the Magi	true
+effect_bundles_localised_description_omen_magi_learning	The magi share their learning with the state.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_magiSECOND	Send their reading to foreign courts	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_magiSECOND	Kings everywhere listen to the magi.	true
+effect_bundles_localised_title_omen_magi_envoys	Favour of the Heavens	true
+effect_bundles_localised_description_omen_magi_envoys	Foreign courts have heard that the heavens favour us.	true
+dilemmas_localised_title_omen_oracle_riddle	A Riddle from the Oracle	true
+dilemmas_localised_description_omen_oracle_riddle	Envoys have returned from the oracle with an answer in verse: 'Trust in the wooden walls.' Half the council says it means the fleet. The other half says it means the city walls.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_oracle_riddleFIRST	It means the walls	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_oracle_riddleFIRST	Strengthen the cities and the men who hold them.	true
+effect_bundles_localised_title_omen_riddle_walls	The Wooden Walls: Cities	true
+effect_bundles_localised_description_omen_riddle_walls	Reading the oracle as a call to defend the cities, the state has strengthened its garrisons.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_oracle_riddleSECOND	It means the fleet	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_oracle_riddleSECOND	Build ships, trust the sea, and trade will follow.	true
+effect_bundles_localised_title_omen_riddle_fleet	The Wooden Walls: Fleet	true
+effect_bundles_localised_description_omen_riddle_fleet	Reading the oracle as a call to the sea, the state has put its trust in ships and trade.	true
+dilemmas_localised_title_omen_site_ammon	The Oracle of Ammon	true
+dilemmas_localised_description_omen_site_ammon	In the oasis of Siwa, the oracle of Zeus-Ammon has received our envoys. Alexander came here and left believing he was the son of a god. The priests will answer one question.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_ammonFIRST	Ask if our ruler is favoured by the gods (costs 1500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_ammonFIRST	If the god says yes, no one in our lands will dare argue.	true
+effect_bundles_localised_title_omen_site_ammon_divine	Chosen of Ammon	true
+effect_bundles_localised_description_omen_site_ammon_divine	The oracle of Ammon has declared our ruler favoured by the gods.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_ammonSECOND	Ask how the next war will end	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_ammonSECOND	The answer will be carried to every camp.	true
+effect_bundles_localised_title_omen_site_ammon_war	Prophecy of Ammon	true
+effect_bundles_localised_description_omen_site_ammon_war	The oracle of Ammon has promised victory. Every soldier has heard it.	true
+dilemmas_localised_title_omen_site_delphi	The Pythia Speaks	true
+dilemmas_localised_description_omen_site_delphi	Our envoys climbed to Delphi and put our question to the Pythia. Her answer came in fumes and verse, and the priests of Apollo have written it down.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_delphiFIRST	Ask about war (costs 1000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_delphiFIRST	Apollo is a god of plague as well as prophecy. Let the plague fall on our enemies.	true
+effect_bundles_localised_title_omen_site_delphi_war	Apollo Goes to War	true
+effect_bundles_localised_description_omen_site_delphi_war	The Pythia's answer promises victory in war.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_delphiSECOND	Ask about the city (costs 1000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_delphiSECOND	Ask how our cities may grow rich and stay at peace.	true
+effect_bundles_localised_title_omen_site_delphi_city	Counsel of Delphi	true
+effect_bundles_localised_description_omen_site_delphi_city	The Pythia's answer guides the government of our cities.	true
+dilemmas_localised_title_omen_site_sibyl	The Sibylline Books	true
+dilemmas_localised_description_omen_site_sibyl	The keepers of the Sibylline Books have been ordered to consult the prophecies. They have found a passage they say concerns us.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_sibylFIRST	Bring a new god to the city (costs 1500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_sibylFIRST	The books call for a foreign god to be welcomed with a temple and games.	true
+effect_bundles_localised_title_omen_site_sibyl_god	A New God for the City	true
+effect_bundles_localised_description_omen_site_sibyl_god	Following the Sibylline Books, a new god has been welcomed into the city with games and a temple.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_sibylSECOND	Call the people to arms	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_sibylSECOND	The books speak of a war that only the whole people can win.	true
+effect_bundles_localised_title_omen_site_sibyl_arms	The People in Arms	true
+effect_bundles_localised_description_omen_site_sibyl_arms	Following the Sibylline Books, the people answer the call to arms.	true
+dilemmas_localised_title_omen_site_artemis	Artemis of Ephesus	true
+dilemmas_localised_description_omen_site_artemis	The great Temple of Artemis at Ephesus, one of the wonders of the world, has declared a festival in our honour. Pilgrims and merchants are already on the roads.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_artemisFIRST	Give the spoils to the temple (costs 1500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_artemisFIRST	The goddess will repay us in pilgrims and trade.	true
+effect_bundles_localised_title_omen_site_artemis_wealth	Favour of Artemis	true
+effect_bundles_localised_description_omen_site_artemis_wealth	Artemis of Ephesus favours us. Pilgrims and merchants fill our markets.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_artemisSECOND	Ask for her blessing on the hunt	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_artemisSECOND	She is the huntress. Let our riders be her hounds.	true
+effect_bundles_localised_title_omen_site_artemis_hunt	The Huntress Rides	true
+effect_bundles_localised_description_omen_site_artemis_hunt	Blessed by Artemis the huntress, our horsemen ride hard into the enemy.	true
+dilemmas_localised_title_omen_site_cybele	The Black Stone of the Great Mother	true
+dilemmas_localised_description_omen_site_cybele	At Pessinus the priests of Cybele guard a black stone that fell from the sky. The Great Mother's priests, the Galli, have come to us with an offer.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_cybeleFIRST	Bring the stone to our capital (costs 1000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_cybeleFIRST	Rome itself once did this to win a war. The people will rejoice.	true
+effect_bundles_localised_title_omen_site_cybele_stone	The Great Mother Comes	true
+effect_bundles_localised_description_omen_site_cybele_stone	The Great Mother's black stone has been brought to our capital in triumph.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_cybeleSECOND	Let the Galli tend it where it lies	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_cybeleSECOND	The Mother of the gods will bless the fields of those who leave her in peace.	true
+effect_bundles_localised_title_omen_site_cybele_fields	The Mother's Fields	true
+effect_bundles_localised_description_omen_site_cybele_fields	The Great Mother blesses the fields and the families of our lands.	true
+dilemmas_localised_title_omen_site_apis	A New Apis Bull	true
+dilemmas_localised_description_omen_site_apis	At Memphis the priests of Ptah have found a black calf with a white diamond on its brow. The Apis bull, the living image of the god, has been born again.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_apisFIRST	Proclaim the new Apis (costs 1000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_apisFIRST	All Egypt will celebrate, and the Nile will be generous.	true
+effect_bundles_localised_title_omen_site_apis_proclaim	The Apis Is Found	true
+effect_bundles_localised_description_omen_site_apis_proclaim	A new Apis bull has been proclaimed at Memphis. Egypt celebrates.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_apisSECOND	Endow the priests of Ptah	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_apisSECOND	The priests will remember who honoured their god.	true
+effect_bundles_localised_title_omen_site_apis_priests	Friends of Ptah	true
+effect_bundles_localised_description_omen_site_apis_priests	The priests of Ptah support our rule.	true
+dilemmas_localised_title_omen_site_fire	The Fire of the Kings	true
+dilemmas_localised_description_omen_site_fire	In Persepolis the sacred fire of the old kings still burns. The magi say whoever rekindles it in the ancient way will rule as the Achaemenids did.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_fireFIRST	Rekindle the royal fire (costs 1500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_fireFIRST	Rule as the King of Kings once ruled.	true
+effect_bundles_localised_title_omen_site_fire_kings	Heir of the Achaemenids	true
+effect_bundles_localised_description_omen_site_fire_kings	The royal fire burns again at Persepolis. Our rule is seen as that of a true king.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_fireSECOND	Carry its ashes before the army	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_fireSECOND	Let the soldiers march behind the fire of the kings.	true
+effect_bundles_localised_title_omen_site_fire_army	The Fire Marches	true
+effect_bundles_localised_description_omen_site_fire_army	The ashes of the royal fire are carried before our armies.	true
+dilemmas_localised_title_omen_site_tanit	The Sign of Tanit	true
+dilemmas_localised_description_omen_site_tanit	Above Carthage the sign of Tanit has been seen in the clouds. Her priests say the goddess is pleased and the harbours will be full.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_tanitFIRST	Make offerings at her temple (costs 1500)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_tanitFIRST	The goddess will fill our harbours with ships and our markets with silver.	true
+effect_bundles_localised_title_omen_site_tanit_trade	Blessing of Tanit	true
+effect_bundles_localised_description_omen_site_tanit_trade	Tanit blesses our harbours and our markets.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_tanitSECOND	Bless the fleet in her name	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_tanitSECOND	Ships and armies will move under her protection.	true
+effect_bundles_localised_title_omen_site_tanit_fleet	Tanit's Protection	true
+effect_bundles_localised_description_omen_site_tanit_fleet	Our forces move under the protection of Tanit.	true
+dilemmas_localised_title_omen_site_amun	Amun Sails from Karnak	true
+dilemmas_localised_description_omen_site_amun	At Diospolis the great festival has begun. The sacred barque of Amun is carried from Karnak to Luxor and back, and the whole city follows.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_amunFIRST	Pay for the festival (costs 1000)	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_amunFIRST	Feasting, music and processions for weeks on end.	true
+effect_bundles_localised_title_omen_site_amun_festival	Beautiful Feast of Amun	true
+effect_bundles_localised_description_omen_site_amun_festival	We paid for the great festival of Amun. The people remember it fondly.	true
+cdir_events_dilemma_choice_details_localised_choice_title_omen_site_amunSECOND	Ask the scribes of Amun to serve the state	true
+cdir_events_dilemma_choice_details_localised_choice_label_omen_site_amunSECOND	The temple libraries hold the learning of two thousand years.	true
+effect_bundles_localised_title_omen_site_amun_scribes	Scribes of Amun	true
+effect_bundles_localised_description_omen_site_amun_scribes	The scribes of Amun put their learning at our service.	true
+effect_bundles_localised_title_omen_relic_ammon	Oracle of Ammon	true
+effect_bundles_localised_description_omen_relic_ammon	The oracle of Zeus-Ammon at Siwa answers to us. A ruler the god has spoken for is not easily argued with.	true
+effect_bundles_localised_title_omen_relic_delphi	The Pythia	true
+effect_bundles_localised_description_omen_relic_delphi	The Pythia at Delphi speaks for us. Her riddles guide our scholars and steady our soldiers.	true
+effect_bundles_localised_title_omen_relic_sibyl	The Sibylline Books	true
+effect_bundles_localised_description_omen_relic_sibyl	The Sibylline Books are ours to consult. In every crisis, the prophecies tell the people what must be done.	true
+effect_bundles_localised_title_omen_relic_artemis	Artemis of Ephesus	true
+effect_bundles_localised_description_omen_relic_artemis	The great Temple of Artemis stands in our lands. Pilgrims come from across the world, and they spend.	true
+effect_bundles_localised_title_omen_relic_cybele	The Black Stone	true
+effect_bundles_localised_description_omen_relic_cybele	The black stone of the Great Mother is in our keeping. She blesses the fields and the families that work them.	true
+effect_bundles_localised_title_omen_relic_apis	The Apis Bull	true
+effect_bundles_localised_description_omen_relic_apis	The living Apis is stabled at Memphis under our protection. While the god walks, Egypt is content.	true
+effect_bundles_localised_title_omen_relic_fire	Fire of the Kings	true
+effect_bundles_localised_description_omen_relic_fire	The royal fire of Persepolis burns in our care. To the east, that makes us the heirs of the King of Kings.	true
+effect_bundles_localised_title_omen_relic_tanit	The Sign of Tanit	true
+effect_bundles_localised_description_omen_relic_tanit	Tanit watches over Carthage and over us. Her harbours are busy and her ships come home.	true
+effect_bundles_localised_title_omen_relic_amun	Scribes of Amun	true
+effect_bundles_localised_description_omen_relic_amun	The temple libraries of Karnak are ours. Two thousand years of record-keeping, and scribes who know where to look.	true
+character_trait_levels_onscreen_name_omen_trait_eagle_blessed_1	Eagle-Blessed	true
+character_trait_levels_colour_text_omen_trait_eagle_blessed_1	On the day of his victory an eagle came down and settled on his standard. The men say the gods themselves have chosen him.	true
+character_trait_levels_onscreen_name_omen_trait_thunder_right_1	Thunder on the Right	true
+character_trait_levels_colour_text_omen_trait_thunder_right_1	Thunder rolled on the right hand side as he gave the order to charge, and the enemy broke before his men. His enemies fear him now.	true
+character_trait_levels_onscreen_name_omen_trait_dreamer_1	Dreamer of Victories	true
+character_trait_levels_colour_text_omen_trait_dreamer_1	He dreamed every step of the night attack before he made it. Now his men follow him anywhere, in daylight or in darkness.	true
+character_trait_levels_onscreen_name_omen_trait_ill_starred_1	Ill-Starred	true
+character_trait_levels_colour_text_omen_trait_ill_starred_1	Before his defeat his horse stumbled at the gate and a raven called three times. The men have not forgotten.	true
+character_trait_levels_onscreen_name_omen_trait_defied_omens_1	Defied the Omens	true
+character_trait_levels_colour_text_omen_trait_defied_omens_1	They called him ill-starred, and he won anyway. Men who once avoided his command now ask to serve under him.	true

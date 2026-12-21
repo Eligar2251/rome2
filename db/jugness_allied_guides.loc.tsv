@@ -1,0 +1,10 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_allied_guides.loc		
+effect_bundles_localised_title_jugness_allied_guides	Allied Guides	true
+effect_bundles_localised_description_jugness_allied_guides	Our allies supply this army and guide it safely through their lands.	true
+dilemmas_localised_title_jugness_msg_allied_guides	Allied Guides	true
+dilemmas_localised_description_jugness_msg_allied_guides	Our friends show us the way. Our army has entered the lands of a friend. Their scouts know where the wells are and which routes are safe, and their towns send food and water to our camp. While our armies stand in the lands of our allies, client states and satrapies, they are fed, guided and kept safe from the hardships of the land.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_msg_allied_guidesFIRST	Excellent	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_msg_allied_guidesFIRST	We are grateful for the help of our friends.	true
+cdir_events_dilemma_choice_details_localised_choice_title_jugness_msg_allied_guidesSECOND	Thank our allies	true
+cdir_events_dilemma_choice_details_localised_choice_label_jugness_msg_allied_guidesSECOND	Our friends will hear of our thanks.	true

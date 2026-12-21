@@ -1,0 +1,54 @@
+key	text	tooltip
+#Loc;1;text/db/jugness_reforms.loc		
+effect_bundles_localised_title_jugness_reform_roman_1	Military Reform: Reform of the Legions	true
+effect_bundles_localised_description_jugness_reform_roman_1	The legion fights in maniples of hastati, principes and triarii, drilled to relieve one another in battle, and its citizens serve for years at a time.	true
+incidents_localised_title_jugness_reform_inc_roman_1	Military Reform: Reform of the Legions	true
+incidents_localised_description_jugness_reform_inc_roman_1	The legion fights in maniples of hastati, principes and triarii, drilled to relieve one another in battle, and its citizens serve for years at a time. From now on, infantry and cavalry recruits join with one more rank of experience, and land units cost 5 percent less upkeep.	true
+effect_bundles_localised_title_jugness_reform_roman_2	Military Reform: Professional Legions	true
+effect_bundles_localised_description_jugness_reform_roman_2	In the reforms credited to Gaius Marius, the legions enlisted landless volunteers, armed them at the state's expense and trained them as long-serving soldiers.	true
+incidents_localised_title_jugness_reform_inc_roman_2	Military Reform: Professional Legions	true
+incidents_localised_description_jugness_reform_inc_roman_2	In the reforms credited to Gaius Marius, the legions enlisted landless volunteers, armed them at the state's expense and trained them as long-serving soldiers. From now on, land units cost a further 5 percent less upkeep, all units have 4 percent more morale, and infantry charge 10 percent harder.	true
+effect_bundles_localised_title_jugness_reform_punic_1	Military Reform: Barcid Reform	true
+effect_bundles_localised_description_jugness_reform_punic_1	In Iberia, Hamilcar Barca and his family built a standing army of Libyans, Iberians and Numidians, trained in long campaigns and loyal to their generals.	true
+incidents_localised_title_jugness_reform_inc_punic_1	Military Reform: Barcid Reform	true
+incidents_localised_description_jugness_reform_inc_punic_1	In Iberia, Hamilcar Barca and his family built a standing army of Libyans, Iberians and Numidians, trained in long campaigns and loyal to their generals. From now on, infantry and cavalry recruits join with one more rank of experience, and land units cost 5 percent less upkeep.	true
+effect_bundles_localised_title_jugness_reform_punic_2	Military Reform: Veterans of Hannibal	true
+effect_bundles_localised_description_jugness_reform_punic_2	Hannibal armed his Libyan infantry with the Roman equipment taken at the Trebia and Lake Trasimene, and years of war made them the steadiest troops of their age.	true
+incidents_localised_title_jugness_reform_inc_punic_2	Military Reform: Veterans of Hannibal	true
+incidents_localised_description_jugness_reform_inc_punic_2	Hannibal armed his Libyan infantry with the Roman equipment taken at the Trebia and Lake Trasimene, and years of war made them the steadiest troops of their age. From now on, land units cost a further 5 percent less upkeep, all units have 4 percent more morale, and infantry charge 10 percent harder.	true
+effect_bundles_localised_title_jugness_reform_hellenic_1	Military Reform: Iphicratean Reform	true
+effect_bundles_localised_description_jugness_reform_hellenic_1	Iphicrates of Athens gave his soldiers longer spears and lighter shields, and the Greek world learned to fight with lighter, faster infantry.	true
+incidents_localised_title_jugness_reform_inc_hellenic_1	Military Reform: Iphicratean Reform	true
+incidents_localised_description_jugness_reform_inc_hellenic_1	Iphicrates of Athens gave his soldiers longer spears and lighter shields, and the Greek world learned to fight with lighter, faster infantry. From now on, infantry and cavalry recruits join with one more rank of experience, and land units cost 5 percent less upkeep.	true
+effect_bundles_localised_title_jugness_reform_hellenic_2	Military Reform: Successor Army Reform	true
+effect_bundles_localised_description_jugness_reform_hellenic_2	After their defeats by Rome, the Successor kings rearmed and drilled their armies anew. At Daphne in 166 BC, Antiochus IV paraded thousands of men armed in the Roman manner.	true
+incidents_localised_title_jugness_reform_inc_hellenic_2	Military Reform: Successor Army Reform	true
+incidents_localised_description_jugness_reform_inc_hellenic_2	After their defeats by Rome, the Successor kings rearmed and drilled their armies anew. At Daphne in 166 BC, Antiochus IV paraded thousands of men armed in the Roman manner. From now on, land units cost a further 5 percent less upkeep, all units have 4 percent more morale, and infantry charge 10 percent harder.	true
+effect_bundles_localised_title_jugness_reform_eastern_1	Military Reform: Royal Army Reform	true
+effect_bundles_localised_description_jugness_reform_eastern_1	The king keeps a standing royal guard and summons the nobles with their retinues by fixed levies, an old custom of the Persian kings.	true
+incidents_localised_title_jugness_reform_inc_eastern_1	Military Reform: Royal Army Reform	true
+incidents_localised_description_jugness_reform_inc_eastern_1	The king keeps a standing royal guard and summons the nobles with their retinues by fixed levies, an old custom of the Persian kings. From now on, infantry and cavalry recruits join with one more rank of experience, and land units cost 5 percent less upkeep.	true
+effect_bundles_localised_title_jugness_reform_eastern_2	Military Reform: Cataphract Reform	true
+effect_bundles_localised_description_jugness_reform_eastern_2	Riders and horses clad in scale and mail, the cataphracts, become the heart of the royal host, as they were in Parthia and Armenia.	true
+incidents_localised_title_jugness_reform_inc_eastern_2	Military Reform: Cataphract Reform	true
+incidents_localised_description_jugness_reform_inc_eastern_2	Riders and horses clad in scale and mail, the cataphracts, become the heart of the royal host, as they were in Parthia and Armenia. From now on, land units cost a further 5 percent less upkeep, all units have 4 percent more morale, and cavalry charge 10 percent harder.	true
+effect_bundles_localised_title_jugness_reform_barbarian_1	Military Reform: Warband Reform	true
+effect_bundles_localised_description_jugness_reform_barbarian_1	Chieftains feed and arm larger bands of retainers at their own halls, so the tribe always has trained warriors ready for war.	true
+incidents_localised_title_jugness_reform_inc_barbarian_1	Military Reform: Warband Reform	true
+incidents_localised_description_jugness_reform_inc_barbarian_1	Chieftains feed and arm larger bands of retainers at their own halls, so the tribe always has trained warriors ready for war. From now on, infantry and cavalry recruits join with one more rank of experience, and land units cost 5 percent less upkeep.	true
+effect_bundles_localised_title_jugness_reform_barbarian_2	Military Reform: Sworn Warriors	true
+effect_bundles_localised_description_jugness_reform_barbarian_2	The best warriors bind themselves by oath to their chief, to share his fortune in life and in death. Caesar and Tacitus both wrote of such sworn companions among the Gauls and Germans.	true
+incidents_localised_title_jugness_reform_inc_barbarian_2	Military Reform: Sworn Warriors	true
+incidents_localised_description_jugness_reform_inc_barbarian_2	The best warriors bind themselves by oath to their chief, to share his fortune in life and in death. Caesar and Tacitus both wrote of such sworn companions among the Gauls and Germans. From now on, land units cost a further 5 percent less upkeep, all units have 4 percent more morale, and infantry charge 10 percent harder.	true
+effect_bundles_localised_title_jugness_reform_nomad_1	Military Reform: Mounted Host	true
+effect_bundles_localised_description_jugness_reform_nomad_1	Every free man rides to war with horses of his own, and the clans gather under one king for the season of campaigning.	true
+incidents_localised_title_jugness_reform_inc_nomad_1	Military Reform: Mounted Host	true
+incidents_localised_description_jugness_reform_inc_nomad_1	Every free man rides to war with horses of his own, and the clans gather under one king for the season of campaigning. From now on, infantry and cavalry recruits join with one more rank of experience, and land units cost 5 percent less upkeep.	true
+effect_bundles_localised_title_jugness_reform_nomad_2	Military Reform: Noble Horsemen	true
+effect_bundles_localised_description_jugness_reform_nomad_2	The nobles ride to war on better horses and in better armour, and the host learns to charge home instead of only skirmishing.	true
+incidents_localised_title_jugness_reform_inc_nomad_2	Military Reform: Noble Horsemen	true
+incidents_localised_description_jugness_reform_inc_nomad_2	The nobles ride to war on better horses and in better armour, and the host learns to charge home instead of only skirmishing. From now on, land units cost a further 5 percent less upkeep, all units have 4 percent more morale, and cavalry charge 10 percent harder.	true
+incidents_localised_title_jugness_reform_news_1	A Rival Reforms Its Army	true
+incidents_localised_description_jugness_reform_news_1	Our envoys report that one of the great powers has reformed its army. Its recruits are better trained and its soldiers cheaper to keep. We would do well to look to our own.	true
+incidents_localised_title_jugness_reform_news_2	A Rival Army Grows Stronger	true
+incidents_localised_description_jugness_reform_news_2	Word comes that a great power has reformed its army a second time. Its soldiers are prouder and strike harder than before. Our generals urge us not to fall behind.	true
